@@ -1,13 +1,25 @@
 import { useCallback, useMemo, useState } from 'react'
+import type { OffProduct, ResolveResult } from '../../shared/api'
 import type {
   AnalysisResult,
+  CatalogItem,
   Household,
+  NormalizedFood,
+  OverrideEntry,
   Recipe,
   RecipeIngredient,
   SwapSuggestion,
 } from '../../shared/types'
+import { normalizeName } from '../../shared/catalog'
 import { loadDefaultData } from '../../shared/data'
 import { analyzeRecipe, validateRecipe } from '../../shared/engine'
+import {
+  packagedProductToCatalogItem,
+  packagedProductToOverride,
+  packagedProductToRecipe,
+  resolveResultToCatalogItem,
+  resolveResultToFood,
+} from './api'
 import { demoHousehold } from './demo'
 import { validateHouseholdProfile } from './household'
 import {
@@ -41,6 +53,8 @@ export interface AppStore {
   dismissNotice: () => void
   recipe: Recipe | null
   startRecipe: (recipe: Recipe) => void
+  startPackagedProduct: (product: OffProduct) => void
+  applyOnlineMatches: (results: ResolveResult[]) => number
   updateRecipe: (recipe: Recipe) => void
   analysis: AnalysisResult | null
   appliedSwaps: AppliedSwapRecord[]
@@ -63,19 +77,33 @@ export function useAppStore(): AppStore {
   const [recipe, setRecipe] = useState<Recipe | null>(null)
   const [analysis, setAnalysis] = useState<AnalysisResult | null>(null)
   const [appliedSwaps, setAppliedSwaps] = useState<AppliedSwapRecord[]>([])
+  const [extraCatalog, setExtraCatalog] = useState<CatalogItem[]>([])
+  const [extraOverrides, setExtraOverrides] = useState<Record<string, OverrideEntry>>({})
+  const [extraFdcCache, setExtraFdcCache] = useState<Record<string, NormalizedFood>>({})
+
+  const engineData = useMemo(
+    () => ({
+      catalog: [...data.catalog, ...extraCatalog],
+      fdcCache: { ...data.fdcCache, ...extraFdcCache },
+      overrides: { ...data.overrides, ...extraOverrides },
+      prices: data.prices,
+      swaps: data.swaps,
+    }),
+    [data, extraCatalog, extraOverrides, extraFdcCache],
+  )
 
   const runEngine = useCallback(
     (targetRecipe: Recipe, targetHousehold: Household): AnalysisResult =>
       analyzeRecipe({
         recipe: targetRecipe,
         household: targetHousehold,
-        catalog: data.catalog,
-        fdcCache: data.fdcCache,
-        overrides: data.overrides,
-        prices: data.prices,
-        swaps: data.swaps,
+        catalog: engineData.catalog,
+        fdcCache: engineData.fdcCache,
+        overrides: engineData.overrides,
+        prices: engineData.prices,
+        swaps: engineData.swaps,
       }),
-    [data],
+    [engineData],
   )
 
   const updateHousehold = useCallback((next: Household) => {
@@ -97,11 +125,65 @@ export function useAppStore(): AppStore {
 
   const dismissNotice = useCallback(() => setStorageNotice(null), [])
 
-  const startRecipe = useCallback((next: Recipe) => {
-    setRecipe(withIngredientIds(next))
+  const clearRuntimeData = useCallback(() => {
+    setExtraCatalog([])
+    setExtraOverrides({})
+    setExtraFdcCache({})
+  }, [])
+
+  const startRecipe = useCallback(
+    (next: Recipe) => {
+      clearRuntimeData()
+      setRecipe(withIngredientIds(next))
+      setAnalysis(null)
+      setAppliedSwaps([])
+      setStep('review')
+    },
+    [clearRuntimeData],
+  )
+
+  const startPackagedProduct = useCallback((product: OffProduct) => {
+    const catalogItem = packagedProductToCatalogItem(product)
+    const override = packagedProductToOverride(product)
+    setExtraCatalog((prev) => [...prev.filter((item) => item.id !== catalogItem.id), catalogItem])
+    setExtraOverrides((prev) => ({ ...prev, [catalogItem.id]: override }))
+    setRecipe(withIngredientIds(packagedProductToRecipe(product)))
     setAnalysis(null)
     setAppliedSwaps([])
     setStep('review')
+  }, [])
+
+  const applyOnlineMatches = useCallback((results: ResolveResult[]): number => {
+    const items: CatalogItem[] = []
+    const foods: Record<string, NormalizedFood> = {}
+    const catalogIdByName = new Map<string, string>()
+    for (const result of results) {
+      const item = resolveResultToCatalogItem(result)
+      const food = resolveResultToFood(result)
+      if (!item || !food) continue
+      items.push(item)
+      foods[String(food.fdcId)] = food
+      catalogIdByName.set(normalizeName(result.name), item.id)
+    }
+    if (items.length === 0) return 0
+    setExtraCatalog((prev) => {
+      const ids = new Set(items.map((item) => item.id))
+      return [...prev.filter((item) => !ids.has(item.id)), ...items]
+    })
+    setExtraFdcCache((prev) => ({ ...prev, ...foods }))
+    let updatedCount = 0
+    setRecipe((prev) => {
+      if (!prev) return prev
+      const ingredients = prev.ingredients.map((ingredient) => {
+        if (ingredient.catalogId || ingredient.unresolved === true) return ingredient
+        const matchId = catalogIdByName.get(normalizeName(ingredient.name))
+        if (!matchId) return ingredient
+        updatedCount += 1
+        return { ...ingredient, catalogId: matchId }
+      })
+      return updatedCount > 0 ? { ...prev, ingredients } : prev
+    })
+    return items.length
   }, [])
 
   const updateRecipe = useCallback((next: Recipe) => {
@@ -168,11 +250,12 @@ export function useAppStore(): AppStore {
   }, [recipe, appliedSwaps, household, runEngine])
 
   const startOver = useCallback(() => {
+    clearRuntimeData()
     setRecipe(null)
     setAnalysis(null)
     setAppliedSwaps([])
     setStep('input')
-  }, [])
+  }, [clearRuntimeData])
 
   const canNavigate = useCallback(
     (target: Step): boolean => {
@@ -194,7 +277,7 @@ export function useAppStore(): AppStore {
   )
 
   return {
-    data,
+    data: engineData,
     step,
     goTo,
     canNavigate,
@@ -205,6 +288,8 @@ export function useAppStore(): AppStore {
     dismissNotice,
     recipe,
     startRecipe,
+    startPackagedProduct,
+    applyOnlineMatches,
     updateRecipe,
     analysis,
     appliedSwaps,
