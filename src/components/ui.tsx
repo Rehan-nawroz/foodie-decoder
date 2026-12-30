@@ -275,9 +275,11 @@ export function Callout({
 export function SourcesLink({
   onClick,
   className,
+  label = 'Sources',
 }: {
   onClick: () => void
   className?: string
+  label?: string
 }) {
   return (
     <button
@@ -289,7 +291,7 @@ export function SourcesLink({
       )}
     >
       <BookOpen className="h-4 w-4" aria-hidden="true" />
-      Sources
+      {label}
     </button>
   )
 }
