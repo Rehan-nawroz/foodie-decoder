@@ -27,6 +27,7 @@
 
   --shadow-card: 0 1px 2px rgba(10, 37, 64, 0.04), 0 8px 24px -12px rgba(10, 37, 64, 0.14);
   --shadow-lift: 0 2px 4px rgba(10, 37, 64, 0.05), 0 18px 36px -18px rgba(10, 37, 64, 0.24);
+  --shadow-accent: 0 1px 2px rgba(10, 37, 64, 0.12), 0 8px 20px -8px rgba(99, 91, 255, 0.55);
   --radius-card: 14px;
 }
 
@@ -48,6 +49,21 @@
     outline: 2px solid var(--color-accent);
     outline-offset: 2px;
   }
+}
+
+@keyframes step-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.step-enter {
+  animation: step-in 180ms ease-out;
 }
 
 .hero-mesh {
