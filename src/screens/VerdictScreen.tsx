@@ -3,6 +3,7 @@ import { DISCLAIMER, OFF_ATTRIBUTION } from '../../shared/constants'
 import type { AnalysisResult, Household, Member, Recipe, Status } from '../../shared/types'
 import { STATUSES } from '../../shared/types'
 import { CostCard } from '../components/CostCard'
+import { useOpenSources } from '../components/Layout'
 import { MemberCard } from '../components/MemberCard'
 import { NutritionPanel } from '../components/NutritionPanel'
 import {
@@ -12,6 +13,7 @@ import {
   ConfidencePill,
   PageHeader,
   STATUS_STYLES,
+  SourcesLink,
   cx,
 } from '../components/ui'
 import {
@@ -58,6 +60,7 @@ function VerdictContent({
     (suggestion) => suggestion.status === 'recommended',
   ).length
   const hasPackaged = analysis.resolved.some((item) => item.item?.origin === 'off')
+  const openSources = useOpenSources()
 
   return (
     <div>
@@ -94,6 +97,9 @@ function VerdictContent({
           </div>
           <div className="max-w-md">
             <p className="text-[12px] leading-relaxed text-subtle">{DISCLAIMER}</p>
+            <div className="mt-1 -ml-2.5">
+              <SourcesLink onClick={openSources} label="Sources & method" />
+            </div>
             {hasPackaged && (
               <p className="mt-2 text-[11.5px] leading-relaxed text-subtle">
                 Packaged product data: {OFF_ATTRIBUTION}{' '}
