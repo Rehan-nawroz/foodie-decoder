@@ -18,7 +18,7 @@ interface RankedSuggestion {
 }
 
 function conflictReason(
-  prefix: 'adds' | 'still contains',
+  prefix: 'adds' | 'still contains' | 'may contain',
   tags: AllergenTag[],
   members: Member[],
 ): string | undefined {
@@ -92,7 +92,12 @@ export function suggestSwaps(
       const retainedConflict = rule.notSuitableFor
         ? conflictReason('still contains', rule.notSuitableFor, household.members)
         : undefined
-      const blockedReason = addedConflict ?? retainedConflict
+      const undeclaredAllergens = toItem.allergens.filter(
+        (tag) => !rule.adds.includes(tag) && !(rule.notSuitableFor ?? []).includes(tag),
+      )
+      const targetConflict = conflictReason('adds', undeclaredAllergens, household.members)
+      const traceConflict = conflictReason('may contain', toItem.mayContain ?? [], household.members)
+      const blockedReason = addedConflict ?? retainedConflict ?? targetConflict ?? traceConflict
 
       ranked.push({
         suggestion: {
