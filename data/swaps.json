@@ -1,0 +1,409 @@
+[
+  {
+    "id": "butter_to_olive_oil",
+    "fromCatalogIds": [
+      "butter"
+    ],
+    "toCatalogId": "olive_oil",
+    "qtyFactor": 0.8,
+    "removes": [
+      "milk"
+    ],
+    "adds": [],
+    "label": "Swap butter → olive oil",
+    "note": "Use ~0.8 tbsp oil per 1 tbsp butter (by volume); flavor and browning change slightly.",
+    "priority": 10
+  },
+  {
+    "id": "butter_to_vegetable_oil",
+    "fromCatalogIds": [
+      "butter"
+    ],
+    "toCatalogId": "vegetable_oil",
+    "qtyFactor": 0.8,
+    "removes": [
+      "milk"
+    ],
+    "adds": [],
+    "label": "Swap butter → vegetable oil",
+    "note": "Use ~0.8 tbsp oil per 1 tbsp butter (by volume); neutral flavor.",
+    "priority": 12
+  },
+  {
+    "id": "ghee_to_vegetable_oil",
+    "fromCatalogIds": [
+      "ghee"
+    ],
+    "toCatalogId": "vegetable_oil",
+    "qtyFactor": 1,
+    "removes": [
+      "milk"
+    ],
+    "adds": [],
+    "label": "Swap ghee → vegetable oil",
+    "note": "1:1 by volume; loses the nutty aroma of ghee.",
+    "priority": 14
+  },
+  {
+    "id": "milk_to_oat_milk",
+    "fromCatalogIds": [
+      "milk_whole",
+      "milk_lowfat"
+    ],
+    "toCatalogId": "oat_milk",
+    "qtyFactor": 1,
+    "removes": [
+      "milk"
+    ],
+    "adds": [],
+    "label": "Swap milk → oat milk",
+    "note": "1:1. Oats may carry gluten cross-contact — check the label (or use certified gluten-free oat milk).",
+    "priority": 20
+  },
+  {
+    "id": "milk_to_rice_milk",
+    "fromCatalogIds": [
+      "milk_whole",
+      "milk_lowfat"
+    ],
+    "toCatalogId": "rice_milk",
+    "qtyFactor": 1,
+    "removes": [
+      "milk"
+    ],
+    "adds": [],
+    "label": "Swap milk → rice milk",
+    "note": "1:1. Thinner texture and less protein than dairy milk.",
+    "priority": 22
+  },
+  {
+    "id": "milk_to_soy_milk",
+    "fromCatalogIds": [
+      "milk_whole",
+      "milk_lowfat"
+    ],
+    "toCatalogId": "soy_milk",
+    "qtyFactor": 1,
+    "removes": [
+      "milk"
+    ],
+    "adds": [
+      "soy"
+    ],
+    "label": "Swap milk → soy milk",
+    "note": "1:1. Closest protein content to dairy milk; contains soy.",
+    "priority": 24
+  },
+  {
+    "id": "milk_to_lactose_free_milk",
+    "fromCatalogIds": [
+      "milk_whole",
+      "milk_lowfat"
+    ],
+    "toCatalogId": "milk_lactose_free",
+    "qtyFactor": 1,
+    "removes": [
+      "lactose"
+    ],
+    "adds": [],
+    "suitableFor": [
+      "lactose_intolerance"
+    ],
+    "notSuitableFor": [
+      "milk"
+    ],
+    "label": "Swap milk → lactose-free milk",
+    "note": "Lactose intolerance only — lactose-free milk still contains milk protein.",
+    "priority": 26
+  },
+  {
+    "id": "heavy_cream_to_coconut_milk",
+    "fromCatalogIds": [
+      "heavy_cream"
+    ],
+    "toCatalogId": "coconut_milk",
+    "qtyFactor": 1,
+    "removes": [
+      "milk"
+    ],
+    "adds": [
+      "treenut"
+    ],
+    "label": "Swap heavy cream → coconut milk",
+    "note": "1:1; coconut milk is thinner and adds coconut flavor. Coconut is tagged as a tree nut conservatively.",
+    "priority": 30
+  },
+  {
+    "id": "paneer_to_tofu",
+    "fromCatalogIds": [
+      "paneer"
+    ],
+    "toCatalogId": "tofu",
+    "qtyFactor": 1,
+    "removes": [
+      "milk"
+    ],
+    "adds": [
+      "soy"
+    ],
+    "label": "Swap paneer → firm tofu",
+    "note": "1:1; press the tofu and pan-fry for a similar texture. Adds soy.",
+    "priority": 32
+  },
+  {
+    "id": "peanut_butter_to_sunflower_seed_butter",
+    "fromCatalogIds": [
+      "peanut_butter"
+    ],
+    "toCatalogId": "sunflower_seed_butter",
+    "qtyFactor": 1,
+    "removes": [
+      "peanut"
+    ],
+    "adds": [],
+    "label": "Swap peanut butter → sunflower seed butter",
+    "note": "1:1. Check the label for tree-nut and sesame cross-contact.",
+    "priority": 34
+  },
+  {
+    "id": "peanuts_to_chickpeas",
+    "fromCatalogIds": [
+      "peanut"
+    ],
+    "toCatalogId": "chickpeas",
+    "qtyFactor": 1,
+    "removes": [
+      "peanut"
+    ],
+    "adds": [],
+    "label": "Swap peanuts → roasted chickpeas",
+    "note": "1:1 by weight for a snack; roast drained chickpeas until crunchy. Check the label for cross-contact.",
+    "priority": 36
+  },
+  {
+    "id": "soy_sauce_to_coconut_aminos",
+    "fromCatalogIds": [
+      "soy_sauce",
+      "low_sodium_soy_sauce"
+    ],
+    "toCatalogId": "coconut_aminos",
+    "qtyFactor": 1,
+    "removes": [
+      "soy",
+      "wheat",
+      "gluten"
+    ],
+    "adds": [],
+    "label": "Swap soy sauce → coconut aminos",
+    "note": "1:1; sweeter and usually more expensive. Soy-free and gluten-free.",
+    "priority": 40
+  },
+  {
+    "id": "soy_sauce_to_low_sodium_soy_sauce",
+    "fromCatalogIds": [
+      "soy_sauce"
+    ],
+    "toCatalogId": "low_sodium_soy_sauce",
+    "qtyFactor": 1,
+    "removes": [],
+    "adds": [],
+    "notSuitableFor": [
+      "soy",
+      "wheat",
+      "gluten"
+    ],
+    "label": "Swap soy sauce → low-sodium soy sauce",
+    "note": "1:1; lower sodium but still contains soy and wheat. For hypertension, not for soy or wheat allergy.",
+    "priority": 42
+  },
+  {
+    "id": "soy_sauce_to_tamari",
+    "fromCatalogIds": [
+      "soy_sauce"
+    ],
+    "toCatalogId": "tamari",
+    "qtyFactor": 1,
+    "removes": [
+      "wheat",
+      "gluten"
+    ],
+    "adds": [],
+    "notSuitableFor": [
+      "soy"
+    ],
+    "label": "Swap soy sauce → tamari",
+    "note": "1:1; wheat-free but still contains soy. Check the label.",
+    "priority": 44
+  },
+  {
+    "id": "pasta_to_gluten_free_pasta",
+    "fromCatalogIds": [
+      "pasta"
+    ],
+    "toCatalogId": "gluten_free_pasta",
+    "qtyFactor": 1,
+    "removes": [
+      "wheat",
+      "gluten"
+    ],
+    "adds": [],
+    "label": "Swap pasta → gluten-free pasta",
+    "note": "1:1 by dry weight; check the label for milk and egg.",
+    "priority": 50
+  },
+  {
+    "id": "flour_tortilla_to_corn_tortilla",
+    "fromCatalogIds": [
+      "flour_tortilla"
+    ],
+    "toCatalogId": "corn_tortilla",
+    "qtyFactor": 1,
+    "removes": [
+      "wheat",
+      "gluten"
+    ],
+    "adds": [],
+    "label": "Swap flour tortilla → corn tortilla",
+    "note": "1:1 per tortilla; check the label for wheat cross-contact.",
+    "priority": 52
+  },
+  {
+    "id": "breadcrumbs_to_gluten_free_breadcrumbs",
+    "fromCatalogIds": [
+      "breadcrumbs"
+    ],
+    "toCatalogId": "gluten_free_breadcrumbs",
+    "qtyFactor": 1,
+    "removes": [
+      "wheat",
+      "gluten"
+    ],
+    "adds": [],
+    "label": "Swap breadcrumbs → gluten-free breadcrumbs",
+    "note": "1:1 by weight; check the label for milk and egg.",
+    "priority": 54
+  },
+  {
+    "id": "mayo_to_egg_free_mayo",
+    "fromCatalogIds": [
+      "mayo",
+      "aioli"
+    ],
+    "toCatalogId": "egg_free_mayo",
+    "qtyFactor": 1,
+    "removes": [
+      "egg"
+    ],
+    "adds": [
+      "soy"
+    ],
+    "label": "Swap mayo → egg-free mayo",
+    "note": "1:1. Many egg-free mayos contain soy — check the label.",
+    "priority": 56
+  },
+  {
+    "id": "sugar_halve",
+    "fromCatalogIds": [
+      "sugar",
+      "brown_sugar"
+    ],
+    "toCatalogId": "sugar",
+    "qtyFactor": 0.5,
+    "removes": [],
+    "adds": [],
+    "label": "Halve the sugar",
+    "note": "Use half the sugar; taste and texture may change slightly. Lowers added sugars and carbs.",
+    "priority": 60
+  },
+  {
+    "id": "sugar_to_monk_fruit",
+    "fromCatalogIds": [
+      "sugar",
+      "brown_sugar"
+    ],
+    "toCatalogId": "monk_fruit",
+    "qtyFactor": 0.5,
+    "removes": [],
+    "adds": [],
+    "label": "Swap sugar → monk fruit sweetener",
+    "note": "Start with ~1/2 the amount; sweetness and aftertaste vary by brand. Lowers added sugars.",
+    "priority": 62
+  },
+  {
+    "id": "salt_to_dried_herbs",
+    "fromCatalogIds": [
+      "salt"
+    ],
+    "toCatalogId": "dried_herbs",
+    "qtyFactor": 1,
+    "removes": [],
+    "adds": [],
+    "label": "Swap salt → herbs, lemon, or vinegar",
+    "note": "Season with dried herbs, lemon juice, or vinegar instead of adding salt. Lowers sodium; salt is a $0 pantry staple so the cost goes up slightly.",
+    "priority": 64
+  },
+  {
+    "id": "worcestershire_to_vinegar",
+    "fromCatalogIds": [
+      "worcestershire_sauce"
+    ],
+    "toCatalogId": "vinegar",
+    "qtyFactor": 1,
+    "removes": [
+      "fish"
+    ],
+    "adds": [],
+    "label": "Swap Worcestershire sauce → balsamic vinegar",
+    "note": "1:1; use balsamic vinegar or a soy-free, fish-free Worcestershire — check the label.",
+    "priority": 66
+  },
+  {
+    "id": "oyster_sauce_to_hoisin",
+    "fromCatalogIds": [
+      "oyster_sauce"
+    ],
+    "toCatalogId": "hoisin_sauce",
+    "qtyFactor": 1,
+    "removes": [
+      "mollusc"
+    ],
+    "adds": [
+      "soy",
+      "wheat",
+      "gluten"
+    ],
+    "label": "Swap oyster sauce → hoisin sauce",
+    "note": "1:1; sweeter and thicker. Contains soy and wheat — a mushroom stir-fry sauce is an alternative if soy/wheat are a concern.",
+    "priority": 68
+  },
+  {
+    "id": "tahini_to_sunflower_seed_butter",
+    "fromCatalogIds": [
+      "tahini"
+    ],
+    "toCatalogId": "sunflower_seed_butter",
+    "qtyFactor": 1,
+    "removes": [
+      "sesame"
+    ],
+    "adds": [],
+    "label": "Swap tahini → thinned sunflower seed butter",
+    "note": "1:1; thin with a little water or lemon juice. Check the label for sesame cross-contact.",
+    "priority": 70
+  },
+  {
+    "id": "hummus_to_white_beans",
+    "fromCatalogIds": [
+      "hummus"
+    ],
+    "toCatalogId": "white_beans",
+    "qtyFactor": 1,
+    "removes": [
+      "sesame"
+    ],
+    "adds": [],
+    "label": "Swap hummus → white bean dip",
+    "note": "1:1 by weight; mash white beans with lemon, garlic, and olive oil for a sesame-free dip.",
+    "priority": 72
+  }
+]
