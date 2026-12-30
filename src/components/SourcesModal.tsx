@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useRef } from 'react'
 import { ExternalLink, X } from 'lucide-react'
 import { DISCLAIMER, FDC_CITATION, OFF_ATTRIBUTION } from '../../shared/constants'
 import { Button } from './ui'
@@ -18,17 +18,52 @@ function ExternalLinkRow({ href, label }: { href: string; label: string }) {
 }
 
 export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => void }) {
+  const dialogRef = useRef<HTMLDivElement>(null)
+
   useEffect(() => {
     if (!open) return
+    const dialog = dialogRef.current
+    const previousFocus =
+      document.activeElement instanceof HTMLElement ? document.activeElement : null
+    dialog?.focus()
+
     const handleKey = (event: KeyboardEvent) => {
-      if (event.key === 'Escape') onClose()
+      if (event.key === 'Escape') {
+        onClose()
+        return
+      }
+      if (event.key !== 'Tab' || !dialog) return
+      const focusable = Array.from(
+        dialog.querySelectorAll<HTMLElement>(
+          'a[href], button:not([disabled]), [tabindex]:not([tabindex="-1"])',
+        ),
+      )
+      if (focusable.length === 0) {
+        event.preventDefault()
+        dialog.focus()
+        return
+      }
+      const first = focusable[0]
+      const last = focusable[focusable.length - 1]
+      const active = document.activeElement
+      if (event.shiftKey) {
+        if (active === first || active === dialog || !dialog.contains(active)) {
+          event.preventDefault()
+          last.focus()
+        }
+      } else if (active === last || active === dialog || !dialog.contains(active)) {
+        event.preventDefault()
+        first.focus()
+      }
     }
+
     document.addEventListener('keydown', handleKey)
     const previousOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
     return () => {
       document.removeEventListener('keydown', handleKey)
       document.body.style.overflow = previousOverflow
+      previousFocus?.focus?.()
     }
   }, [open, onClose])
 
@@ -42,10 +77,12 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
       }}
     >
       <div
+        ref={dialogRef}
         role="dialog"
         aria-modal="true"
         aria-labelledby="sources-title"
-        className="relative z-50 my-4 w-full max-w-2xl rounded-card border border-line bg-canvas p-6 shadow-lift"
+        tabIndex={-1}
+        className="relative z-50 my-4 w-full max-w-2xl rounded-card border border-line bg-canvas p-6 shadow-lift focus:outline-none"
       >
         <div className="flex items-start justify-between gap-4">
           <div>
