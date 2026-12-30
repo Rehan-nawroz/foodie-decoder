@@ -7,6 +7,7 @@ import type {
 } from '../../shared/types'
 import { UNITS } from '../../shared/types'
 import {
+  allergenLabel,
   formatGrams,
   formatInt,
   formatNumber,
@@ -270,11 +271,36 @@ export function IngredientRow({
           <p className="text-muted">
             Matched: <span className="font-medium text-ink">{resolved.item.name}</span>
             {' · '}
-            {resolved.resolution === 'override' ? 'documented override' : 'USDA FoodData Central'}
+            {resolved.item.origin === 'off'
+              ? 'Open Food Facts'
+              : resolved.item.origin === 'fdc'
+                ? 'USDA FoodData Central (online lookup)'
+                : resolved.resolution === 'override'
+                  ? 'documented override'
+                  : 'USDA FoodData Central'}
           </p>
           {resolved.resolutionNote && (
             <p className="mt-0.5 break-words text-subtle">{resolved.resolutionNote}</p>
           )}
+          <p className="mt-1 text-subtle">
+            Allergens:{' '}
+            <span
+              className={
+                resolved.allergens.length === 0 && resolved.item.allergensUnknown
+                  ? 'font-medium text-warn'
+                  : undefined
+              }
+            >
+              {resolved.allergens.length > 0
+                ? resolved.allergens.map(allergenLabel).join(', ')
+                : resolved.item.allergensUnknown
+                  ? 'not listed — check the label'
+                  : 'none listed'}
+            </span>
+            {resolved.traces.length > 0 && (
+              <> · May contain: {resolved.traces.map(allergenLabel).join(', ')}</>
+            )}
+          </p>
           <p className="mt-1 tabular-nums text-subtle">
             Per 100 g: {formatInt(resolved.per100g.energyKcal)} kcal ·{' '}
             {formatNumber(resolved.per100g.proteinG)} g protein ·{' '}
