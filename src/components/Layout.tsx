@@ -1,4 +1,4 @@
-import { useState, type ReactNode } from 'react'
+import { createContext, useCallback, useContext, useState, type ReactNode } from 'react'
 import {
   APP_NAME,
   DISCLAIMER,
@@ -20,6 +20,12 @@ const STEP_META: Record<Step, { n: number; label: string }> = {
 
 const STEP_ORDER: Step[] = ['household', 'input', 'review', 'verdict', 'swaps']
 
+export const SourcesContext = createContext<() => void>(() => undefined)
+
+export function useOpenSources(): () => void {
+  return useContext(SourcesContext)
+}
+
 export function AppShell({
   step,
   canNavigate,
@@ -32,6 +38,8 @@ export function AppShell({
   children: ReactNode
 }) {
   const [sourcesOpen, setSourcesOpen] = useState(false)
+  const openSources = useCallback(() => setSourcesOpen(true), [])
+  const closeSources = useCallback(() => setSourcesOpen(false), [])
   const current = STEP_META[step]
 
   return (
@@ -61,7 +69,7 @@ export function AppShell({
           </button>
 
           <div className="flex flex-wrap items-center justify-end gap-x-1.5 gap-y-1 sm:gap-x-3">
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-accent-soft px-2 py-0.5 text-[10px] font-semibold text-accent sm:px-2.5 sm:text-[11px]">
+            <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/25 bg-accent-soft px-2 py-0.5 text-[10px] font-semibold text-accent-dark sm:px-2.5 sm:text-[11px]">
               <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
               Demo mode
             </span>
@@ -90,7 +98,7 @@ export function AppShell({
                     className={cx(
                       'inline-flex h-9 items-center gap-1.5 rounded-md px-2.5 text-[13px] font-medium transition-colors',
                       isCurrent
-                        ? 'bg-accent-soft text-accent'
+                        ? 'bg-accent-soft text-accent-dark'
                         : enabled
                           ? 'text-muted hover:bg-mist hover:text-ink'
                           : 'cursor-not-allowed text-subtle/60',
@@ -103,13 +111,13 @@ export function AppShell({
               })}
             </nav>
 
-            <SourcesLink onClick={() => setSourcesOpen(true)} />
+            <SourcesLink onClick={openSources} />
           </div>
         </div>
       </header>
 
       <main id="main" className="mx-auto w-full max-w-6xl flex-1 px-5 py-10 sm:px-8 sm:py-14">
-        {children}
+        <SourcesContext.Provider value={openSources}>{children}</SourcesContext.Provider>
       </main>
 
       <footer className="border-t border-line bg-mist">
@@ -128,7 +136,7 @@ export function AppShell({
               </span>
               <button
                 type="button"
-                onClick={() => setSourcesOpen(true)}
+                onClick={openSources}
                 className="inline-flex h-9 items-center text-[12px] font-medium text-muted hover:text-ink hover:underline hover:underline-offset-4"
               >
                 Sources &amp; method
@@ -147,7 +155,7 @@ export function AppShell({
         </div>
       </footer>
 
-      <SourcesModal open={sourcesOpen} onClose={() => setSourcesOpen(false)} />
+      <SourcesModal open={sourcesOpen} onClose={closeSources} />
     </div>
   )
 }
