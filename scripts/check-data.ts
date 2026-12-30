@@ -210,6 +210,30 @@ for (const rule of swaps) {
       fail(`${where}: removes "${removed}" but no from item contains it`)
     }
   }
+  const toItem = catalog.find((c) => c.id === rule.toCatalogId)
+  if (toItem) {
+    for (const tag of rule.adds) {
+      if (!toItem.allergens.includes(tag)) {
+        fail(`${where}: adds "${tag}" but target "${toItem.id}" does not contain it`)
+      }
+    }
+    for (const tag of toItem.allergens) {
+      if (!rule.adds.includes(tag) && !(rule.notSuitableFor ?? []).includes(tag)) {
+        fail(`${where}: target "${toItem.id}" contains "${tag}" but rule neither adds nor blocks it`)
+      }
+    }
+    for (const tag of rule.notSuitableFor ?? []) {
+      if (!toItem.allergens.includes(tag)) {
+        fail(`${where}: notSuitableFor "${tag}" but target "${toItem.id}" does not contain it`)
+      }
+    }
+    for (const tag of toItem.mayContain ?? []) {
+      const word = tag === 'treenut' ? /tree\s?nuts?/i : new RegExp(`\\b${tag}\\b`, 'i')
+      if (!word.test(rule.note)) {
+        fail(`${where}: target "${toItem.id}" may contain "${tag}" but rule.note does not mention it`)
+      }
+    }
+  }
   if (!rule.label || !rule.note) fail(`${where}: label and note are required`)
   scanCopy(`${where}.label`, rule.label ?? '')
   scanCopy(`${where}.note`, rule.note ?? '')
