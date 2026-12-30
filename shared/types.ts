@@ -58,7 +58,7 @@ export type UnresolvedReason =
 
 export type BudgetPreset = 'snap_person' | 'snap_household' | 'thrifty_family4' | 'custom'
 
-export type RecipeSource = 'url' | 'image' | 'dish' | 'paste' | 'manual' | 'demo'
+export type RecipeSource = 'url' | 'image' | 'dish' | 'paste' | 'manual' | 'demo' | 'barcode'
 
 export interface Member {
   id: string
@@ -80,6 +80,8 @@ export interface CatalogItem {
   synonyms: string[]
   allergens: AllergenTag[]
   mayContain?: AllergenTag[]
+  allergensUnknown?: boolean
+  origin?: 'catalog' | 'off' | 'fdc'
   lactose?: LactoseTier
   lactose_g_per_100g?: number
   fdcId?: number
