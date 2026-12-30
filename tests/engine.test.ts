@@ -620,12 +620,15 @@ describe('golden matrix: swaps and copy scan', () => {
 })
 
 describe('Tikka Masala integration with default data', () => {
-  const demoHousehold = household([
-    member('m1', 'Ayesha', ['milk']),
-    member('m2', 'Bilal', [], ['hypertension']),
-    member('m3', 'Sana', [], ['lactose_intolerance']),
-    member('m4', 'Rohan', ['peanut'], ['diabetes']),
-  ])
+  const demoHousehold = household(
+    [
+      member('m1', 'Alina'),
+      member('m2', 'Ayesha', ['milk'], ['diabetes']),
+      member('m3', 'Bilal', [], ['hypertension']),
+      member('m4', 'Zara', ['peanut', 'sesame'], ['lactose_intolerance']),
+    ],
+    82,
+  )
 
   it('resolves every ingredient from the committed catalog and FDC cache', () => {
     const result = analyzeWithDefaults(tikka, demoHousehold)
@@ -637,22 +640,24 @@ describe('Tikka Masala integration with default data', () => {
 
   it('produces the expected household verdicts', () => {
     const result = analyzeWithDefaults(tikka, demoHousehold)
-    const [ayesha, bilal, sana, rohan] = result.perMember
+    const [alina, ayesha, bilal, zara] = result.perMember
+
+    expect(alina.status).toBe('OK')
+    expect(alina.summary).toBe(NEVER_SAFE_OK_COPY)
 
     expect(ayesha.status).toBe('DANGER')
     expect(ayesha.flags.some((f) => f.kind === 'allergy' && f.allergen === 'milk')).toBe(true)
+    expect(ayesha.flags.some((f) => f.kind === 'diabetes' && f.status === 'CAUTION')).toBe(true)
     expect(ayesha.summary).toBe('DANGER — contains milk (2 ingredients).')
 
     expect(bilal.status).toBe('CAUTION')
     expect(bilal.flags.some((f) => f.kind === 'hypertension')).toBe(true)
     expect(result.perServing.sodiumMg).toBeGreaterThanOrEqual(460)
 
-    expect(sana.status).toBe('CAUTION')
-    expect(sana.flags.some((f) => f.kind === 'lactose')).toBe(true)
+    expect(zara.status).toBe('CAUTION')
+    expect(zara.flags.some((f) => f.kind === 'lactose')).toBe(true)
     expect(result.perServing.addedSugarsEstimated).toBe(true)
-
-    expect(rohan.status).toBe('OK')
-    expect(rohan.summary).toBe(NEVER_SAFE_OK_COPY)
+    expect(result.perServing.addedSugarsG).toBeGreaterThanOrEqual(10)
   })
 
   it('computes cost per serving and budget framing', () => {
@@ -661,7 +666,7 @@ describe('Tikka Masala integration with default data', () => {
     expect(result.cost.perServingUsd).toBeCloseTo(result.cost.recipeUsd / 4, 6)
     expect(result.cost.householdMealUsd).toBeCloseTo(result.cost.perServingUsd * 4, 6)
     expect(result.cost.pctWeeklyBudgetForHouseholdMeal).toBeCloseTo(
-      (result.cost.householdMealUsd / 44) * 100,
+      (result.cost.householdMealUsd / 82) * 100,
       6,
     )
     expect(result.cost.pricedIngredientCount).toBeGreaterThan(10)
@@ -682,6 +687,9 @@ describe('Tikka Masala integration with default data', () => {
     expect(milkOat?.removes).toEqual(['milk'])
     expect(result.swaps.every((s: SwapSuggestion) => s.label && s.note.length > 0)).toBe(true)
     expect(result.swaps.some((s) => s.ruleId === 'milk_to_lactose_free_milk' && s.status === 'recommended')).toBe(false)
+    const lactoseFree = result.swaps.find((s) => s.ruleId === 'milk_to_lactose_free_milk')
+    expect(lactoseFree?.status).toBe('blocked')
+    expect(lactoseFree?.blockedReason).toContain('still contains milk')
   })
 
   it('contains no forbidden words in any generated verdict or swap copy', () => {
