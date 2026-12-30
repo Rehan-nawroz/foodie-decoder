@@ -1,0 +1,3638 @@
+{
+  "167746": {
+    "fdcId": 167746,
+    "description": "Lemons, raw, without peel",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 29,
+      "proteinG": 1.1,
+      "fatG": 0.3,
+      "saturatedFatG": 0.039,
+      "carbsG": 9.32,
+      "fiberG": 2.8,
+      "sodiumMg": 2,
+      "totalSugarsG": 2.5,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup, sections",
+        "gramWeight": 212
+      },
+      {
+        "label": "fruit (2-3/8\" dia)",
+        "gramWeight": 84
+      },
+      {
+        "label": "fruit (2-1/8\" dia)",
+        "gramWeight": 58
+      },
+      {
+        "label": "NLEA serving",
+        "gramWeight": 58
+      },
+      {
+        "label": "wedge or slice (1/8 of one 2-1/8\" dia lemon)",
+        "gramWeight": 7
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:44.236Z"
+  },
+  "168155": {
+    "fdcId": 168155,
+    "description": "Limes, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 30,
+      "proteinG": 0.7,
+      "fatG": 0.2,
+      "saturatedFatG": 0.022,
+      "carbsG": 10.54,
+      "fiberG": 2.8,
+      "sodiumMg": 2,
+      "totalSugarsG": 1.69,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "fruit (2\" dia)",
+        "gramWeight": 67
+      },
+      {
+        "label": "NLEA serving",
+        "gramWeight": 67
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:45.924Z"
+  },
+  "168312": {
+    "fdcId": 168312,
+    "description": "Pork, fresh, loin, tenderloin, separable lean and fat, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 120,
+      "proteinG": 20.65,
+      "fatG": 3.53,
+      "saturatedFatG": 1.181,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 52,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "roast (Yield from 1 raw roast, with refuse, weighing 504g)",
+        "gramWeight": 505
+      },
+      {
+        "label": "oz",
+        "gramWeight": 113
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:31.031Z"
+  },
+  "168409": {
+    "fdcId": 168409,
+    "description": "Cucumber, with peel, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 15,
+      "proteinG": 0.65,
+      "fatG": 0.11,
+      "saturatedFatG": 0.037,
+      "carbsG": 3.63,
+      "fiberG": 0.5,
+      "sodiumMg": 2,
+      "totalSugarsG": 1.67,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cucumber (8-1/4\")",
+        "gramWeight": 301
+      },
+      {
+        "label": "cup slices",
+        "gramWeight": 52
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:17:04.690Z"
+  },
+  "168411": {
+    "fdcId": 168411,
+    "description": "Edamame, frozen, prepared",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 121,
+      "proteinG": 11.91,
+      "fatG": 5.2,
+      "saturatedFatG": 0.62,
+      "carbsG": 8.91,
+      "fiberG": 5.2,
+      "sodiumMg": 6,
+      "totalSugarsG": 2.18,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 155
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:40.640Z"
+  },
+  "168462": {
+    "fdcId": 168462,
+    "description": "Spinach, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 23,
+      "proteinG": 2.86,
+      "fatG": 0.39,
+      "saturatedFatG": 0.063,
+      "carbsG": 3.63,
+      "fiberG": 2.2,
+      "sodiumMg": 79,
+      "totalSugarsG": 0.42,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "bunch",
+        "gramWeight": 340
+      },
+      {
+        "label": "leaf",
+        "gramWeight": 10
+      },
+      {
+        "label": "cup",
+        "gramWeight": 30
+      },
+      {
+        "label": "package (10 oz)",
+        "gramWeight": 284
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:27.622Z"
+  },
+  "168833": {
+    "fdcId": 168833,
+    "description": "Sugars, brown",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 380,
+      "proteinG": 0.12,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "carbsG": 98.09,
+      "fiberG": 0,
+      "sodiumMg": 28,
+      "totalSugarsG": 97.02,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup packed",
+        "gramWeight": 220
+      },
+      {
+        "label": "tsp packed",
+        "gramWeight": 4.6
+      },
+      {
+        "label": "cup unpacked",
+        "gramWeight": 145
+      },
+      {
+        "label": "tsp unpacked",
+        "gramWeight": 3
+      },
+      {
+        "label": "tsp brownulated",
+        "gramWeight": 3.2
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:35.719Z"
+  },
+  "168877": {
+    "fdcId": 168877,
+    "description": "Rice, white, long-grain, regular, raw, enriched",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 365,
+      "proteinG": 7.13,
+      "fatG": 0.66,
+      "saturatedFatG": 0.18,
+      "carbsG": 79.95,
+      "fiberG": 1.3,
+      "sodiumMg": 5,
+      "totalSugarsG": 0.12,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 185
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:29.853Z"
+  },
+  "168894": {
+    "fdcId": 168894,
+    "description": "Wheat flour, white, all-purpose, enriched, bleached",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 364,
+      "proteinG": 10.33,
+      "fatG": 0.98,
+      "saturatedFatG": 0.155,
+      "carbsG": 76.31,
+      "fiberG": 2.7,
+      "sodiumMg": 2,
+      "totalSugarsG": 0.27,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 125
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:08.724Z"
+  },
+  "169055": {
+    "fdcId": 169055,
+    "description": "Salad dressing, caesar dressing, regular",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 542,
+      "proteinG": 2.17,
+      "fatG": 57.85,
+      "saturatedFatG": 8.789,
+      "carbsG": 3.3,
+      "fiberG": 0.5,
+      "sodiumMg": 1209,
+      "totalSugarsG": 2.81,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 14.7
+      },
+      {
+        "label": "serving (2 tbsp)",
+        "gramWeight": 30
+      },
+      {
+        "label": "cup",
+        "gramWeight": 235
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:16.968Z"
+  },
+  "169230": {
+    "fdcId": 169230,
+    "description": "Garlic, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 149,
+      "proteinG": 6.36,
+      "fatG": 0.5,
+      "saturatedFatG": 0.089,
+      "carbsG": 33.06,
+      "fiberG": 2.1,
+      "sodiumMg": 17,
+      "totalSugarsG": 1,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tsp",
+        "gramWeight": 2.8
+      },
+      {
+        "label": "clove",
+        "gramWeight": 3
+      },
+      {
+        "label": "cloves",
+        "gramWeight": 9
+      },
+      {
+        "label": "cup",
+        "gramWeight": 136
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:43.613Z"
+  },
+  "169231": {
+    "fdcId": 169231,
+    "description": "Ginger root, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 80,
+      "proteinG": 1.82,
+      "fatG": 0.75,
+      "saturatedFatG": 0.203,
+      "carbsG": 17.77,
+      "fiberG": 2,
+      "sodiumMg": 13,
+      "totalSugarsG": 1.7,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "slices (1\" dia)",
+        "gramWeight": 11
+      },
+      {
+        "label": "cup slices (1\" dia)",
+        "gramWeight": 24
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 2
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:04.504Z"
+  },
+  "169640": {
+    "fdcId": 169640,
+    "description": "Honey",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 304,
+      "proteinG": 0.3,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "carbsG": 82.4,
+      "fiberG": 0.2,
+      "sodiumMg": 4,
+      "totalSugarsG": 82.12,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 339
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 21
+      },
+      {
+        "label": "packet (0.5 oz)",
+        "gramWeight": 14
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:39.134Z"
+  },
+  "169698": {
+    "fdcId": 169698,
+    "description": "Cornstarch",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 381,
+      "proteinG": 0.26,
+      "fatG": 0.05,
+      "saturatedFatG": 0.009,
+      "carbsG": 91.27,
+      "fiberG": 0.9,
+      "sodiumMg": 9,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 128
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:12:02.848Z"
+  },
+  "169986": {
+    "fdcId": 169986,
+    "description": "Cauliflower, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 25,
+      "proteinG": 1.92,
+      "fatG": 0.28,
+      "saturatedFatG": 0.13,
+      "carbsG": 4.97,
+      "fiberG": 2,
+      "sodiumMg": 30,
+      "totalSugarsG": 1.91,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "floweret",
+        "gramWeight": 13
+      },
+      {
+        "label": "head medium (5-6\" dia.)",
+        "gramWeight": 588
+      },
+      {
+        "label": "head small (4\" dia.)",
+        "gramWeight": 265
+      },
+      {
+        "label": "head large (6-7\" dia.)",
+        "gramWeight": 840
+      },
+      {
+        "label": "cup chopped (1/2\" pieces)",
+        "gramWeight": 107
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:45.265Z"
+  },
+  "169997": {
+    "fdcId": 169997,
+    "description": "Coriander (cilantro) leaves, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 23,
+      "proteinG": 2.13,
+      "fatG": 0.52,
+      "saturatedFatG": 0.014,
+      "carbsG": 3.67,
+      "fiberG": 2.8,
+      "sodiumMg": 46,
+      "totalSugarsG": 0.87,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "sprigs",
+        "gramWeight": 20
+      },
+      {
+        "label": "cup",
+        "gramWeight": 4
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:53.735Z"
+  },
+  "170000": {
+    "fdcId": 170000,
+    "description": "Onions, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 40,
+      "proteinG": 1.1,
+      "fatG": 0.1,
+      "saturatedFatG": 0.042,
+      "carbsG": 9.34,
+      "fiberG": 1.7,
+      "sodiumMg": 4,
+      "totalSugarsG": 4.24,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup, chopped",
+        "gramWeight": 160
+      },
+      {
+        "label": "slice, medium (1/8\" thick)",
+        "gramWeight": 14
+      },
+      {
+        "label": "medium (2-1/2\" dia)",
+        "gramWeight": 110
+      },
+      {
+        "label": "large",
+        "gramWeight": 150
+      },
+      {
+        "label": "rings",
+        "gramWeight": 60
+      },
+      {
+        "label": "tbsp chopped",
+        "gramWeight": 10
+      },
+      {
+        "label": "cup, sliced",
+        "gramWeight": 115
+      },
+      {
+        "label": "slice, thin",
+        "gramWeight": 9
+      },
+      {
+        "label": "small",
+        "gramWeight": 70
+      },
+      {
+        "label": "slice, large (1/4\" thick)",
+        "gramWeight": 38
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:42.932Z"
+  },
+  "170005": {
+    "fdcId": 170005,
+    "description": "Onions, spring or scallions (includes tops and bulb), raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 32,
+      "proteinG": 1.83,
+      "fatG": 0.19,
+      "saturatedFatG": 0.032,
+      "carbsG": 7.34,
+      "fiberG": 2.6,
+      "sodiumMg": 16,
+      "totalSugarsG": 2.33,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "small (3\" long)",
+        "gramWeight": 5
+      },
+      {
+        "label": "tbsp chopped",
+        "gramWeight": 6
+      },
+      {
+        "label": "cup, chopped",
+        "gramWeight": 100
+      },
+      {
+        "label": "medium (4-1/8\" long)",
+        "gramWeight": 15
+      },
+      {
+        "label": "large",
+        "gramWeight": 25
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:14.319Z"
+  },
+  "170017": {
+    "fdcId": 170017,
+    "description": "Peas, green, frozen, cooked, boiled, drained, without salt",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 78,
+      "proteinG": 5.15,
+      "fatG": 0.27,
+      "saturatedFatG": 0.049,
+      "carbsG": 14.26,
+      "fiberG": 4.5,
+      "sodiumMg": 72,
+      "totalSugarsG": 4.4,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 80
+      },
+      {
+        "label": "package (10 oz) yields",
+        "gramWeight": 253
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:54.870Z"
+  },
+  "170026": {
+    "fdcId": 170026,
+    "description": "Potatoes, flesh and skin, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 77,
+      "proteinG": 2.05,
+      "fatG": 0.09,
+      "saturatedFatG": 0.025,
+      "carbsG": 17.49,
+      "fiberG": 2.1,
+      "sodiumMg": 6,
+      "totalSugarsG": 0.82,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "Potato small (1-3/4\" to 2-1/2\" dia)",
+        "gramWeight": 170
+      },
+      {
+        "label": "cup, diced",
+        "gramWeight": 75
+      },
+      {
+        "label": "Potato large (3\" to 4-1/4\" dia)",
+        "gramWeight": 369
+      },
+      {
+        "label": "Potato medium (2-1/4\" to 3-1/4\" dia)",
+        "gramWeight": 213
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:19.123Z"
+  },
+  "170051": {
+    "fdcId": 170051,
+    "description": "Tomatoes, red, ripe, canned, packed in tomato juice",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 16,
+      "proteinG": 0.79,
+      "fatG": 0.25,
+      "saturatedFatG": 0.034,
+      "carbsG": 3.47,
+      "fiberG": 1.9,
+      "sodiumMg": 115,
+      "totalSugarsG": 2.55,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 240
+      },
+      {
+        "label": "medium",
+        "gramWeight": 111
+      },
+      {
+        "label": "large",
+        "gramWeight": 164
+      },
+      {
+        "label": "small",
+        "gramWeight": 82
+      },
+      {
+        "label": "can",
+        "gramWeight": 190
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 15
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:11.290Z"
+  },
+  "170108": {
+    "fdcId": 170108,
+    "description": "Peppers, sweet, red, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 26,
+      "proteinG": 0.99,
+      "fatG": 0.3,
+      "saturatedFatG": 0.059,
+      "carbsG": 6.03,
+      "fiberG": 2.1,
+      "sodiumMg": 4,
+      "totalSugarsG": 4.2,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "large (2-1/4 per pound, approx 3-3/4\" long, 3\" dia.)",
+        "gramWeight": 164
+      },
+      {
+        "label": "tablespoon",
+        "gramWeight": 9.3
+      },
+      {
+        "label": "cup, sliced",
+        "gramWeight": 92
+      },
+      {
+        "label": "cup, chopped",
+        "gramWeight": 149
+      },
+      {
+        "label": "ring (3\" dia., 1/4\" thick)",
+        "gramWeight": 10
+      },
+      {
+        "label": "medium (approx 2-3/4\" long, 2-1/2 dia.)",
+        "gramWeight": 119
+      },
+      {
+        "label": "small",
+        "gramWeight": 74
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:44.403Z"
+  },
+  "170150": {
+    "fdcId": 170150,
+    "description": "Seeds, sesame seeds, whole, dried",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 573,
+      "proteinG": 17.73,
+      "fatG": 49.67,
+      "saturatedFatG": 6.957,
+      "carbsG": 23.45,
+      "fiberG": 11.8,
+      "sodiumMg": 11,
+      "totalSugarsG": 0.3,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 144
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 9
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:38.474Z"
+  },
+  "170155": {
+    "fdcId": 170155,
+    "description": "Seeds, sunflower seed butter, without salt",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 617,
+      "proteinG": 17.28,
+      "fatG": 55.2,
+      "saturatedFatG": 4.678,
+      "carbsG": 23.32,
+      "fiberG": 5.7,
+      "sodiumMg": 3,
+      "totalSugarsG": 10.54,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 16
+      },
+      {
+        "label": "oz",
+        "gramWeight": 28.35
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:58.025Z"
+  },
+  "170162": {
+    "fdcId": 170162,
+    "description": "Nuts, cashew nuts, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 553,
+      "proteinG": 18.22,
+      "fatG": 43.85,
+      "saturatedFatG": 7.783,
+      "carbsG": 30.19,
+      "fiberG": 3.3,
+      "sodiumMg": 12,
+      "totalSugarsG": 5.91,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz",
+        "gramWeight": 28.35
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:36.535Z"
+  },
+  "170182": {
+    "fdcId": 170182,
+    "description": "Nuts, pecans",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 691,
+      "proteinG": 9.17,
+      "fatG": 71.97,
+      "saturatedFatG": 6.18,
+      "carbsG": 13.86,
+      "fiberG": 9.6,
+      "sodiumMg": 0,
+      "totalSugarsG": 3.97,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz (19 halves)",
+        "gramWeight": 28.35
+      },
+      {
+        "label": "cup, chopped",
+        "gramWeight": 109
+      },
+      {
+        "label": "cup, halves",
+        "gramWeight": 99
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:55.071Z"
+  },
+  "170184": {
+    "fdcId": 170184,
+    "description": "Nuts, pistachio nuts, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 560,
+      "proteinG": 20.16,
+      "fatG": 45.32,
+      "saturatedFatG": 5.907,
+      "carbsG": 27.17,
+      "fiberG": 10.6,
+      "sodiumMg": 1,
+      "totalSugarsG": 7.66,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz (49 kernels)",
+        "gramWeight": 28.35
+      },
+      {
+        "label": "cup",
+        "gramWeight": 123
+      },
+      {
+        "label": "kernel",
+        "gramWeight": 0.7
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:37.162Z"
+  },
+  "170187": {
+    "fdcId": 170187,
+    "description": "Nuts, walnuts, english",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 654,
+      "proteinG": 15.23,
+      "fatG": 65.21,
+      "saturatedFatG": 6.126,
+      "carbsG": 13.71,
+      "fiberG": 6.7,
+      "sodiumMg": 2,
+      "totalSugarsG": 2.61,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup, ground",
+        "gramWeight": 80
+      },
+      {
+        "label": "cup, chopped",
+        "gramWeight": 117
+      },
+      {
+        "label": "cup, in shell, edible yield (7 nuts)",
+        "gramWeight": 28
+      },
+      {
+        "label": "cup pieces or chips",
+        "gramWeight": 120
+      },
+      {
+        "label": "cup shelled (50 halves)",
+        "gramWeight": 100
+      },
+      {
+        "label": "oz (14 halves)",
+        "gramWeight": 28.35
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:50.065Z"
+  },
+  "170189": {
+    "fdcId": 170189,
+    "description": "Seeds, sesame butter, tahini, from roasted and toasted kernels (most common type)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 595,
+      "proteinG": 17,
+      "fatG": 53.76,
+      "saturatedFatG": 7.529,
+      "carbsG": 21.19,
+      "fiberG": 9.3,
+      "sodiumMg": 115,
+      "totalSugarsG": 0.49,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 15
+      },
+      {
+        "label": "oz",
+        "gramWeight": 28.35
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:37.862Z"
+  },
+  "170276": {
+    "fdcId": 170276,
+    "description": "Syrup, maple, Canadian",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 270,
+      "proteinG": 0,
+      "fatG": 0,
+      "saturatedFatG": null,
+      "carbsG": 67.38,
+      "fiberG": 0,
+      "sodiumMg": 9,
+      "totalSugarsG": 59.92,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "milliliter",
+        "gramWeight": 80
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:42.079Z"
+  },
+  "170284": {
+    "fdcId": 170284,
+    "description": "Barley, pearled, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 352,
+      "proteinG": 9.91,
+      "fatG": 1.16,
+      "saturatedFatG": 0.244,
+      "carbsG": 77.72,
+      "fiberG": 15.6,
+      "sodiumMg": 9,
+      "totalSugarsG": 0.8,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 200
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:31.266Z"
+  },
+  "170393": {
+    "fdcId": 170393,
+    "description": "Carrots, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 41,
+      "proteinG": 0.93,
+      "fatG": 0.24,
+      "saturatedFatG": 0.032,
+      "carbsG": 9.58,
+      "fiberG": 2.8,
+      "sodiumMg": 69,
+      "totalSugarsG": 4.74,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup grated",
+        "gramWeight": 110
+      },
+      {
+        "label": "slice",
+        "gramWeight": 3
+      },
+      {
+        "label": "strip large (3\" long)",
+        "gramWeight": 7
+      },
+      {
+        "label": "small (5-1/2\" long)",
+        "gramWeight": 50
+      },
+      {
+        "label": "medium",
+        "gramWeight": 61
+      },
+      {
+        "label": "large (7-1/4\" to 8-/1/2\" long)",
+        "gramWeight": 72
+      },
+      {
+        "label": "cup chopped",
+        "gramWeight": 128
+      },
+      {
+        "label": "strip medium",
+        "gramWeight": 4
+      },
+      {
+        "label": "cup strips or slices",
+        "gramWeight": 122
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:23.494Z"
+  },
+  "170416": {
+    "fdcId": 170416,
+    "description": "Parsley, fresh",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 36,
+      "proteinG": 2.97,
+      "fatG": 0.79,
+      "saturatedFatG": 0.132,
+      "carbsG": 6.33,
+      "fiberG": 3.3,
+      "sodiumMg": 56,
+      "totalSugarsG": 0.85,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup chopped",
+        "gramWeight": 60
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 3.8
+      },
+      {
+        "label": "sprigs",
+        "gramWeight": 10
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:56.958Z"
+  },
+  "170457": {
+    "fdcId": 170457,
+    "description": "Tomatoes, red, ripe, raw, year round average",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 18,
+      "proteinG": 0.88,
+      "fatG": 0.2,
+      "saturatedFatG": 0.028,
+      "carbsG": 3.89,
+      "fiberG": 1.2,
+      "sodiumMg": 5,
+      "totalSugarsG": 2.63,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "medium whole (2-3/5\" dia)",
+        "gramWeight": 123
+      },
+      {
+        "label": "slice, medium (1/4\" thick)",
+        "gramWeight": 20
+      },
+      {
+        "label": "large whole (3\" dia)",
+        "gramWeight": 182
+      },
+      {
+        "label": "cherry",
+        "gramWeight": 17
+      },
+      {
+        "label": "Italian tomato",
+        "gramWeight": 62
+      },
+      {
+        "label": "slice, thin/small",
+        "gramWeight": 15
+      },
+      {
+        "label": "cup, chopped or sliced",
+        "gramWeight": 180
+      },
+      {
+        "label": "small whole (2-2/5\" dia)",
+        "gramWeight": 91
+      },
+      {
+        "label": "slice, thick/large (1/2\" thick)",
+        "gramWeight": 27
+      },
+      {
+        "label": "cup cherry tomatoes",
+        "gramWeight": 149
+      },
+      {
+        "label": "wedge (1/4 of medium tomato)",
+        "gramWeight": 31
+      },
+      {
+        "label": "NLEA serving",
+        "gramWeight": 148
+      },
+      {
+        "label": "plum tomato",
+        "gramWeight": 62
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:08.385Z"
+  },
+  "170497": {
+    "fdcId": 170497,
+    "description": "Peppers, hot chili, green, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 40,
+      "proteinG": 2,
+      "fatG": 0.2,
+      "saturatedFatG": 0.021,
+      "carbsG": 9.46,
+      "fiberG": 1.5,
+      "sodiumMg": 7,
+      "totalSugarsG": 5.1,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "pepper",
+        "gramWeight": 45
+      },
+      {
+        "label": "cup, chopped or diced",
+        "gramWeight": 75
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:50.458Z"
+  },
+  "170567": {
+    "fdcId": 170567,
+    "description": "Nuts, almonds",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 579,
+      "proteinG": 21.15,
+      "fatG": 49.93,
+      "saturatedFatG": 3.802,
+      "carbsG": 21.55,
+      "fiberG": 12.5,
+      "sodiumMg": 1,
+      "totalSugarsG": 4.35,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz (23 whole kernels)",
+        "gramWeight": 28.35
+      },
+      {
+        "label": "almond",
+        "gramWeight": 1.2
+      },
+      {
+        "label": "cup, whole",
+        "gramWeight": 143
+      },
+      {
+        "label": "cup, slivered",
+        "gramWeight": 108
+      },
+      {
+        "label": "cup, ground",
+        "gramWeight": 95
+      },
+      {
+        "label": "cup, sliced",
+        "gramWeight": 92
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:46.560Z"
+  },
+  "170581": {
+    "fdcId": 170581,
+    "description": "Nuts, hazelnuts or filberts",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 628,
+      "proteinG": 14.95,
+      "fatG": 60.75,
+      "saturatedFatG": 4.464,
+      "carbsG": 16.7,
+      "fiberG": 9.7,
+      "sodiumMg": 0,
+      "totalSugarsG": 4.34,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup, chopped",
+        "gramWeight": 115
+      },
+      {
+        "label": "nuts",
+        "gramWeight": 14
+      },
+      {
+        "label": "cup, whole",
+        "gramWeight": 135
+      },
+      {
+        "label": "cup, ground",
+        "gramWeight": 75
+      },
+      {
+        "label": "oz (21 whole kernels)",
+        "gramWeight": 28.35
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:53.662Z"
+  },
+  "170859": {
+    "fdcId": 170859,
+    "description": "Cream, fluid, heavy whipping",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 340,
+      "proteinG": 2.84,
+      "fatG": 36.08,
+      "saturatedFatG": 23.032,
+      "carbsG": 2.84,
+      "fiberG": 0,
+      "sodiumMg": 27,
+      "totalSugarsG": 2.92,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup, whipped",
+        "gramWeight": 120
+      },
+      {
+        "label": "cup, fluid (yields 2 cups whipped)",
+        "gramWeight": 238
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 15
+      },
+      {
+        "label": "fl oz",
+        "gramWeight": 29.8
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:06:52.785Z"
+  },
+  "170903": {
+    "fdcId": 170903,
+    "description": "Yogurt, Greek, plain, lowfat",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 73,
+      "proteinG": 9.95,
+      "fatG": 1.92,
+      "saturatedFatG": 1.23,
+      "carbsG": 3.94,
+      "fiberG": 0,
+      "sodiumMg": 34,
+      "totalSugarsG": 3.56,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "container (7 oz)",
+        "gramWeight": 200
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:06:56.003Z"
+  },
+  "170923": {
+    "fdcId": 170923,
+    "description": "Spices, cumin seed",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 375,
+      "proteinG": 17.81,
+      "fatG": 22.27,
+      "saturatedFatG": 1.535,
+      "carbsG": 44.24,
+      "fiberG": 10.5,
+      "sodiumMg": 168,
+      "totalSugarsG": 2.25,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tsp, whole",
+        "gramWeight": 2.1
+      },
+      {
+        "label": "tbsp, whole",
+        "gramWeight": 6
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:49.196Z"
+  },
+  "170931": {
+    "fdcId": 170931,
+    "description": "Spices, pepper, black",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 251,
+      "proteinG": 10.39,
+      "fatG": 3.26,
+      "saturatedFatG": 1.392,
+      "carbsG": 63.95,
+      "fiberG": 25.3,
+      "sodiumMg": 20,
+      "totalSugarsG": 0.64,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp, ground",
+        "gramWeight": 6.9
+      },
+      {
+        "label": "dash",
+        "gramWeight": 0.1
+      },
+      {
+        "label": "tsp, ground",
+        "gramWeight": 2.3
+      },
+      {
+        "label": "tsp, whole",
+        "gramWeight": 2.9
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:47.932Z"
+  },
+  "171009": {
+    "fdcId": 171009,
+    "description": "Salad dressing, mayonnaise, regular",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 680,
+      "proteinG": 0.96,
+      "fatG": 74.85,
+      "saturatedFatG": 11.703,
+      "carbsG": 0.57,
+      "fiberG": 0,
+      "sodiumMg": 635,
+      "totalSugarsG": 0.57,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 13.8
+      },
+      {
+        "label": "cup",
+        "gramWeight": 220
+      },
+      {
+        "label": "packet",
+        "gramWeight": 10
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:41.305Z"
+  },
+  "171077": {
+    "fdcId": 171077,
+    "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 120,
+      "proteinG": 22.5,
+      "fatG": 2.62,
+      "saturatedFatG": 0.563,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 45,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz",
+        "gramWeight": 113
+      },
+      {
+        "label": "package",
+        "gramWeight": 926
+      },
+      {
+        "label": "piece",
+        "gramWeight": 272
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:19.449Z"
+  },
+  "171167": {
+    "fdcId": 171167,
+    "description": "Sauce, teriyaki, ready-to-serve",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 89,
+      "proteinG": 5.93,
+      "fatG": 0.02,
+      "saturatedFatG": 0,
+      "carbsG": 15.56,
+      "fiberG": 0.1,
+      "sodiumMg": 3833,
+      "totalSugarsG": 14.1,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 18
+      },
+      {
+        "label": "fl oz",
+        "gramWeight": 36
+      },
+      {
+        "label": "cup",
+        "gramWeight": 288
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:39.340Z"
+  },
+  "171275": {
+    "fdcId": 171275,
+    "description": "Milk, canned, condensed, sweetened",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 321,
+      "proteinG": 7.91,
+      "fatG": 8.7,
+      "saturatedFatG": 5.486,
+      "carbsG": 54.4,
+      "fiberG": 0,
+      "sodiumMg": 127,
+      "totalSugarsG": 54.4,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "fl oz",
+        "gramWeight": 38.2
+      },
+      {
+        "label": "cup",
+        "gramWeight": 306
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:35.999Z"
+  },
+  "171287": {
+    "fdcId": 171287,
+    "description": "Egg, whole, raw, fresh",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 143,
+      "proteinG": 12.56,
+      "fatG": 9.51,
+      "saturatedFatG": 3.126,
+      "carbsG": 0.72,
+      "fiberG": 0,
+      "sodiumMg": 142,
+      "totalSugarsG": 0.37,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup (4.86 large eggs)",
+        "gramWeight": 243
+      },
+      {
+        "label": "medium",
+        "gramWeight": 44
+      },
+      {
+        "label": "extra large",
+        "gramWeight": 56
+      },
+      {
+        "label": "small",
+        "gramWeight": 38
+      },
+      {
+        "label": "jumbo",
+        "gramWeight": 63
+      },
+      {
+        "label": "large",
+        "gramWeight": 50
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:38.413Z"
+  },
+  "171314": {
+    "fdcId": 171314,
+    "description": "Butter, Clarified butter (ghee)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 900,
+      "proteinG": 0,
+      "fatG": 100,
+      "saturatedFatG": 60,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 0,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [],
+    "fetchedAt": "2026-12-30T07:06:58.999Z"
+  },
+  "171319": {
+    "fdcId": 171319,
+    "description": "Spices, chili powder",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 282,
+      "proteinG": 13.46,
+      "fatG": 14.28,
+      "saturatedFatG": 2.462,
+      "carbsG": 49.7,
+      "fiberG": 34.8,
+      "sodiumMg": 2867,
+      "totalSugarsG": 7.19,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 8
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 2.7
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:55.173Z"
+  },
+  "171320": {
+    "fdcId": 171320,
+    "description": "Spices, cinnamon, ground",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 247,
+      "proteinG": 3.99,
+      "fatG": 1.24,
+      "saturatedFatG": 0.345,
+      "carbsG": 80.59,
+      "fiberG": 53.1,
+      "sodiumMg": 10,
+      "totalSugarsG": 2.17,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tsp",
+        "gramWeight": 2.6
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 7.8
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:56.816Z"
+  },
+  "171328": {
+    "fdcId": 171328,
+    "description": "Spices, oregano, dried",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 265,
+      "proteinG": 9,
+      "fatG": 4.28,
+      "saturatedFatG": 1.551,
+      "carbsG": 68.92,
+      "fiberG": 42.5,
+      "sodiumMg": 25,
+      "totalSugarsG": 4.09,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tsp, leaves",
+        "gramWeight": 1
+      },
+      {
+        "label": "tsp, ground",
+        "gramWeight": 1.8
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:12:05.801Z"
+  },
+  "171329": {
+    "fdcId": 171329,
+    "description": "Spices, paprika",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 282,
+      "proteinG": 14.14,
+      "fatG": 12.89,
+      "saturatedFatG": 2.14,
+      "carbsG": 53.99,
+      "fiberG": 34.9,
+      "sodiumMg": 68,
+      "totalSugarsG": 10.34,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 6.8
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 2.3
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:53.673Z"
+  },
+  "171411": {
+    "fdcId": 171411,
+    "description": "Oil, soybean, salad or cooking",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 884,
+      "proteinG": 0,
+      "fatG": 100,
+      "saturatedFatG": 15.65,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 0,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 13.6
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 4.5
+      },
+      {
+        "label": "cup",
+        "gramWeight": 218
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:25.200Z"
+  },
+  "171412": {
+    "fdcId": 171412,
+    "description": "Oil, coconut",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 892,
+      "proteinG": 0,
+      "fatG": 99.06,
+      "saturatedFatG": 82.475,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 0,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 218
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 4.5
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 13.6
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:46.744Z"
+  },
+  "171413": {
+    "fdcId": 171413,
+    "description": "Oil, olive, salad or cooking",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 884,
+      "proteinG": 0,
+      "fatG": 100,
+      "saturatedFatG": 13.808,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 2,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tablespoon",
+        "gramWeight": 13.5
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 4.5
+      },
+      {
+        "label": "cup",
+        "gramWeight": 216
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:21.430Z"
+  },
+  "171505": {
+    "fdcId": 171505,
+    "description": "Turkey, Ground, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 148,
+      "proteinG": 19.66,
+      "fatG": 7.66,
+      "saturatedFatG": 2.024,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 58,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "lb",
+        "gramWeight": 453.6
+      },
+      {
+        "label": "patty, 4 oz",
+        "gramWeight": 114
+      },
+      {
+        "label": "oz",
+        "gramWeight": 113
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:34.981Z"
+  },
+  "171610": {
+    "fdcId": 171610,
+    "description": "Sauce, worcestershire",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 77,
+      "proteinG": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "carbsG": 19.17,
+      "fiberG": 0,
+      "sodiumMg": 1300,
+      "totalSugarsG": 10.03,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 275
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 17
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:12.787Z"
+  },
+  "171705": {
+    "fdcId": 171705,
+    "description": "Avocados, raw, all commercial varieties",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 160,
+      "proteinG": 2,
+      "fatG": 14.66,
+      "saturatedFatG": 2.126,
+      "carbsG": 8.53,
+      "fiberG": 6.7,
+      "sodiumMg": 7,
+      "totalSugarsG": 0.66,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup, pureed",
+        "gramWeight": 230
+      },
+      {
+        "label": "cup, cubes",
+        "gramWeight": 150
+      },
+      {
+        "label": "cup, sliced",
+        "gramWeight": 146
+      },
+      {
+        "label": "NLEA Serving",
+        "gramWeight": 50
+      },
+      {
+        "label": "avocado, NS as to Florida or California",
+        "gramWeight": 201
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:07.344Z"
+  },
+  "171796": {
+    "fdcId": 171796,
+    "description": "Beef, ground, 85% lean meat / 15% fat, raw (Includes foods for USDA's Food Distribution Program)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 215,
+      "proteinG": 18.59,
+      "fatG": 15,
+      "saturatedFatG": 5.715,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 66,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz",
+        "gramWeight": 113
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:42.147Z"
+  },
+  "172183": {
+    "fdcId": 172183,
+    "description": "Egg, white, raw, fresh",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 52,
+      "proteinG": 10.9,
+      "fatG": 0.17,
+      "saturatedFatG": 0,
+      "carbsG": 0.73,
+      "fiberG": 0,
+      "sodiumMg": 166,
+      "totalSugarsG": 0.71,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 243
+      },
+      {
+        "label": "large",
+        "gramWeight": 33
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:39.859Z"
+  },
+  "172231": {
+    "fdcId": 172231,
+    "description": "Spices, turmeric, ground",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 312,
+      "proteinG": 9.68,
+      "fatG": 3.25,
+      "saturatedFatG": 1.838,
+      "carbsG": 67.14,
+      "fiberG": 22.7,
+      "sodiumMg": 27,
+      "totalSugarsG": 3.21,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tsp",
+        "gramWeight": 3
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 9.4
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:52.105Z"
+  },
+  "172232": {
+    "fdcId": 172232,
+    "description": "Basil, fresh",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 23,
+      "proteinG": 3.15,
+      "fatG": 0.64,
+      "saturatedFatG": 0.041,
+      "carbsG": 2.65,
+      "fiberG": 1.6,
+      "sodiumMg": 4,
+      "totalSugarsG": 0.3,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp, chopped",
+        "gramWeight": 5.3
+      },
+      {
+        "label": "leaves",
+        "gramWeight": 2.5
+      },
+      {
+        "label": "cup leaves, whole",
+        "gramWeight": 6
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:00.265Z"
+  },
+  "172237": {
+    "fdcId": 172237,
+    "description": "Vinegar, distilled",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 18,
+      "proteinG": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "carbsG": 0.04,
+      "fiberG": 0,
+      "sodiumMg": 2,
+      "totalSugarsG": 0.04,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 14.9
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 5
+      },
+      {
+        "label": "cup",
+        "gramWeight": 238
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:12:04.305Z"
+  },
+  "172421": {
+    "fdcId": 172421,
+    "description": "Lentils, mature seeds, cooked, boiled, without salt",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 116,
+      "proteinG": 9.02,
+      "fatG": 0.38,
+      "saturatedFatG": 0.053,
+      "carbsG": 20.13,
+      "fiberG": 7.9,
+      "sodiumMg": 2,
+      "totalSugarsG": 1.8,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 198
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 12.3
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:41.430Z"
+  },
+  "172442": {
+    "fdcId": 172442,
+    "description": "Miso",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 198,
+      "proteinG": 12.79,
+      "fatG": 6.01,
+      "saturatedFatG": 1.025,
+      "carbsG": 25.37,
+      "fiberG": 5.4,
+      "sodiumMg": 3728,
+      "totalSugarsG": 6.2,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 275
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 17
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:48.268Z"
+  },
+  "172446": {
+    "fdcId": 172446,
+    "description": "Soymilk, original and vanilla, unfortified",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 54,
+      "proteinG": 3.27,
+      "fatG": 1.75,
+      "saturatedFatG": 0.205,
+      "carbsG": 6.28,
+      "fiberG": 0.6,
+      "sodiumMg": 51,
+      "totalSugarsG": 3.99,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "fl oz",
+        "gramWeight": 30.6
+      },
+      {
+        "label": "cup",
+        "gramWeight": 243
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:46.886Z"
+  },
+  "172448": {
+    "fdcId": 172448,
+    "description": "Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 78,
+      "proteinG": 9.04,
+      "fatG": 4.17,
+      "saturatedFatG": 0.793,
+      "carbsG": 2.85,
+      "fiberG": 0.9,
+      "sodiumMg": 12,
+      "totalSugarsG": 0.6,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "block",
+        "gramWeight": 81
+      },
+      {
+        "label": "cup",
+        "gramWeight": 126
+      },
+      {
+        "label": "block",
+        "gramWeight": 91
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:39.841Z"
+  },
+  "172473": {
+    "fdcId": 172473,
+    "description": "Soy sauce made from soy and wheat (shoyu), low sodium",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 57,
+      "proteinG": 9.05,
+      "fatG": 0.3,
+      "saturatedFatG": 0.035,
+      "carbsG": 5.59,
+      "fiberG": 0.7,
+      "sodiumMg": 3598,
+      "totalSugarsG": 0.5,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tsp",
+        "gramWeight": 4.5
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 14.2
+      },
+      {
+        "label": "cup",
+        "gramWeight": 255
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:34.878Z"
+  },
+  "172804": {
+    "fdcId": 172804,
+    "description": "Leavening agents, baking powder, double-acting, straight phosphate",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 51,
+      "proteinG": 0.1,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "carbsG": 24.1,
+      "fiberG": 0.2,
+      "sodiumMg": 7893,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tsp",
+        "gramWeight": 2.3
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 4.6
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:12:01.360Z"
+  },
+  "172886": {
+    "fdcId": 172886,
+    "description": "Sauce, hoisin, ready-to-serve",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 220,
+      "proteinG": 3.31,
+      "fatG": 3.39,
+      "saturatedFatG": 0.568,
+      "carbsG": 44.08,
+      "fiberG": 2.8,
+      "sodiumMg": 1615,
+      "totalSugarsG": 27.26,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 16
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:37.925Z"
+  },
+  "173180": {
+    "fdcId": 173180,
+    "description": "Beverages, Protein powder whey based",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 352,
+      "proteinG": 78.13,
+      "fatG": 1.56,
+      "saturatedFatG": 0.781,
+      "carbsG": 6.25,
+      "fiberG": 3.1,
+      "sodiumMg": 156,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 32
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:35.825Z"
+  },
+  "173410": {
+    "fdcId": 173410,
+    "description": "Butter, salted",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 717,
+      "proteinG": 0.85,
+      "fatG": 81.11,
+      "saturatedFatG": 51.368,
+      "carbsG": 0.06,
+      "fiberG": 0,
+      "sodiumMg": 643,
+      "totalSugarsG": 0.06,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "pat (1\" sq, 1/3\" high)",
+        "gramWeight": 5
+      },
+      {
+        "label": "stick",
+        "gramWeight": 113
+      },
+      {
+        "label": "cup",
+        "gramWeight": 227
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 14.2
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:06:57.659Z"
+  },
+  "173418": {
+    "fdcId": 173418,
+    "description": "Cheese, cream",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 350,
+      "proteinG": 6.15,
+      "fatG": 34.44,
+      "saturatedFatG": 20.213,
+      "carbsG": 5.52,
+      "fiberG": 0,
+      "sodiumMg": 314,
+      "totalSugarsG": 3.76,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cubic inch",
+        "gramWeight": 16
+      },
+      {
+        "label": "cup",
+        "gramWeight": 232
+      },
+      {
+        "label": "tbsp, whipped",
+        "gramWeight": 10
+      },
+      {
+        "label": "package, small (3 oz)",
+        "gramWeight": 85
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 14.5
+      },
+      {
+        "label": "oz",
+        "gramWeight": 28.35
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:34.522Z"
+  },
+  "173420": {
+    "fdcId": 173420,
+    "description": "Cheese, feta",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 265,
+      "proteinG": 14.21,
+      "fatG": 21.49,
+      "saturatedFatG": 13.3,
+      "carbsG": 3.88,
+      "fiberG": 0,
+      "sodiumMg": 1139,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup, crumbled",
+        "gramWeight": 150
+      },
+      {
+        "label": "oz",
+        "gramWeight": 28.35
+      },
+      {
+        "label": "cubic inch",
+        "gramWeight": 17
+      },
+      {
+        "label": "wedge (1.33 oz)",
+        "gramWeight": 38
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:31.576Z"
+  },
+  "173468": {
+    "fdcId": 173468,
+    "description": "Salt, table",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 38758,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 292
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 6
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 18
+      },
+      {
+        "label": "dash",
+        "gramWeight": 0.4
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:45.307Z"
+  },
+  "173471": {
+    "fdcId": 173471,
+    "description": "Vanilla extract",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 288,
+      "proteinG": 0.06,
+      "fatG": 0.06,
+      "saturatedFatG": 0.01,
+      "carbsG": 12.65,
+      "fiberG": 0,
+      "sodiumMg": 9,
+      "totalSugarsG": 12.65,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tsp",
+        "gramWeight": 4.2
+      },
+      {
+        "label": "cup",
+        "gramWeight": 208
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 13
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:59.882Z"
+  },
+  "173627": {
+    "fdcId": 173627,
+    "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 121,
+      "proteinG": 19.66,
+      "fatG": 4.12,
+      "saturatedFatG": 1.097,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 95,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz",
+        "gramWeight": 113
+      },
+      {
+        "label": "thigh without skin",
+        "gramWeight": 149
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:22.396Z"
+  },
+  "173735": {
+    "fdcId": 173735,
+    "description": "Beans, black, mature seeds, cooked, boiled, without salt",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 132,
+      "proteinG": 8.86,
+      "fatG": 0.54,
+      "saturatedFatG": 0.139,
+      "carbsG": 23.71,
+      "fiberG": 8.7,
+      "sodiumMg": 1,
+      "totalSugarsG": 0.32,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 172
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:44.825Z"
+  },
+  "173757": {
+    "fdcId": 173757,
+    "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 164,
+      "proteinG": 8.86,
+      "fatG": 2.59,
+      "saturatedFatG": 0.269,
+      "carbsG": 27.42,
+      "fiberG": 7.6,
+      "sodiumMg": 7,
+      "totalSugarsG": 4.8,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 164
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:37.785Z"
+  },
+  "173806": {
+    "fdcId": 173806,
+    "description": "Peanuts, all types, dry-roasted, without salt",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 587,
+      "proteinG": 24.35,
+      "fatG": 49.66,
+      "saturatedFatG": 7.723,
+      "carbsG": 21.26,
+      "fiberG": 8.4,
+      "sodiumMg": 6,
+      "totalSugarsG": 4.9,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz",
+        "gramWeight": 28.35
+      },
+      {
+        "label": "cup",
+        "gramWeight": 146
+      },
+      {
+        "label": "peanut",
+        "gramWeight": 1
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:43.390Z"
+  },
+  "173904": {
+    "fdcId": 173904,
+    "description": "Cereals, oats, regular and quick, not fortified, dry",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 379,
+      "proteinG": 13.15,
+      "fatG": 6.52,
+      "saturatedFatG": 1.11,
+      "carbsG": 67.7,
+      "fiberG": 10.1,
+      "sodiumMg": 6,
+      "totalSugarsG": 0.99,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 81
+      },
+      {
+        "label": "cup",
+        "gramWeight": 27
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:28.544Z"
+  },
+  "173944": {
+    "fdcId": 173944,
+    "description": "Bananas, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 89,
+      "proteinG": 1.09,
+      "fatG": 0.33,
+      "saturatedFatG": 0.112,
+      "carbsG": 22.84,
+      "fiberG": 2.6,
+      "sodiumMg": 1,
+      "totalSugarsG": 12.23,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "NLEA serving",
+        "gramWeight": 126
+      },
+      {
+        "label": "extra large (9\" or longer)",
+        "gramWeight": 152
+      },
+      {
+        "label": "large (8\" to 8-7/8\" long)",
+        "gramWeight": 136
+      },
+      {
+        "label": "cup, sliced",
+        "gramWeight": 150
+      },
+      {
+        "label": "small (6\" to 6-7/8\" long)",
+        "gramWeight": 101
+      },
+      {
+        "label": "extra small (less than 6\" long)",
+        "gramWeight": 81
+      },
+      {
+        "label": "medium (7\" to 7-7/8\" long)",
+        "gramWeight": 118
+      },
+      {
+        "label": "cup, mashed",
+        "gramWeight": 225
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:17.447Z"
+  },
+  "174183": {
+    "fdcId": 174183,
+    "description": "Fish, anchovy, european, canned in oil, drained solids",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 210,
+      "proteinG": 28.89,
+      "fatG": 9.71,
+      "saturatedFatG": 2.203,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 3668,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz, boneless",
+        "gramWeight": 28.35
+      },
+      {
+        "label": "anchovies",
+        "gramWeight": 20
+      },
+      {
+        "label": "anchovy",
+        "gramWeight": 4
+      },
+      {
+        "label": "can (2 oz)",
+        "gramWeight": 45
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:06.732Z"
+  },
+  "174191": {
+    "fdcId": 174191,
+    "description": "Fish, cod, Pacific, raw (may have been previously frozen)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 69,
+      "proteinG": 15.27,
+      "fatG": 0.41,
+      "saturatedFatG": 0.085,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 303,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz",
+        "gramWeight": 85
+      },
+      {
+        "label": "fillet",
+        "gramWeight": 116
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:04.477Z"
+  },
+  "174210": {
+    "fdcId": 174210,
+    "description": "Crustaceans, shrimp, mixed species, raw (may contain additives to retain moisture)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 71,
+      "proteinG": 13.61,
+      "fatG": 1.01,
+      "saturatedFatG": 0.261,
+      "carbsG": 0.91,
+      "fiberG": 0,
+      "sodiumMg": 566,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "large",
+        "gramWeight": 28
+      },
+      {
+        "label": "medium",
+        "gramWeight": 6
+      },
+      {
+        "label": "small",
+        "gramWeight": 5
+      },
+      {
+        "label": "oz",
+        "gramWeight": 85
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:41.444Z"
+  },
+  "174266": {
+    "fdcId": 174266,
+    "description": "Peanut butter, smooth style, with salt (Includes foods for USDA's Food Distribution Program)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 598,
+      "proteinG": 22.21,
+      "fatG": 51.36,
+      "saturatedFatG": 10.325,
+      "carbsG": 22.31,
+      "fiberG": 5,
+      "sodiumMg": 426,
+      "totalSugarsG": 10.49,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 258
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 32
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:45.021Z"
+  },
+  "174277": {
+    "fdcId": 174277,
+    "description": "Soy sauce made from soy and wheat (shoyu)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 53,
+      "proteinG": 8.14,
+      "fatG": 0.57,
+      "saturatedFatG": 0.073,
+      "carbsG": 4.93,
+      "fiberG": 0.8,
+      "sodiumMg": 5493,
+      "totalSugarsG": 0.4,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "individual packet",
+        "gramWeight": 8.9
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 16
+      },
+      {
+        "label": "tsp",
+        "gramWeight": 5.3
+      },
+      {
+        "label": "cup",
+        "gramWeight": 255
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:33.329Z"
+  },
+  "174278": {
+    "fdcId": 174278,
+    "description": "Soy sauce made from soy (tamari)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 60,
+      "proteinG": 10.51,
+      "fatG": 0.1,
+      "saturatedFatG": 0.011,
+      "carbsG": 5.57,
+      "fiberG": 0.8,
+      "sodiumMg": 5586,
+      "totalSugarsG": 1.7,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tsp",
+        "gramWeight": 6
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 18
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:36.396Z"
+  },
+  "174529": {
+    "fdcId": 174529,
+    "description": "Sauce, oyster, ready-to-serve",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 51,
+      "proteinG": 1.35,
+      "fatG": 0.25,
+      "saturatedFatG": 0.043,
+      "carbsG": 10.92,
+      "fiberG": 0.3,
+      "sodiumMg": 2733,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 18
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:09.819Z"
+  },
+  "174531": {
+    "fdcId": 174531,
+    "description": "Sauce, fish, ready-to-serve",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 35,
+      "proteinG": 5.06,
+      "fatG": 0.01,
+      "saturatedFatG": 0.003,
+      "carbsG": 3.64,
+      "fiberG": 0,
+      "sodiumMg": 7851,
+      "totalSugarsG": 3.64,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 18
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:11.344Z"
+  },
+  "174924": {
+    "fdcId": 174924,
+    "description": "Bread, white, commercially prepared (includes soft bread crumbs)",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 266,
+      "proteinG": 8.85,
+      "fatG": 3.33,
+      "saturatedFatG": 0.698,
+      "carbsG": 49.42,
+      "fiberG": 2.7,
+      "sodiumMg": 490,
+      "totalSugarsG": 5.67,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "slice",
+        "gramWeight": 29
+      },
+      {
+        "label": "slice crust not eaten",
+        "gramWeight": 12
+      },
+      {
+        "label": "cup, cubes",
+        "gramWeight": 35
+      },
+      {
+        "label": "cup, crumbs",
+        "gramWeight": 45
+      },
+      {
+        "label": "slice, thin",
+        "gramWeight": 20
+      },
+      {
+        "label": "slice, very thin",
+        "gramWeight": 15
+      },
+      {
+        "label": "slice",
+        "gramWeight": 25
+      },
+      {
+        "label": "slice, large",
+        "gramWeight": 30
+      },
+      {
+        "label": "slice thin, crust not eaten",
+        "gramWeight": 9
+      },
+      {
+        "label": "oz",
+        "gramWeight": 28.35
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:16:39.108Z"
+  },
+  "174928": {
+    "fdcId": 174928,
+    "description": "Bread, crumbs, dry, grated, plain",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 395,
+      "proteinG": 13.35,
+      "fatG": 5.3,
+      "saturatedFatG": 1.203,
+      "carbsG": 71.98,
+      "fiberG": 4.5,
+      "sodiumMg": 732,
+      "totalSugarsG": 6.2,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 108
+      },
+      {
+        "label": "oz",
+        "gramWeight": 28.35
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:11.971Z"
+  },
+  "175167": {
+    "fdcId": 175167,
+    "description": "Fish, salmon, Atlantic, farmed, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 208,
+      "proteinG": 20.42,
+      "fatG": 13.42,
+      "saturatedFatG": 3.05,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 59,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "oz",
+        "gramWeight": 85
+      },
+      {
+        "label": "fillet",
+        "gramWeight": 198
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:49.599Z"
+  },
+  "175194": {
+    "fdcId": 175194,
+    "description": "Beans, kidney, red, mature seeds, cooked, boiled, without salt",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 127,
+      "proteinG": 8.67,
+      "fatG": 0.5,
+      "saturatedFatG": 0.072,
+      "carbsG": 22.8,
+      "fiberG": 7.4,
+      "sodiumMg": 2,
+      "totalSugarsG": 0.32,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tbsp",
+        "gramWeight": 11
+      },
+      {
+        "label": "cup",
+        "gramWeight": 177
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:47.716Z"
+  },
+  "175203": {
+    "fdcId": 175203,
+    "description": "Beans, white, mature seeds, cooked, boiled, without salt",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 139,
+      "proteinG": 9.73,
+      "fatG": 0.35,
+      "saturatedFatG": 0.091,
+      "carbsG": 25.09,
+      "fiberG": 6.3,
+      "sodiumMg": 6,
+      "totalSugarsG": 0.34,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 179
+      },
+      {
+        "label": "tbsp",
+        "gramWeight": 11.2
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:50.604Z"
+  },
+  "175264": {
+    "fdcId": 175264,
+    "description": "Lamb, New Zealand, imported, square-cut shoulder, separable lean only, raw",
+    "dataType": "SR Legacy",
+    "per100g": {
+      "energyKcal": 154,
+      "proteinG": 19.72,
+      "fatG": 8.3,
+      "saturatedFatG": 3.371,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 73,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "serving",
+        "gramWeight": 115
+      },
+      {
+        "label": "oz",
+        "gramWeight": 113
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:28.076Z"
+  },
+  "321358": {
+    "fdcId": 321358,
+    "description": "Hummus, commercial",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 229,
+      "proteinG": 7.35,
+      "fatG": 17.1,
+      "saturatedFatG": 2.22,
+      "carbsG": 14.9,
+      "fiberG": 5.4,
+      "sodiumMg": 438,
+      "totalSugarsG": 0.34,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tablespoon",
+        "gramWeight": 33.9
+      },
+      {
+        "label": "RACC",
+        "gramWeight": 30
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:07.242Z"
+  },
+  "325036": {
+    "fdcId": 325036,
+    "description": "Cheese, parmesan, grated",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 421,
+      "proteinG": 29.6,
+      "fatG": 28,
+      "saturatedFatG": 15.5,
+      "carbsG": 12.4,
+      "fiberG": null,
+      "sodiumMg": 1750,
+      "totalSugarsG": 0.07,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "tablespoon",
+        "gramWeight": 7.6
+      },
+      {
+        "label": "RACC",
+        "gramWeight": 5
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:30.148Z"
+  },
+  "328637": {
+    "fdcId": 328637,
+    "description": "Cheese, cheddar",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 408,
+      "proteinG": 23.3,
+      "fatG": 34,
+      "saturatedFatG": 19.2,
+      "carbsG": 2.44,
+      "fiberG": null,
+      "sodiumMg": 654,
+      "totalSugarsG": 0.33,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "slice",
+        "gramWeight": 17
+      },
+      {
+        "label": "cup",
+        "gramWeight": 105
+      },
+      {
+        "label": "RACC",
+        "gramWeight": 30
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:13.210Z"
+  },
+  "329370": {
+    "fdcId": 329370,
+    "description": "Cheese, mozzarella, low moisture, part-skim",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 298,
+      "proteinG": 23.7,
+      "fatG": 20.4,
+      "saturatedFatG": 11.7,
+      "carbsG": 4.44,
+      "fiberG": null,
+      "sodiumMg": 699,
+      "totalSugarsG": 1.81,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 86.2
+      },
+      {
+        "label": "RACC",
+        "gramWeight": 30
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:25.047Z"
+  },
+  "334194": {
+    "fdcId": 334194,
+    "description": "Fish, tuna, light, canned in water, drained solids",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 90,
+      "proteinG": 19,
+      "fatG": 0.94,
+      "saturatedFatG": 0.224,
+      "carbsG": 0.08,
+      "fiberG": null,
+      "sodiumMg": 219,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "total can contents",
+        "gramWeight": 142
+      },
+      {
+        "label": "drained solids",
+        "gramWeight": 107
+      },
+      {
+        "label": "RACC",
+        "gramWeight": 85
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:09:02.446Z"
+  },
+  "746772": {
+    "fdcId": 746772,
+    "description": "Milk, lowfat, fluid, 1% milkfat, with added vitamin A and vitamin D",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 43,
+      "proteinG": 3.38,
+      "fatG": 0.95,
+      "saturatedFatG": 0.568,
+      "carbsG": 5.18,
+      "fiberG": null,
+      "sodiumMg": 39,
+      "totalSugarsG": 4.96,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 246
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:06:51.122Z"
+  },
+  "746782": {
+    "fdcId": 746782,
+    "description": "Milk, whole, 3.25% milkfat, with added vitamin D",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 60,
+      "proteinG": 3.27,
+      "fatG": 3.2,
+      "saturatedFatG": 1.86,
+      "carbsG": 4.63,
+      "fiberG": null,
+      "sodiumMg": 38,
+      "totalSugarsG": 4.81,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "cup",
+        "gramWeight": 249
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:06:40.535Z"
+  },
+  "746784": {
+    "fdcId": 746784,
+    "description": "Sugars, granulated",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 385,
+      "proteinG": 0,
+      "fatG": 0.32,
+      "saturatedFatG": null,
+      "carbsG": 99.6,
+      "fiberG": null,
+      "sodiumMg": 1,
+      "totalSugarsG": 99.8,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "teaspoon",
+        "gramWeight": 4
+      },
+      {
+        "label": "cup",
+        "gramWeight": 188
+      },
+      {
+        "label": "RACC",
+        "gramWeight": 8
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:11:32.898Z"
+  },
+  "747447": {
+    "fdcId": 747447,
+    "description": "Broccoli, raw",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 31,
+      "proteinG": 2.57,
+      "fatG": 0.34,
+      "saturatedFatG": 0.039,
+      "carbsG": 6.27,
+      "fiberG": 2.4,
+      "sodiumMg": 36,
+      "totalSugarsG": 1.4,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "chopped",
+        "gramWeight": 76
+      },
+      {
+        "label": "RACC",
+        "gramWeight": 85
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:40.031Z"
+  },
+  "2259793": {
+    "fdcId": 2259793,
+    "description": "Yogurt, plain, whole milk",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 77.952,
+      "proteinG": 3.824,
+      "fatG": 4.484,
+      "saturatedFatG": 2.316,
+      "carbsG": 5.575,
+      "fiberG": null,
+      "sodiumMg": 41.78,
+      "totalSugarsG": 4.094,
+      "addedSugarsG": null
+    },
+    "energySource": "2047",
+    "portions": [
+      {
+        "label": "RACC",
+        "gramWeight": 170
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:06:54.530Z"
+  },
+  "2685580": {
+    "fdcId": 2685580,
+    "description": "Tomato, paste, canned, without salt added",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 104.283,
+      "proteinG": 4.234,
+      "fatG": 0.733,
+      "saturatedFatG": null,
+      "carbsG": 20.188,
+      "fiberG": 4.704,
+      "sodiumMg": 61.15,
+      "totalSugarsG": 11.693,
+      "addedSugarsG": null
+    },
+    "energySource": "2047",
+    "portions": [
+      {
+        "label": "RACC",
+        "gramWeight": 30
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:10:15.669Z"
+  },
+  "2705413": {
+    "fdcId": 2705413,
+    "description": "Coconut milk",
+    "dataType": "Survey (FNDDS)",
+    "per100g": {
+      "energyKcal": 31,
+      "proteinG": 0.21,
+      "fatG": 2.08,
+      "saturatedFatG": 2.08,
+      "carbsG": 2.92,
+      "fiberG": 0,
+      "sodiumMg": 19,
+      "totalSugarsG": 2.5,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "10205",
+        "gramWeight": 244
+      },
+      {
+        "label": "63480",
+        "gramWeight": 2.5
+      },
+      {
+        "label": "90000",
+        "gramWeight": 244
+      },
+      {
+        "label": "30000",
+        "gramWeight": 30.5
+      },
+      {
+        "label": "63546",
+        "gramWeight": 61
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:56.472Z"
+  },
+  "2705740": {
+    "fdcId": 2705740,
+    "description": "Cheese, paneer",
+    "dataType": "Survey (FNDDS)",
+    "per100g": {
+      "energyKcal": 299,
+      "proteinG": 15.9,
+      "fatG": 15.5,
+      "saturatedFatG": 9.02,
+      "carbsG": 22.5,
+      "fiberG": 0,
+      "sodiumMg": 185,
+      "totalSugarsG": 23.3,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "10205",
+        "gramWeight": 246
+      },
+      {
+        "label": "90000",
+        "gramWeight": 123
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:07:32.867Z"
+  },
+  "2707613": {
+    "fdcId": 2707613,
+    "description": "Bread, naan",
+    "dataType": "Survey (FNDDS)",
+    "per100g": {
+      "energyKcal": 311,
+      "proteinG": 11.1,
+      "fatG": 7.28,
+      "saturatedFatG": 3.16,
+      "carbsG": 50.2,
+      "fiberG": 5.2,
+      "sodiumMg": 508,
+      "totalSugarsG": 3.7,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "90000",
+        "gramWeight": 44
+      },
+      {
+        "label": "64088",
+        "gramWeight": 44
+      },
+      {
+        "label": "52000",
+        "gramWeight": 2.4
+      },
+      {
+        "label": "64080",
+        "gramWeight": 177
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:27.177Z"
+  },
+  "2710190": {
+    "fdcId": 2710190,
+    "description": "Sesame oil",
+    "dataType": "Survey (FNDDS)",
+    "per100g": {
+      "energyKcal": 884,
+      "proteinG": 0,
+      "fatG": 100,
+      "saturatedFatG": 14.2,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 0,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "10205",
+        "gramWeight": 224
+      },
+      {
+        "label": "90000",
+        "gramWeight": 14
+      },
+      {
+        "label": "21000",
+        "gramWeight": 14
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:08:02.201Z"
+  },
+  "2710707": {
+    "fdcId": 2710707,
+    "description": "Water, tap",
+    "dataType": "Survey (FNDDS)",
+    "per100g": {
+      "energyKcal": 0,
+      "proteinG": 0,
+      "fatG": 0,
+      "saturatedFatG": 0,
+      "carbsG": 0,
+      "fiberG": 0,
+      "sodiumMg": 4,
+      "totalSugarsG": 0,
+      "addedSugarsG": null
+    },
+    "energySource": "1008",
+    "portions": [
+      {
+        "label": "10343",
+        "gramWeight": 110
+      },
+      {
+        "label": "64218",
+        "gramWeight": 720
+      },
+      {
+        "label": "64217",
+        "gramWeight": 507
+      },
+      {
+        "label": "64198",
+        "gramWeight": 20
+      },
+      {
+        "label": "64544",
+        "gramWeight": 60
+      },
+      {
+        "label": "10205",
+        "gramWeight": 240
+      },
+      {
+        "label": "30000",
+        "gramWeight": 30
+      },
+      {
+        "label": "90000",
+        "gramWeight": 360
+      }
+    ],
+    "fetchedAt": "2026-12-30T07:12:07.186Z"
+  },
+  "2758996": {
+    "fdcId": 2758996,
+    "description": "Tortilla, wheat flour, shelf stable",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 299.106,
+      "proteinG": 7.875,
+      "fatG": 7.39,
+      "saturatedFatG": 3.353,
+      "carbsG": 50.274,
+      "fiberG": 2.6,
+      "sodiumMg": 730.5,
+      "totalSugarsG": 3.71,
+      "addedSugarsG": null
+    },
+    "energySource": "2047",
+    "portions": [],
+    "fetchedAt": "2026-12-30T07:08:22.699Z"
+  },
+  "2758997": {
+    "fdcId": 2758997,
+    "description": "Tortilla, corn, shelf stable",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 214.818,
+      "proteinG": 4.313,
+      "fatG": 2.31,
+      "saturatedFatG": 0.388,
+      "carbsG": 44.195,
+      "fiberG": 4.5,
+      "sodiumMg": 34.91,
+      "totalSugarsG": 4.02,
+      "addedSugarsG": null
+    },
+    "energySource": "2047",
+    "portions": [],
+    "fetchedAt": "2026-12-30T07:08:25.793Z"
+  },
+  "2758998": {
+    "fdcId": 2758998,
+    "description": "Pasta, dry, enriched, spaghetti",
+    "dataType": "Foundation",
+    "per100g": {
+      "energyKcal": 371.087,
+      "proteinG": 15.125,
+      "fatG": 1.85,
+      "saturatedFatG": 0.489,
+      "carbsG": 73.484,
+      "fiberG": 4.2,
+      "sodiumMg": 2.406,
+      "totalSugarsG": 10.52,
+      "addedSugarsG": null
+    },
+    "energySource": "2047",
+    "portions": [],
+    "fetchedAt": "2026-12-30T07:08:15.865Z"
+  }
+}
