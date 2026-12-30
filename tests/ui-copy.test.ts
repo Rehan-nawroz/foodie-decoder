@@ -28,6 +28,13 @@ const copyFiles = [
   join(ROOT, 'package.json'),
 ]
 const tsxFiles = srcFiles.filter((file) => file.endsWith('.tsx'))
+const sharedFiles = walk(join(ROOT, 'shared')).filter((file) => file.endsWith('.ts'))
+const dataFiles = walk(join(ROOT, 'data')).filter((file) => file.endsWith('.json'))
+// server/services/llm.ts holds the extraction system prompt, which tells the model not to
+// judge whether a recipe is safe; every other server string is user-facing copy.
+const serverFiles = walk(join(ROOT, 'server')).filter(
+  (file) => file.endsWith('.ts') && !file.endsWith('llm.ts'),
+)
 
 describe('UI copy and design token scan', () => {
   it('finds the expected UI source files', () => {
@@ -41,6 +48,16 @@ describe('UI copy and design token scan', () => {
 
   it('never uses forbidden verdict or claim words in src/, index.html, or package.json', () => {
     for (const file of copyFiles) {
+      const text = readFileSync(file, 'utf8')
+      const match = text.match(FORBIDDEN)
+      expect(match, `forbidden copy "${match?.[0]}" in ${relative(ROOT, file)}`).toBeNull()
+    }
+  })
+
+  it('never uses forbidden claim words in shared copy, data notes, or server messages', () => {
+    const files = [...sharedFiles, ...dataFiles, ...serverFiles]
+    expect(files.length).toBeGreaterThan(10)
+    for (const file of files) {
       const text = readFileSync(file, 'utf8')
       const match = text.match(FORBIDDEN)
       expect(match, `forbidden copy "${match?.[0]}" in ${relative(ROOT, file)}`).toBeNull()
