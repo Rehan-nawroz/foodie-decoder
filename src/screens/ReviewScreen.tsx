@@ -1,5 +1,6 @@
-import { useMemo } from 'react'
-import { ArrowRight, Minus, Plus } from 'lucide-react'
+import { useMemo, useState } from 'react'
+import { ArrowRight, Minus, Plus, Search } from 'lucide-react'
+import { OFF_ATTRIBUTION } from '../../shared/constants'
 import type { Recipe } from '../../shared/types'
 import { resolveRecipe } from '../../shared/catalog'
 import { IngredientRow } from '../components/IngredientRow'
@@ -13,6 +14,7 @@ import {
   inputClass,
   labelClass,
 } from '../components/ui'
+import { ApiError, resolveNamesApi } from '../lib/api'
 import { pluralize, sourceLabel } from '../lib/format'
 import {
   addIngredient,
@@ -27,6 +29,8 @@ const STEPPER_CLASS =
 
 function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
   const { data } = store
+  const [lookingUp, setLookingUp] = useState(false)
+  const [lookupMessage, setLookupMessage] = useState<string | null>(null)
   const resolved = useMemo(
     () => resolveRecipe(recipe, data.catalog, data.fdcCache, data.overrides),
     [recipe, data],
@@ -37,11 +41,52 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
   const unverifiedCount = resolved.filter((item) => item.unresolved).length
   const ingredientCount = recipe.ingredients.length
   const canAnalyze = ingredientCount > 0 && errors.length === 0
+  const hasPackaged = recipe.ingredients.some((ingredient) => ingredient.source === 'packaged')
+  const unmatchedNames = Array.from(
+    new Set(
+      resolved
+        .filter((item) => item.unresolvedReasons.includes('unmatched'))
+        .map((item) => item.name.trim())
+        .filter(Boolean),
+    ),
+  )
 
   const handleAdd = () => store.updateRecipe(addIngredient(recipe))
 
   const handleAnalyze = () => {
     store.analyze()
+  }
+
+  const handleOnlineLookup = async () => {
+    if (lookingUp || unmatchedNames.length === 0) return
+    setLookingUp(true)
+    setLookupMessage(null)
+    try {
+      const response = await resolveNamesApi(unmatchedNames.slice(0, 30))
+      const matched = store.applyOnlineMatches(response.results)
+      const missing = response.results.filter((result) => !result.match).length
+      if (matched > 0) {
+        setLookupMessage(
+          `USDA FoodData Central matched ${matched} of ${unmatchedNames.length} ${
+            unmatchedNames.length === 1 ? 'ingredient' : 'ingredients'
+          }. Allergen data for online matches stays unverified — check the label.${
+            missing > 0 ? ` ${missing} still unmatched and UNKNOWN.` : ''
+          }`,
+        )
+      } else {
+        setLookupMessage(
+          "USDA FoodData Central didn't find a confident match. Unmatched rows stay UNKNOWN.",
+        )
+      }
+    } catch (error) {
+      setLookupMessage(
+        error instanceof ApiError
+          ? error.message
+          : 'Online lookup is unavailable right now. Unmatched rows stay UNKNOWN.',
+      )
+    } finally {
+      setLookingUp(false)
+    }
   }
 
   return (
@@ -132,6 +177,11 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
           <span className="inline-flex items-center rounded-full border border-line bg-mist px-2.5 py-1 text-[11px] font-semibold text-muted">
             Source: {sourceLabel(recipe.source)}
           </span>
+          {recipe.estimated && (
+            <span className="inline-flex items-center rounded-full border border-warn/30 bg-warn-bg px-2.5 py-1 text-[11px] font-semibold text-warn">
+              Estimated recipe
+            </span>
+          )}
           <span>
             {ingredientCount} {pluralize(ingredientCount, 'ingredient')}
           </span>
@@ -139,6 +189,20 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
           <span>Nutrition is recalculated per serving as you edit.</span>
         </div>
       </Card>
+
+      {hasPackaged && (
+        <p className="mt-3 text-[12px] leading-relaxed text-subtle">
+          Packaged product data: {OFF_ATTRIBUTION}{' '}
+          <a
+            href="https://world.openfoodfacts.org/terms-of-use"
+            target="_blank"
+            rel="noreferrer"
+            className="font-medium text-accent hover:text-accent-dark hover:underline hover:underline-offset-4"
+          >
+            Open Food Facts terms of use
+          </a>
+        </p>
+      )}
 
       {recipe.uncertainties.length > 0 && (
         <Callout tone="warn" title="Check these uncertainties" className="mt-4">
@@ -167,6 +231,36 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
               <li key={warning}>{warning}</li>
             ))}
           </ul>
+        </Callout>
+      )}
+
+      {(unmatchedNames.length > 0 || lookupMessage) && (
+        <Callout
+          tone={unmatchedNames.length > 0 ? 'neutral' : 'ok'}
+          title={
+            unmatchedNames.length > 0
+              ? `${unmatchedNames.length} ${pluralize(unmatchedNames.length, 'ingredient')} not in the local catalog`
+              : 'Online lookup finished'
+          }
+          className="mt-4"
+          action={
+            unmatchedNames.length > 0 ? (
+              <Button
+                variant="secondary"
+                icon={Search}
+                disabled={lookingUp}
+                onClick={handleOnlineLookup}
+              >
+                {lookingUp ? 'Looking up…' : 'Look up in USDA FDC'}
+              </Button>
+            ) : undefined
+          }
+        >
+          <p>
+            Online lookup sends only these ingredient names to the local server and checks USDA
+            FoodData Central. Allergen data for online matches stays unverified — check the label.
+          </p>
+          {lookupMessage && <p className="mt-1">{lookupMessage}</p>}
         </Callout>
       )}
 
