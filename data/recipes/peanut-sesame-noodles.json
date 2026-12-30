@@ -1,0 +1,23 @@
+{
+  "dishName": "Peanut Sesame Noodles",
+  "servings": 4,
+  "ingredients": [
+    { "id": "ing-1", "raw": "250 g spaghetti", "name": "spaghetti", "qty": 250, "unit": "g", "confidence": 0.96 },
+    { "id": "ing-2", "raw": "200 g chicken breast", "name": "chicken breast", "qty": 200, "unit": "g", "confidence": 0.95 },
+    { "id": "ing-3", "raw": "3 tbsp peanut butter", "name": "peanut butter", "qty": 3, "unit": "tbsp", "confidence": 0.96 },
+    { "id": "ing-4", "raw": "2 tbsp soy sauce", "name": "soy sauce", "qty": 2, "unit": "tbsp", "confidence": 0.96 },
+    { "id": "ing-5", "raw": "1 tbsp sesame oil", "name": "sesame oil", "qty": 1, "unit": "tbsp", "confidence": 0.95 },
+    { "id": "ing-6", "raw": "1 tbsp honey", "name": "honey", "qty": 1, "unit": "tbsp", "confidence": 0.95 },
+    { "id": "ing-7", "raw": "1 tbsp rice vinegar", "name": "rice vinegar", "qty": 1, "unit": "tbsp", "confidence": 0.94 },
+    { "id": "ing-8", "raw": "2 cloves garlic", "name": "garlic", "qty": 2, "unit": "clove", "confidence": 0.95 },
+    { "id": "ing-9", "raw": "1 tsp ginger", "name": "ginger", "qty": 1, "unit": "tsp", "confidence": 0.94 },
+    { "id": "ing-10", "raw": "1/2 tsp chili powder", "name": "chili powder", "qty": 0.5, "unit": "tsp", "confidence": 0.94 },
+    { "id": "ing-11", "raw": "1 cucumber", "name": "cucumber", "qty": 1, "unit": "piece", "confidence": 0.95 },
+    { "id": "ing-12", "raw": "1 cup carrots", "name": "carrots", "qty": 1, "unit": "cup", "confidence": 0.95 },
+    { "id": "ing-13", "raw": "2 green onions", "name": "green onions", "qty": 2, "unit": "piece", "confidence": 0.95 },
+    { "id": "ing-14", "raw": "1 tbsp sesame seeds", "name": "sesame seeds", "qty": 1, "unit": "tbsp", "confidence": 0.95 }
+  ],
+  "uncertainties": [],
+  "estimated": false,
+  "source": "demo"
+}
