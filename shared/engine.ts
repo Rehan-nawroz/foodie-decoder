@@ -235,6 +235,19 @@ function evaluateMember(
     })
   }
 
+  if (member.allergies.length > 0) {
+    for (const r of resolved) {
+      if (r.unresolved || r.item?.allergensUnknown !== true) continue
+      flags.push({
+        ingredientId: r.id,
+        ingredientName: r.name,
+        status: 'UNKNOWN',
+        kind: 'unknown',
+        reason: `Allergen data is missing for "${r.name}" — could not verify; treat as may contain; check the label.`,
+      })
+    }
+  }
+
   if (member.conditions.includes('lactose_intolerance')) {
     let lactoseTotal = 0
     const lactoseSources: string[] = []
