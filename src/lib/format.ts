@@ -43,6 +43,7 @@ export const SOURCE_LABELS: Record<RecipeSource, string> = {
   paste: 'Pasted text',
   manual: 'Manual entry',
   demo: 'Demo recipe',
+  barcode: 'Barcode',
 }
 
 export const UNIT_LABELS: Record<Unit, string> = {
