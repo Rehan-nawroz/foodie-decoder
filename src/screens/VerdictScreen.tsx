@@ -1,5 +1,5 @@
 import { ArrowLeft, ArrowRightLeft } from 'lucide-react'
-import { DISCLAIMER } from '../../shared/constants'
+import { DISCLAIMER, OFF_ATTRIBUTION } from '../../shared/constants'
 import type { AnalysisResult, Household, Member, Recipe, Status } from '../../shared/types'
 import { STATUSES } from '../../shared/types'
 import { CostCard } from '../components/CostCard'
@@ -57,6 +57,7 @@ function VerdictContent({
   const recommendedSwapCount = analysis.swaps.filter(
     (suggestion) => suggestion.status === 'recommended',
   ).length
+  const hasPackaged = analysis.resolved.some((item) => item.item?.origin === 'off')
 
   return (
     <div>
@@ -91,7 +92,22 @@ function VerdictContent({
               })}
             </div>
           </div>
-          <p className="max-w-md text-[12px] leading-relaxed text-subtle">{DISCLAIMER}</p>
+          <div className="max-w-md">
+            <p className="text-[12px] leading-relaxed text-subtle">{DISCLAIMER}</p>
+            {hasPackaged && (
+              <p className="mt-2 text-[11.5px] leading-relaxed text-subtle">
+                Packaged product data: {OFF_ATTRIBUTION}{' '}
+                <a
+                  href="https://world.openfoodfacts.org/terms-of-use"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="font-medium text-accent hover:text-accent-dark hover:underline hover:underline-offset-4"
+                >
+                  Open Food Facts terms of use
+                </a>
+              </p>
+            )}
+          </div>
         </div>
       </Card>
 
@@ -201,11 +217,15 @@ function VerdictContent({
               <tbody>
                 {analysis.resolved.map((item, index) => {
                   const sourceText =
-                    item.resolution === 'override'
-                      ? 'Documented override'
-                      : item.resolution === 'catalog'
-                        ? 'USDA FDC'
-                        : 'No match'
+                    item.item?.origin === 'off'
+                      ? 'Open Food Facts'
+                      : item.item?.origin === 'fdc'
+                        ? 'USDA FDC (online)'
+                        : item.resolution === 'override'
+                          ? 'Documented override'
+                          : item.resolution === 'catalog'
+                            ? 'USDA FDC'
+                            : 'No match'
                   return (
                     <tr
                       key={item.id ?? index}
@@ -237,10 +257,18 @@ function VerdictContent({
                         {formatMaybe(item.nutrients?.totalSugarsG, 'g', 1)}
                       </td>
                       <td className="px-4 py-3 text-[12.5px] leading-relaxed text-muted">
-                        <p>
+                        <p
+                          className={
+                            item.allergens.length === 0 && item.item?.allergensUnknown
+                              ? 'font-medium text-warn'
+                              : undefined
+                          }
+                        >
                           {item.allergens.length > 0
                             ? item.allergens.map(allergenLabel).join(', ')
-                            : 'None listed'}
+                            : item.item?.allergensUnknown
+                              ? 'Not listed — check the label'
+                              : 'None listed'}
                         </p>
                         {item.traces.length > 0 && (
                           <p className="mt-0.5 text-warn">
