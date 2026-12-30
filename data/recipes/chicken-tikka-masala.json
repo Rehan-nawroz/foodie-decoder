@@ -1,0 +1,24 @@
+{
+  "dishName": "Chicken Tikka Masala",
+  "servings": 4,
+  "ingredients": [
+    { "id": "ing-1", "raw": "500 g chicken breast", "name": "chicken breast", "qty": 500, "unit": "g", "confidence": 0.95 },
+    { "id": "ing-2", "raw": "1 cup whole milk", "name": "whole milk", "qty": 1, "unit": "cup", "confidence": 0.95 },
+    { "id": "ing-3", "raw": "2 tbsp butter", "name": "butter", "qty": 2, "unit": "tbsp", "confidence": 0.95 },
+    { "id": "ing-4", "raw": "1 tsp salt", "name": "salt", "qty": 1, "unit": "tsp", "confidence": 0.95 },
+    { "id": "ing-5", "raw": "1 tbsp sugar", "name": "sugar", "qty": 1, "unit": "tbsp", "confidence": 0.95 },
+    { "id": "ing-6", "raw": "400 g canned tomatoes", "name": "canned tomatoes", "qty": 400, "unit": "g", "confidence": 0.95 },
+    { "id": "ing-7", "raw": "1 onion", "name": "onion", "qty": 1, "unit": "piece", "confidence": 0.95 },
+    { "id": "ing-8", "raw": "3 cloves garlic", "name": "garlic", "qty": 3, "unit": "clove", "confidence": 0.95 },
+    { "id": "ing-9", "raw": "1 tbsp ginger", "name": "ginger", "qty": 1, "unit": "tbsp", "confidence": 0.95 },
+    { "id": "ing-10", "raw": "1 tbsp vegetable oil", "name": "vegetable oil", "qty": 1, "unit": "tbsp", "confidence": 0.95 },
+    { "id": "ing-11", "raw": "2 tsp garam masala", "name": "garam masala", "qty": 2, "unit": "tsp", "confidence": 0.95 },
+    { "id": "ing-12", "raw": "1 tsp turmeric", "name": "turmeric", "qty": 1, "unit": "tsp", "confidence": 0.95 },
+    { "id": "ing-13", "raw": "1 tsp cumin", "name": "cumin", "qty": 1, "unit": "tsp", "confidence": 0.95 },
+    { "id": "ing-14", "raw": "1 tsp paprika", "name": "paprika", "qty": 1, "unit": "tsp", "confidence": 0.95 },
+    { "id": "ing-15", "raw": "1/2 tsp chili powder", "name": "chili powder", "qty": 0.5, "unit": "tsp", "confidence": 0.95 }
+  ],
+  "uncertainties": [],
+  "estimated": false,
+  "source": "demo"
+}
