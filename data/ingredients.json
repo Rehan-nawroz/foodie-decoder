@@ -1,0 +1,2481 @@
+[
+  {
+    "id": "milk_whole",
+    "name": "Whole milk",
+    "synonyms": [
+      "milk",
+      "whole milk",
+      "3.25% milkfat milk"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "high",
+    "lactose_g_per_100g": 4.8,
+    "fdcQuery": "milk whole 3.25% milkfat",
+    "density": {
+      "cup": 240,
+      "tbsp": 15.2,
+      "ml": 1
+    },
+    "priceKey": "milk_whole",
+    "notes": "Lactose value approximate (NIDDK/USDA ranges).",
+    "fdcId": 746782
+  },
+  {
+    "id": "milk_lowfat",
+    "name": "Low-fat milk",
+    "synonyms": [
+      "low-fat milk",
+      "lowfat milk",
+      "2% milk",
+      "1% milk",
+      "reduced-fat milk",
+      "skim milk"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "high",
+    "lactose_g_per_100g": 4.8,
+    "fdcQuery": "milk lowfat fluid 2% milkfat",
+    "density": {
+      "cup": 245,
+      "tbsp": 15.4,
+      "ml": 1
+    },
+    "priceKey": "milk_lowfat",
+    "notes": "Lactose value approximate.",
+    "fdcId": 746772
+  },
+  {
+    "id": "milk_lactose_free",
+    "name": "Lactose-free milk",
+    "synonyms": [
+      "lactose free milk",
+      "lactose-free milk",
+      "lactaid"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "none",
+    "lactose_g_per_100g": 0,
+    "density": {
+      "cup": 245,
+      "tbsp": 15.4,
+      "ml": 1
+    },
+    "priceKey": "milk_lactose_free",
+    "notes": "Still contains milk protein — DANGER for milk allergy. Lactose removed."
+  },
+  {
+    "id": "heavy_cream",
+    "name": "Heavy cream",
+    "synonyms": [
+      "cream",
+      "heavy cream",
+      "heavy whipping cream",
+      "whipping cream"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "high",
+    "lactose_g_per_100g": 3,
+    "fdcQuery": "cream fluid heavy whipping",
+    "density": {
+      "cup": 238,
+      "tbsp": 15,
+      "ml": 1
+    },
+    "priceKey": "heavy_cream",
+    "notes": "Lactose value approximate.",
+    "fdcId": 170859
+  },
+  {
+    "id": "yogurt",
+    "name": "Yogurt",
+    "synonyms": [
+      "yogurt",
+      "plain yogurt",
+      "whole milk yogurt"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "high",
+    "lactose_g_per_100g": 3.5,
+    "fdcQuery": "yogurt plain whole milk",
+    "density": {
+      "cup": 245,
+      "tbsp": 15
+    },
+    "priceKey": "yogurt",
+    "notes": "Lactose value approximate.",
+    "fdcId": 2259793
+  },
+  {
+    "id": "greek_yogurt",
+    "name": "Greek yogurt",
+    "synonyms": [
+      "greek yogurt",
+      "plain greek yogurt"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "high",
+    "lactose_g_per_100g": 3.5,
+    "fdcQuery": "yogurt greek plain lowfat",
+    "density": {
+      "cup": 245,
+      "tbsp": 15
+    },
+    "priceKey": "greek_yogurt",
+    "notes": "Lactose value approximate.",
+    "fdcId": 170903
+  },
+  {
+    "id": "butter",
+    "name": "Butter",
+    "synonyms": [
+      "butter",
+      "unsalted butter",
+      "salted butter"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "low",
+    "lactose_g_per_100g": 0.6,
+    "fdcQuery": "butter salted",
+    "density": {
+      "cup": 227,
+      "tbsp": 14.2
+    },
+    "priceKey": "butter",
+    "notes": "Lactose value approximate; milk protein present.",
+    "fdcId": 173410
+  },
+  {
+    "id": "ghee",
+    "name": "Ghee",
+    "synonyms": [
+      "ghee",
+      "clarified butter"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "none",
+    "lactose_g_per_100g": 0,
+    "fdcQuery": "ghee clarified butter",
+    "density": {
+      "cup": 218,
+      "tbsp": 13.6
+    },
+    "priceKey": "ghee",
+    "notes": "Milk protein present even though lactose is negligible.",
+    "fdcId": 171314
+  },
+  {
+    "id": "cheddar_cheese",
+    "name": "Cheddar cheese",
+    "synonyms": [
+      "cheddar",
+      "cheddar cheese",
+      "cheese"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "low",
+    "lactose_g_per_100g": 0.1,
+    "fdcQuery": "cheese cheddar",
+    "density": {
+      "slice": 21,
+      "cup": 113,
+      "tbsp": 7
+    },
+    "priceKey": "cheddar_cheese",
+    "notes": "Lactose value approximate.",
+    "fdcId": 328637
+  },
+  {
+    "id": "mozzarella",
+    "name": "Mozzarella",
+    "synonyms": [
+      "mozzarella",
+      "mozzarella cheese",
+      "fresh mozzarella"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "low",
+    "lactose_g_per_100g": 2,
+    "fdcQuery": "cheese mozzarella low moisture part-skim",
+    "density": {
+      "slice": 21,
+      "cup": 113
+    },
+    "priceKey": "mozzarella",
+    "notes": "Lactose value approximate.",
+    "fdcId": 329370
+  },
+  {
+    "id": "parmesan",
+    "name": "Parmesan",
+    "synonyms": [
+      "parmesan",
+      "parmesan cheese",
+      "parmigiano"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "low",
+    "lactose_g_per_100g": 0.1,
+    "fdcQuery": "cheese parmesan grated",
+    "density": {
+      "tbsp": 5,
+      "cup": 100
+    },
+    "priceKey": "parmesan",
+    "notes": "Lactose value approximate.",
+    "fdcId": 325036
+  },
+  {
+    "id": "feta",
+    "name": "Feta cheese",
+    "synonyms": [
+      "feta",
+      "feta cheese"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "low",
+    "lactose_g_per_100g": 1,
+    "fdcQuery": "cheese feta",
+    "density": {
+      "cup": 150,
+      "tbsp": 9
+    },
+    "priceKey": "feta",
+    "notes": "Lactose value approximate.",
+    "fdcId": 173420
+  },
+  {
+    "id": "paneer",
+    "name": "Paneer",
+    "synonyms": [
+      "paneer",
+      "indian cottage cheese"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "low",
+    "lactose_g_per_100g": 2,
+    "fdcQuery": "cheese paneer",
+    "density": {
+      "cup": 226,
+      "piece": 30
+    },
+    "priceKey": "paneer",
+    "notes": "Lactose value approximate.",
+    "fdcId": 2705740
+  },
+  {
+    "id": "cream_cheese",
+    "name": "Cream cheese",
+    "synonyms": [
+      "cream cheese"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "low",
+    "lactose_g_per_100g": 2,
+    "fdcQuery": "cheese cream",
+    "density": {
+      "tbsp": 14.5,
+      "cup": 232
+    },
+    "priceKey": "cream_cheese",
+    "notes": "Lactose value approximate.",
+    "fdcId": 173418
+  },
+  {
+    "id": "condensed_milk",
+    "name": "Condensed milk",
+    "synonyms": [
+      "condensed milk",
+      "sweetened condensed milk"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "high",
+    "lactose_g_per_100g": 11,
+    "fdcQuery": "milk canned condensed sweetened",
+    "density": {
+      "cup": 306,
+      "tbsp": 19
+    },
+    "priceKey": "condensed_milk",
+    "notes": "Lactose value approximate.",
+    "fdcId": 171275
+  },
+  {
+    "id": "whey_protein",
+    "name": "Whey protein powder",
+    "synonyms": [
+      "whey protein",
+      "whey protein powder",
+      "whey"
+    ],
+    "allergens": [
+      "milk"
+    ],
+    "lactose": "high",
+    "lactose_g_per_100g": 8,
+    "fdcQuery": "whey protein powder",
+    "density": {
+      "tbsp": 10,
+      "piece": 30
+    },
+    "priceKey": "whey_protein",
+    "notes": "Lactose varies by brand (6–10 g/100 g) — check the label.",
+    "fdcId": 173180
+  },
+  {
+    "id": "egg",
+    "name": "Egg",
+    "synonyms": [
+      "egg",
+      "eggs",
+      "large egg",
+      "whole egg"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "fdcQuery": "egg whole raw fresh",
+    "density": {
+      "piece": 50,
+      "cup": 243,
+      "tbsp": 15
+    },
+    "priceKey": "egg",
+    "fdcId": 171287
+  },
+  {
+    "id": "egg_white",
+    "name": "Egg white",
+    "synonyms": [
+      "egg white",
+      "egg whites"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "fdcQuery": "egg white raw fresh",
+    "density": {
+      "piece": 33,
+      "cup": 243
+    },
+    "priceKey": "egg",
+    "fdcId": 172183
+  },
+  {
+    "id": "mayo",
+    "name": "Mayonnaise",
+    "synonyms": [
+      "mayo",
+      "mayonnaise"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "fdcQuery": "salad dressing mayonnaise regular",
+    "density": {
+      "tbsp": 13.8,
+      "cup": 220
+    },
+    "priceKey": "mayo",
+    "fdcId": 171009
+  },
+  {
+    "id": "aioli",
+    "name": "Aioli",
+    "synonyms": [
+      "aioli",
+      "garlic mayo"
+    ],
+    "allergens": [
+      "egg"
+    ],
+    "density": {
+      "tbsp": 13.8
+    },
+    "priceKey": "aioli"
+  },
+  {
+    "id": "peanut",
+    "name": "Peanuts",
+    "synonyms": [
+      "peanut",
+      "peanuts",
+      "roasted peanuts"
+    ],
+    "allergens": [
+      "peanut"
+    ],
+    "fdcQuery": "peanuts all types dry-roasted without salt",
+    "density": {
+      "cup": 146,
+      "tbsp": 9
+    },
+    "priceKey": "peanut",
+    "fdcId": 173806
+  },
+  {
+    "id": "peanut_butter",
+    "name": "Peanut butter",
+    "synonyms": [
+      "peanut butter",
+      "pb"
+    ],
+    "allergens": [
+      "peanut"
+    ],
+    "fdcQuery": "peanut butter smooth style with salt",
+    "density": {
+      "tbsp": 16,
+      "cup": 258
+    },
+    "priceKey": "peanut_butter",
+    "fdcId": 174266
+  },
+  {
+    "id": "almond",
+    "name": "Almonds",
+    "synonyms": [
+      "almond",
+      "almonds"
+    ],
+    "allergens": [
+      "treenut"
+    ],
+    "fdcQuery": "nuts almonds",
+    "density": {
+      "cup": 143,
+      "tbsp": 9,
+      "piece": 1.2
+    },
+    "priceKey": "almond",
+    "fdcId": 170567
+  },
+  {
+    "id": "cashew",
+    "name": "Cashews",
+    "synonyms": [
+      "cashew",
+      "cashews"
+    ],
+    "allergens": [
+      "treenut"
+    ],
+    "fdcQuery": "nuts cashew nuts raw",
+    "density": {
+      "cup": 137,
+      "tbsp": 9
+    },
+    "priceKey": "cashew",
+    "fdcId": 170162
+  },
+  {
+    "id": "walnut",
+    "name": "Walnuts",
+    "synonyms": [
+      "walnut",
+      "walnuts"
+    ],
+    "allergens": [
+      "treenut"
+    ],
+    "fdcQuery": "nuts walnuts english",
+    "density": {
+      "cup": 117,
+      "tbsp": 7
+    },
+    "priceKey": "walnut",
+    "fdcId": 170187
+  },
+  {
+    "id": "pistachio",
+    "name": "Pistachios",
+    "synonyms": [
+      "pistachio",
+      "pistachios"
+    ],
+    "allergens": [
+      "treenut"
+    ],
+    "fdcQuery": "nuts pistachio nuts raw",
+    "density": {
+      "cup": 123,
+      "tbsp": 8
+    },
+    "priceKey": "pistachio",
+    "fdcId": 170184
+  },
+  {
+    "id": "hazelnut",
+    "name": "Hazelnuts",
+    "synonyms": [
+      "hazelnut",
+      "hazelnuts",
+      "filberts"
+    ],
+    "allergens": [
+      "treenut"
+    ],
+    "fdcQuery": "nuts hazelnuts or filberts",
+    "density": {
+      "cup": 115,
+      "tbsp": 7
+    },
+    "priceKey": "hazelnut",
+    "fdcId": 170581
+  },
+  {
+    "id": "pecan",
+    "name": "Pecans",
+    "synonyms": [
+      "pecan",
+      "pecans"
+    ],
+    "allergens": [
+      "treenut"
+    ],
+    "fdcQuery": "nuts pecans",
+    "density": {
+      "cup": 99,
+      "tbsp": 6
+    },
+    "priceKey": "pecan",
+    "fdcId": 170182
+  },
+  {
+    "id": "coconut_milk",
+    "name": "Coconut milk",
+    "synonyms": [
+      "coconut milk",
+      "canned coconut milk"
+    ],
+    "allergens": [
+      "treenut"
+    ],
+    "fdcQuery": "coconut milk canned",
+    "density": {
+      "cup": 240,
+      "can": 400,
+      "tbsp": 15,
+      "ml": 1
+    },
+    "priceKey": "coconut_milk",
+    "notes": "Coconut is tagged as a tree nut conservatively; some clinicians advise avoidance.",
+    "fdcId": 2705413
+  },
+  {
+    "id": "sunflower_seed_butter",
+    "name": "Sunflower seed butter",
+    "synonyms": [
+      "sunflower seed butter",
+      "sunbutter",
+      "sunflower butter"
+    ],
+    "allergens": [],
+    "fdcQuery": "seeds sunflower seed butter",
+    "density": {
+      "tbsp": 16
+    },
+    "priceKey": "sunflower_seed_butter",
+    "notes": "Check the label for tree-nut and sesame cross-contact.",
+    "fdcId": 170155
+  },
+  {
+    "id": "tahini",
+    "name": "Tahini",
+    "synonyms": [
+      "tahini",
+      "sesame paste"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "fdcQuery": "seeds sesame butter tahini",
+    "density": {
+      "tbsp": 15,
+      "cup": 240
+    },
+    "priceKey": "tahini",
+    "fdcId": 170189
+  },
+  {
+    "id": "sesame_seeds",
+    "name": "Sesame seeds",
+    "synonyms": [
+      "sesame seeds",
+      "sesame seed",
+      "sesame"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "fdcQuery": "seeds sesame seeds whole roasted",
+    "density": {
+      "cup": 144,
+      "tbsp": 9,
+      "tsp": 3
+    },
+    "priceKey": "sesame_seeds",
+    "fdcId": 170150
+  },
+  {
+    "id": "sesame_oil",
+    "name": "Sesame oil",
+    "synonyms": [
+      "sesame oil"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "fdcQuery": "oil sesame",
+    "density": {
+      "cup": 218,
+      "tbsp": 13.6,
+      "tsp": 4.5,
+      "ml": 0.92
+    },
+    "priceKey": "sesame_oil",
+    "fdcId": 2710190
+  },
+  {
+    "id": "hummus",
+    "name": "Hummus",
+    "synonyms": [
+      "hummus"
+    ],
+    "allergens": [
+      "sesame"
+    ],
+    "fdcQuery": "hummus commercial",
+    "density": {
+      "tbsp": 15,
+      "cup": 246
+    },
+    "priceKey": "hummus",
+    "fdcId": 321358
+  },
+  {
+    "id": "wheat_flour",
+    "name": "Wheat flour",
+    "synonyms": [
+      "flour",
+      "wheat flour",
+      "all-purpose flour",
+      "all purpose flour",
+      "plain flour",
+      "maida"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "wheat flour white all-purpose enriched",
+    "density": {
+      "cup": 125,
+      "tbsp": 8,
+      "tsp": 2.6
+    },
+    "priceKey": "wheat_flour",
+    "fdcId": 168894
+  },
+  {
+    "id": "bread",
+    "name": "Bread",
+    "synonyms": [
+      "bread",
+      "white bread",
+      "sandwich bread"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "bread white commercially prepared",
+    "density": {
+      "slice": 28,
+      "piece": 28
+    },
+    "priceKey": "bread",
+    "fdcId": 174924
+  },
+  {
+    "id": "breadcrumbs",
+    "name": "Breadcrumbs",
+    "synonyms": [
+      "breadcrumbs",
+      "bread crumbs",
+      "panko"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "bread crumbs dry grated plain",
+    "density": {
+      "cup": 108,
+      "tbsp": 7
+    },
+    "priceKey": "breadcrumbs",
+    "fdcId": 174928
+  },
+  {
+    "id": "gluten_free_breadcrumbs",
+    "name": "Gluten-free breadcrumbs",
+    "synonyms": [
+      "gluten free breadcrumbs",
+      "gluten-free breadcrumbs",
+      "gf breadcrumbs"
+    ],
+    "allergens": [],
+    "density": {
+      "cup": 100,
+      "tbsp": 6
+    },
+    "priceKey": "gluten_free_breadcrumbs",
+    "notes": "Check the label for milk and egg."
+  },
+  {
+    "id": "pasta",
+    "name": "Pasta",
+    "synonyms": [
+      "pasta",
+      "spaghetti",
+      "penne",
+      "wheat pasta",
+      "macaroni"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "pasta dry enriched",
+    "density": {
+      "cup": 100
+    },
+    "priceKey": "pasta",
+    "notes": "Nutrition and price are for dry pasta.",
+    "fdcId": 2758998
+  },
+  {
+    "id": "gluten_free_pasta",
+    "name": "Gluten-free pasta",
+    "synonyms": [
+      "gluten free pasta",
+      "gluten-free pasta",
+      "gf pasta",
+      "rice pasta"
+    ],
+    "allergens": [],
+    "density": {
+      "cup": 105
+    },
+    "priceKey": "gluten_free_pasta",
+    "notes": "Check the label for milk and egg. Nutrition and price are for dry pasta."
+  },
+  {
+    "id": "semolina",
+    "name": "Semolina",
+    "synonyms": [
+      "semolina",
+      "semolina flour",
+      "durum wheat semolina"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "semolina enriched",
+    "density": {
+      "cup": 167,
+      "tbsp": 10
+    },
+    "priceKey": "semolina",
+    "fdcId": 169715
+  },
+  {
+    "id": "couscous",
+    "name": "Couscous",
+    "synonyms": [
+      "couscous"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "couscous dry",
+    "density": {
+      "cup": 173
+    },
+    "priceKey": "couscous",
+    "notes": "Nutrition and price are for dry couscous.",
+    "fdcId": 169699
+  },
+  {
+    "id": "flour_tortilla",
+    "name": "Flour tortilla",
+    "synonyms": [
+      "flour tortilla",
+      "flour tortillas",
+      "tortilla",
+      "wheat tortilla"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "tortillas flour shelf stable",
+    "density": {
+      "piece": 45
+    },
+    "priceKey": "flour_tortilla",
+    "fdcId": 2758996
+  },
+  {
+    "id": "corn_tortilla",
+    "name": "Corn tortilla",
+    "synonyms": [
+      "corn tortilla",
+      "corn tortillas",
+      "masa tortilla"
+    ],
+    "allergens": [],
+    "fdcQuery": "tortillas corn shelf stable",
+    "density": {
+      "piece": 26
+    },
+    "priceKey": "corn_tortilla",
+    "notes": "Check the label for wheat cross-contact.",
+    "fdcId": 2758997
+  },
+  {
+    "id": "naan",
+    "name": "Naan",
+    "synonyms": [
+      "naan",
+      "naan bread",
+      "flatbread"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten",
+      "milk"
+    ],
+    "fdcQuery": "naan bread",
+    "density": {
+      "piece": 90
+    },
+    "priceKey": "naan",
+    "fdcId": 2707613,
+    "lactose": "low",
+    "lactose_g_per_100g": 1.5,
+    "notes": "Lactose value approximate (milk/yogurt in dough)."
+  },
+  {
+    "id": "oats",
+    "name": "Oats",
+    "synonyms": [
+      "oats",
+      "rolled oats",
+      "oatmeal",
+      "oat flakes"
+    ],
+    "allergens": [],
+    "mayContain": [
+      "gluten"
+    ],
+    "fdcQuery": "cereals oats regular and quick not fortified dry",
+    "density": {
+      "cup": 80,
+      "tbsp": 5
+    },
+    "priceKey": "oats",
+    "notes": "Oats are a cross-contact risk for gluten; certified gluten-free oats are the exception.",
+    "fdcId": 173904
+  },
+  {
+    "id": "white_rice",
+    "name": "White rice",
+    "synonyms": [
+      "rice",
+      "white rice",
+      "long grain rice",
+      "basmati rice",
+      "jasmine rice"
+    ],
+    "allergens": [],
+    "fdcQuery": "rice white long-grain regular enriched raw",
+    "density": {
+      "cup": 185,
+      "tbsp": 12
+    },
+    "priceKey": "white_rice",
+    "notes": "Nutrition and price are for raw rice.",
+    "fdcId": 168877
+  },
+  {
+    "id": "barley",
+    "name": "Barley",
+    "synonyms": [
+      "barley",
+      "pearl barley"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "fdcQuery": "barley pearled raw",
+    "density": {
+      "cup": 200,
+      "tbsp": 12
+    },
+    "priceKey": "barley",
+    "notes": "Nutrition and price are for raw barley.",
+    "fdcId": 170284
+  },
+  {
+    "id": "malt_vinegar",
+    "name": "Malt vinegar",
+    "synonyms": [
+      "malt vinegar"
+    ],
+    "allergens": [
+      "gluten"
+    ],
+    "fdcQuery": "vinegar malt",
+    "density": {
+      "tbsp": 15,
+      "cup": 240,
+      "ml": 1
+    },
+    "priceKey": "malt_vinegar"
+  },
+  {
+    "id": "soy_sauce",
+    "name": "Soy sauce",
+    "synonyms": [
+      "soy sauce",
+      "soya sauce"
+    ],
+    "allergens": [
+      "soy",
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "soy sauce made from soy and wheat shoyu",
+    "density": {
+      "tbsp": 18,
+      "tsp": 6,
+      "cup": 255,
+      "ml": 1.1
+    },
+    "priceKey": "soy_sauce",
+    "fdcId": 174277
+  },
+  {
+    "id": "low_sodium_soy_sauce",
+    "name": "Low-sodium soy sauce",
+    "synonyms": [
+      "low sodium soy sauce",
+      "low-sodium soy sauce",
+      "lite soy sauce",
+      "light soy sauce"
+    ],
+    "allergens": [
+      "soy",
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "soy sauce made from soy and wheat shoyu low sodium",
+    "density": {
+      "tbsp": 18,
+      "tsp": 6,
+      "cup": 255,
+      "ml": 1.1
+    },
+    "priceKey": "low_sodium_soy_sauce",
+    "fdcId": 172473
+  },
+  {
+    "id": "tamari",
+    "name": "Tamari",
+    "synonyms": [
+      "tamari",
+      "tamari soy sauce"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "fdcQuery": "soy sauce made from soy tamari",
+    "density": {
+      "tbsp": 18,
+      "tsp": 6,
+      "ml": 1.1
+    },
+    "priceKey": "tamari",
+    "fdcId": 174278
+  },
+  {
+    "id": "hoisin_sauce",
+    "name": "Hoisin sauce",
+    "synonyms": [
+      "hoisin",
+      "hoisin sauce"
+    ],
+    "allergens": [
+      "soy",
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "sauce hoisin ready-to-serve",
+    "density": {
+      "tbsp": 16,
+      "cup": 256
+    },
+    "priceKey": "hoisin_sauce",
+    "fdcId": 172886
+  },
+  {
+    "id": "teriyaki_sauce",
+    "name": "Teriyaki sauce",
+    "synonyms": [
+      "teriyaki sauce",
+      "teriyaki"
+    ],
+    "allergens": [
+      "soy",
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "sauce teriyaki ready-to-serve",
+    "density": {
+      "tbsp": 18,
+      "cup": 288
+    },
+    "priceKey": "teriyaki_sauce",
+    "fdcId": 171167
+  },
+  {
+    "id": "seitan",
+    "name": "Seitan",
+    "synonyms": [
+      "seitan",
+      "wheat gluten",
+      "vital wheat gluten"
+    ],
+    "allergens": [
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "seitan",
+    "density": {
+      "cup": 120,
+      "piece": 30
+    },
+    "priceKey": "seitan"
+  },
+  {
+    "id": "coconut_aminos",
+    "name": "Coconut aminos",
+    "synonyms": [
+      "coconut aminos",
+      "coconut amino"
+    ],
+    "allergens": [],
+    "density": {
+      "tbsp": 18,
+      "tsp": 6,
+      "ml": 1.1
+    },
+    "priceKey": "coconut_aminos",
+    "notes": "Soy-free and gluten-free seasoning sauce."
+  },
+  {
+    "id": "tofu",
+    "name": "Firm tofu",
+    "synonyms": [
+      "tofu",
+      "firm tofu",
+      "bean curd"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "fdcQuery": "tofu raw firm prepared with calcium sulfate",
+    "density": {
+      "cup": 252,
+      "piece": 100,
+      "slice": 30
+    },
+    "priceKey": "tofu",
+    "fdcId": 172448
+  },
+  {
+    "id": "tempeh",
+    "name": "Tempeh",
+    "synonyms": [
+      "tempeh"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "fdcQuery": "tempeh",
+    "density": {
+      "cup": 166,
+      "piece": 84
+    },
+    "priceKey": "tempeh",
+    "fdcId": 174272
+  },
+  {
+    "id": "edamame",
+    "name": "Edamame",
+    "synonyms": [
+      "edamame",
+      "shelled edamame"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "fdcQuery": "edamame frozen prepared",
+    "density": {
+      "cup": 155
+    },
+    "priceKey": "edamame",
+    "fdcId": 168411
+  },
+  {
+    "id": "soy_milk",
+    "name": "Soy milk",
+    "synonyms": [
+      "soy milk",
+      "soymilk",
+      "soya milk"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "fdcQuery": "soymilk original and vanilla unfortified",
+    "density": {
+      "cup": 243,
+      "ml": 1
+    },
+    "priceKey": "soy_milk",
+    "fdcId": 172446
+  },
+  {
+    "id": "miso",
+    "name": "Miso",
+    "synonyms": [
+      "miso",
+      "miso paste"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "fdcQuery": "miso",
+    "density": {
+      "tbsp": 17,
+      "cup": 275
+    },
+    "priceKey": "miso",
+    "fdcId": 172442
+  },
+  {
+    "id": "salmon",
+    "name": "Salmon",
+    "synonyms": [
+      "salmon",
+      "salmon fillet"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "fdcQuery": "fish salmon atlantic farmed raw",
+    "density": {
+      "piece": 150
+    },
+    "priceKey": "salmon",
+    "fdcId": 175167
+  },
+  {
+    "id": "canned_tuna",
+    "name": "Canned tuna",
+    "synonyms": [
+      "canned tuna",
+      "tuna",
+      "tuna canned in water"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "fdcQuery": "fish tuna light canned in water drained solids",
+    "density": {
+      "can": 142,
+      "cup": 154
+    },
+    "priceKey": "canned_tuna",
+    "fdcId": 334194
+  },
+  {
+    "id": "cod",
+    "name": "Cod",
+    "synonyms": [
+      "cod",
+      "cod fillet",
+      "white fish"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "fdcQuery": "fish cod pacific raw",
+    "density": {
+      "piece": 150
+    },
+    "priceKey": "cod",
+    "fdcId": 174191
+  },
+  {
+    "id": "anchovy",
+    "name": "Anchovy",
+    "synonyms": [
+      "anchovy",
+      "anchovies",
+      "anchovy fillet"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "fdcQuery": "fish anchovy european canned in oil drained solids",
+    "density": {
+      "piece": 4,
+      "tbsp": 10
+    },
+    "priceKey": "anchovy",
+    "fdcId": 174183
+  },
+  {
+    "id": "shrimp",
+    "name": "Shrimp",
+    "synonyms": [
+      "shrimp",
+      "prawn",
+      "prawns"
+    ],
+    "allergens": [
+      "crustacean"
+    ],
+    "fdcQuery": "crustaceans shrimp mixed species raw",
+    "density": {
+      "piece": 15,
+      "cup": 145
+    },
+    "priceKey": "shrimp",
+    "fdcId": 174210
+  },
+  {
+    "id": "oyster_sauce",
+    "name": "Oyster sauce",
+    "synonyms": [
+      "oyster sauce"
+    ],
+    "allergens": [
+      "mollusc",
+      "soy",
+      "wheat",
+      "gluten"
+    ],
+    "fdcQuery": "sauce oyster ready-to-serve",
+    "density": {
+      "tbsp": 18,
+      "cup": 288
+    },
+    "priceKey": "oyster_sauce",
+    "notes": "Contains mollusc; most brands also contain soy and wheat.",
+    "fdcId": 174529
+  },
+  {
+    "id": "fish_sauce",
+    "name": "Fish sauce",
+    "synonyms": [
+      "fish sauce",
+      "nam pla"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "fdcQuery": "sauce fish ready-to-serve",
+    "density": {
+      "tbsp": 18,
+      "cup": 288
+    },
+    "priceKey": "fish_sauce",
+    "fdcId": 174531
+  },
+  {
+    "id": "worcestershire_sauce",
+    "name": "Worcestershire sauce",
+    "synonyms": [
+      "worcestershire sauce",
+      "worcestershire"
+    ],
+    "allergens": [
+      "fish"
+    ],
+    "fdcQuery": "sauce worcestershire",
+    "density": {
+      "tbsp": 17,
+      "tsp": 5.7,
+      "cup": 272
+    },
+    "priceKey": "worcestershire_sauce",
+    "notes": "Contains anchovy; some brands also contain soy — check the label.",
+    "fdcId": 171610
+  },
+  {
+    "id": "caesar_dressing",
+    "name": "Caesar dressing",
+    "synonyms": [
+      "caesar dressing",
+      "caesar"
+    ],
+    "allergens": [
+      "fish",
+      "egg",
+      "milk"
+    ],
+    "fdcQuery": "salad dressing caesar dressing regular",
+    "density": {
+      "tbsp": 15,
+      "cup": 240
+    },
+    "priceKey": "caesar_dressing",
+    "fdcId": 169055,
+    "lactose": "low",
+    "lactose_g_per_100g": 1.5,
+    "notes": "Lactose value approximate (parmesan in dressing)."
+  },
+  {
+    "id": "chicken_breast",
+    "name": "Chicken breast",
+    "synonyms": [
+      "chicken breast",
+      "chicken breasts",
+      "boneless chicken breast",
+      "chicken"
+    ],
+    "allergens": [],
+    "fdcQuery": "chicken broilers or fryers breast meat only raw",
+    "density": {
+      "piece": 174,
+      "cup": 140
+    },
+    "priceKey": "chicken_breast",
+    "fdcId": 171077
+  },
+  {
+    "id": "chicken_thigh",
+    "name": "Chicken thigh",
+    "synonyms": [
+      "chicken thigh",
+      "chicken thighs"
+    ],
+    "allergens": [],
+    "fdcQuery": "chicken broilers or fryers thigh meat only raw",
+    "density": {
+      "piece": 110
+    },
+    "priceKey": "chicken_thigh",
+    "fdcId": 173627
+  },
+  {
+    "id": "ground_beef",
+    "name": "Ground beef",
+    "synonyms": [
+      "ground beef",
+      "beef mince",
+      "minced beef",
+      "hamburger meat"
+    ],
+    "allergens": [],
+    "fdcQuery": "beef ground 85% lean meat 15% fat raw",
+    "density": {
+      "cup": 225,
+      "piece": 113
+    },
+    "priceKey": "ground_beef",
+    "fdcId": 171796
+  },
+  {
+    "id": "lamb",
+    "name": "Lamb",
+    "synonyms": [
+      "lamb",
+      "lamb meat",
+      "lamb shoulder"
+    ],
+    "allergens": [],
+    "fdcQuery": "lamb domestic shoulder separable lean raw",
+    "density": {
+      "piece": 150
+    },
+    "priceKey": "lamb",
+    "fdcId": 175264
+  },
+  {
+    "id": "pork",
+    "name": "Pork",
+    "synonyms": [
+      "pork",
+      "pork chop",
+      "pork loin"
+    ],
+    "allergens": [],
+    "fdcQuery": "pork fresh loin separable lean and fat raw",
+    "density": {
+      "piece": 150
+    },
+    "priceKey": "pork",
+    "fdcId": 168312
+  },
+  {
+    "id": "turkey",
+    "name": "Turkey",
+    "synonyms": [
+      "turkey",
+      "ground turkey",
+      "turkey breast"
+    ],
+    "allergens": [],
+    "fdcQuery": "turkey ground raw",
+    "density": {
+      "cup": 220,
+      "piece": 113
+    },
+    "priceKey": "turkey",
+    "fdcId": 171505
+  },
+  {
+    "id": "chickpeas",
+    "name": "Chickpeas",
+    "synonyms": [
+      "chickpeas",
+      "chickpea",
+      "garbanzo beans",
+      "garbanzo"
+    ],
+    "allergens": [],
+    "fdcQuery": "chickpeas garbanzo beans mature seeds cooked boiled without salt",
+    "density": {
+      "cup": 164,
+      "can": 240
+    },
+    "priceKey": "chickpeas",
+    "notes": "Nutrition and price are for cooked/drained chickpeas.",
+    "fdcId": 173757
+  },
+  {
+    "id": "lentils",
+    "name": "Lentils",
+    "synonyms": [
+      "lentils",
+      "lentil",
+      "red lentils",
+      "brown lentils"
+    ],
+    "allergens": [],
+    "fdcQuery": "lentils mature seeds cooked boiled without salt",
+    "density": {
+      "cup": 198,
+      "tbsp": 12
+    },
+    "priceKey": "lentils",
+    "notes": "Nutrition and price are for cooked lentils.",
+    "fdcId": 172421
+  },
+  {
+    "id": "black_beans",
+    "name": "Black beans",
+    "synonyms": [
+      "black beans",
+      "black bean"
+    ],
+    "allergens": [],
+    "fdcQuery": "beans black mature seeds cooked boiled without salt",
+    "density": {
+      "cup": 172,
+      "can": 240
+    },
+    "priceKey": "black_beans",
+    "notes": "Nutrition and price are for cooked/drained beans.",
+    "fdcId": 173735
+  },
+  {
+    "id": "kidney_beans",
+    "name": "Kidney beans",
+    "synonyms": [
+      "kidney beans",
+      "red kidney beans"
+    ],
+    "allergens": [],
+    "fdcQuery": "beans kidney red mature seeds cooked boiled without salt",
+    "density": {
+      "cup": 177,
+      "can": 255
+    },
+    "priceKey": "kidney_beans",
+    "notes": "Nutrition and price are for cooked/drained beans.",
+    "fdcId": 175194
+  },
+  {
+    "id": "white_beans",
+    "name": "White beans",
+    "synonyms": [
+      "white beans",
+      "cannellini beans",
+      "navy beans",
+      "great northern beans"
+    ],
+    "allergens": [],
+    "fdcQuery": "beans white mature seeds cooked boiled without salt",
+    "density": {
+      "cup": 179,
+      "can": 255
+    },
+    "priceKey": "white_beans",
+    "notes": "Nutrition and price are for cooked/drained beans.",
+    "fdcId": 175203
+  },
+  {
+    "id": "peas",
+    "name": "Green peas",
+    "synonyms": [
+      "peas",
+      "green peas",
+      "frozen peas"
+    ],
+    "allergens": [],
+    "fdcQuery": "peas green frozen cooked boiled drained without salt",
+    "density": {
+      "cup": 160
+    },
+    "priceKey": "peas",
+    "fdcId": 170017
+  },
+  {
+    "id": "onion",
+    "name": "Onion",
+    "synonyms": [
+      "onion",
+      "onions",
+      "yellow onion",
+      "red onion",
+      "medium onion"
+    ],
+    "allergens": [],
+    "fdcQuery": "onions raw",
+    "density": {
+      "piece": 110,
+      "cup": 160,
+      "tbsp": 10
+    },
+    "priceKey": "onion",
+    "fdcId": 170000
+  },
+  {
+    "id": "garlic",
+    "name": "Garlic",
+    "synonyms": [
+      "garlic",
+      "garlic clove",
+      "garlic cloves"
+    ],
+    "allergens": [],
+    "fdcQuery": "garlic raw",
+    "density": {
+      "clove": 3,
+      "piece": 3,
+      "tsp": 2.8,
+      "tbsp": 8.5,
+      "cup": 136
+    },
+    "priceKey": "garlic",
+    "fdcId": 169230
+  },
+  {
+    "id": "ginger",
+    "name": "Ginger",
+    "synonyms": [
+      "ginger",
+      "fresh ginger",
+      "ginger root"
+    ],
+    "allergens": [],
+    "fdcQuery": "ginger root raw",
+    "density": {
+      "piece": 20,
+      "tsp": 1.8,
+      "tbsp": 5.4,
+      "cup": 96
+    },
+    "priceKey": "ginger",
+    "fdcId": 169231
+  },
+  {
+    "id": "tomato",
+    "name": "Tomato",
+    "synonyms": [
+      "tomato",
+      "tomatoes",
+      "fresh tomato",
+      "medium tomato"
+    ],
+    "allergens": [],
+    "fdcQuery": "tomatoes red ripe raw year round average",
+    "density": {
+      "piece": 120,
+      "cup": 180
+    },
+    "priceKey": "tomato",
+    "fdcId": 170457
+  },
+  {
+    "id": "canned_tomatoes",
+    "name": "Canned tomatoes",
+    "synonyms": [
+      "canned tomatoes",
+      "diced tomatoes",
+      "crushed tomatoes",
+      "tomato can"
+    ],
+    "allergens": [],
+    "fdcQuery": "tomatoes red ripe canned packed in tomato juice",
+    "density": {
+      "can": 400,
+      "cup": 240
+    },
+    "priceKey": "canned_tomatoes",
+    "fdcId": 170051
+  },
+  {
+    "id": "tomato_paste",
+    "name": "Tomato paste",
+    "synonyms": [
+      "tomato paste"
+    ],
+    "allergens": [],
+    "fdcQuery": "tomato products paste canned without salt added",
+    "density": {
+      "tbsp": 16,
+      "tsp": 5.3,
+      "can": 170
+    },
+    "priceKey": "tomato_paste",
+    "fdcId": 2685580
+  },
+  {
+    "id": "potato",
+    "name": "Potato",
+    "synonyms": [
+      "potato",
+      "potatoes",
+      "russet potato"
+    ],
+    "allergens": [],
+    "fdcQuery": "potatoes flesh and skin raw",
+    "density": {
+      "piece": 173,
+      "cup": 150
+    },
+    "priceKey": "potato",
+    "fdcId": 170026
+  },
+  {
+    "id": "carrot",
+    "name": "Carrot",
+    "synonyms": [
+      "carrot",
+      "carrots"
+    ],
+    "allergens": [],
+    "fdcQuery": "carrots raw",
+    "density": {
+      "piece": 61,
+      "cup": 128,
+      "tbsp": 6
+    },
+    "priceKey": "carrot",
+    "fdcId": 170393
+  },
+  {
+    "id": "spinach",
+    "name": "Spinach",
+    "synonyms": [
+      "spinach",
+      "fresh spinach",
+      "baby spinach"
+    ],
+    "allergens": [],
+    "fdcQuery": "spinach raw",
+    "density": {
+      "cup": 30,
+      "piece": 30
+    },
+    "priceKey": "spinach",
+    "fdcId": 168462
+  },
+  {
+    "id": "bell_pepper",
+    "name": "Bell pepper",
+    "synonyms": [
+      "bell pepper",
+      "bell peppers",
+      "red bell pepper",
+      "green bell pepper",
+      "capsicum"
+    ],
+    "allergens": [],
+    "fdcQuery": "peppers sweet red raw",
+    "density": {
+      "piece": 120,
+      "cup": 149
+    },
+    "priceKey": "bell_pepper",
+    "fdcId": 170108
+  },
+  {
+    "id": "cauliflower",
+    "name": "Cauliflower",
+    "synonyms": [
+      "cauliflower"
+    ],
+    "allergens": [],
+    "fdcQuery": "cauliflower raw",
+    "density": {
+      "cup": 107,
+      "piece": 600
+    },
+    "priceKey": "cauliflower",
+    "fdcId": 169986
+  },
+  {
+    "id": "broccoli",
+    "name": "Broccoli",
+    "synonyms": [
+      "broccoli"
+    ],
+    "allergens": [],
+    "fdcQuery": "broccoli raw",
+    "density": {
+      "cup": 91,
+      "piece": 148
+    },
+    "priceKey": "broccoli",
+    "fdcId": 747447
+  },
+  {
+    "id": "lemon",
+    "name": "Lemon",
+    "synonyms": [
+      "lemon",
+      "lemons",
+      "lemon juice"
+    ],
+    "allergens": [],
+    "fdcQuery": "lemons raw without peel",
+    "density": {
+      "piece": 60,
+      "tbsp": 15,
+      "cup": 240
+    },
+    "priceKey": "lemon",
+    "fdcId": 167746
+  },
+  {
+    "id": "lime",
+    "name": "Lime",
+    "synonyms": [
+      "lime",
+      "limes",
+      "lime juice"
+    ],
+    "allergens": [],
+    "fdcQuery": "limes raw",
+    "density": {
+      "piece": 67,
+      "tbsp": 15
+    },
+    "priceKey": "lime",
+    "fdcId": 168155
+  },
+  {
+    "id": "green_chili",
+    "name": "Green chili",
+    "synonyms": [
+      "green chili",
+      "green chile",
+      "green chillies",
+      "chili pepper",
+      "jalapeno"
+    ],
+    "allergens": [],
+    "fdcQuery": "peppers hot chili green raw",
+    "density": {
+      "piece": 15,
+      "cup": 90,
+      "tbsp": 10
+    },
+    "priceKey": "green_chili",
+    "fdcId": 170497
+  },
+  {
+    "id": "cilantro",
+    "name": "Cilantro",
+    "synonyms": [
+      "cilantro",
+      "fresh cilantro",
+      "coriander leaves"
+    ],
+    "allergens": [],
+    "fdcQuery": "coriander cilantro leaves raw",
+    "density": {
+      "cup": 16,
+      "tbsp": 1,
+      "piece": 30
+    },
+    "priceKey": "cilantro",
+    "fdcId": 169997
+  },
+  {
+    "id": "parsley",
+    "name": "Parsley",
+    "synonyms": [
+      "parsley",
+      "fresh parsley"
+    ],
+    "allergens": [],
+    "fdcQuery": "parsley fresh",
+    "density": {
+      "cup": 60,
+      "tbsp": 4,
+      "piece": 30
+    },
+    "priceKey": "parsley",
+    "fdcId": 170416
+  },
+  {
+    "id": "basil",
+    "name": "Basil",
+    "synonyms": [
+      "basil",
+      "fresh basil",
+      "basil leaves"
+    ],
+    "allergens": [],
+    "fdcQuery": "basil fresh",
+    "density": {
+      "cup": 24,
+      "tbsp": 2.5,
+      "piece": 30
+    },
+    "priceKey": "basil",
+    "fdcId": 172232
+  },
+  {
+    "id": "mint",
+    "name": "Mint",
+    "synonyms": [
+      "mint",
+      "fresh mint",
+      "mint leaves"
+    ],
+    "allergens": [],
+    "fdcQuery": "spearmint fresh",
+    "density": {
+      "cup": 26,
+      "tbsp": 3,
+      "piece": 30
+    },
+    "priceKey": "mint",
+    "fdcId": 173475
+  },
+  {
+    "id": "avocado",
+    "name": "Avocado",
+    "synonyms": [
+      "avocado",
+      "avocados"
+    ],
+    "allergens": [],
+    "fdcQuery": "avocados raw all commercial varieties",
+    "density": {
+      "piece": 150,
+      "cup": 150
+    },
+    "priceKey": "avocado",
+    "fdcId": 171705
+  },
+  {
+    "id": "cucumber",
+    "name": "Cucumber",
+    "synonyms": [
+      "cucumber",
+      "cucumbers"
+    ],
+    "allergens": [],
+    "fdcQuery": "cucumber with peel raw",
+    "density": {
+      "piece": 300,
+      "cup": 104
+    },
+    "priceKey": "cucumber",
+    "fdcId": 168409
+  },
+  {
+    "id": "green_onion",
+    "name": "Green onion",
+    "synonyms": [
+      "green onion",
+      "green onions",
+      "scallion",
+      "scallions",
+      "spring onion"
+    ],
+    "allergens": [],
+    "fdcQuery": "onions spring or scallions raw",
+    "density": {
+      "piece": 30,
+      "cup": 50,
+      "tbsp": 6
+    },
+    "priceKey": "green_onion",
+    "fdcId": 170005
+  },
+  {
+    "id": "banana",
+    "name": "Banana",
+    "synonyms": [
+      "banana",
+      "bananas"
+    ],
+    "allergens": [],
+    "fdcQuery": "bananas raw",
+    "density": {
+      "piece": 118,
+      "cup": 150
+    },
+    "priceKey": "banana",
+    "fdcId": 173944
+  },
+  {
+    "id": "olive_oil",
+    "name": "Olive oil",
+    "synonyms": [
+      "olive oil",
+      "extra virgin olive oil"
+    ],
+    "allergens": [],
+    "fdcQuery": "oil olive salad or cooking",
+    "density": {
+      "cup": 218,
+      "tbsp": 13.6,
+      "tsp": 4.5,
+      "ml": 0.92
+    },
+    "priceKey": "olive_oil",
+    "fdcId": 171413
+  },
+  {
+    "id": "vegetable_oil",
+    "name": "Vegetable oil",
+    "synonyms": [
+      "vegetable oil",
+      "canola oil",
+      "sunflower oil",
+      "cooking oil",
+      "oil"
+    ],
+    "allergens": [],
+    "fdcQuery": "oil vegetable soybean salad or cooking",
+    "density": {
+      "cup": 218,
+      "tbsp": 13.6,
+      "tsp": 4.5,
+      "ml": 0.92
+    },
+    "priceKey": "vegetable_oil",
+    "fdcId": 171411
+  },
+  {
+    "id": "coconut_oil",
+    "name": "Coconut oil",
+    "synonyms": [
+      "coconut oil"
+    ],
+    "allergens": [],
+    "fdcQuery": "oil coconut",
+    "density": {
+      "cup": 218,
+      "tbsp": 13.6,
+      "tsp": 4.5,
+      "ml": 0.92
+    },
+    "priceKey": "coconut_oil",
+    "fdcId": 171412
+  },
+  {
+    "id": "sugar",
+    "name": "Sugar",
+    "synonyms": [
+      "sugar",
+      "white sugar",
+      "granulated sugar",
+      "caster sugar"
+    ],
+    "allergens": [],
+    "fdcQuery": "sugars granulated",
+    "density": {
+      "cup": 200,
+      "tbsp": 12.6,
+      "tsp": 4.2
+    },
+    "priceKey": "sugar",
+    "fdcId": 746784
+  },
+  {
+    "id": "brown_sugar",
+    "name": "Brown sugar",
+    "synonyms": [
+      "brown sugar"
+    ],
+    "allergens": [],
+    "fdcQuery": "sugars brown",
+    "density": {
+      "cup": 220,
+      "tbsp": 13.8,
+      "tsp": 4.6
+    },
+    "priceKey": "brown_sugar",
+    "fdcId": 168833
+  },
+  {
+    "id": "honey",
+    "name": "Honey",
+    "synonyms": [
+      "honey"
+    ],
+    "allergens": [],
+    "fdcQuery": "honey",
+    "density": {
+      "cup": 339,
+      "tbsp": 21,
+      "tsp": 7
+    },
+    "priceKey": "honey",
+    "fdcId": 169640
+  },
+  {
+    "id": "maple_syrup",
+    "name": "Maple syrup",
+    "synonyms": [
+      "maple syrup"
+    ],
+    "allergens": [],
+    "fdcQuery": "syrup maple",
+    "density": {
+      "cup": 320,
+      "tbsp": 20,
+      "tsp": 6.7
+    },
+    "priceKey": "maple_syrup",
+    "fdcId": 170276
+  },
+  {
+    "id": "salt",
+    "name": "Salt",
+    "synonyms": [
+      "salt",
+      "table salt",
+      "kosher salt",
+      "sea salt"
+    ],
+    "allergens": [],
+    "fdcQuery": "salt table",
+    "density": {
+      "tsp": 6,
+      "tbsp": 18,
+      "cup": 292
+    },
+    "pantryStaple": true,
+    "notes": "Pantry staple — not priced. 1 tsp salt ≈ 2,300 mg sodium.",
+    "fdcId": 173468
+  },
+  {
+    "id": "black_pepper",
+    "name": "Black pepper",
+    "synonyms": [
+      "black pepper",
+      "pepper",
+      "peppercorn",
+      "ground black pepper"
+    ],
+    "allergens": [],
+    "fdcQuery": "spices pepper black",
+    "density": {
+      "tsp": 2.3,
+      "tbsp": 6.9
+    },
+    "pantryStaple": true,
+    "fdcId": 170931
+  },
+  {
+    "id": "cumin",
+    "name": "Cumin",
+    "synonyms": [
+      "cumin",
+      "cumin seeds",
+      "ground cumin",
+      "jeera"
+    ],
+    "allergens": [],
+    "fdcQuery": "spices cumin seed",
+    "density": {
+      "tsp": 2.1,
+      "tbsp": 6
+    },
+    "priceKey": "cumin",
+    "fdcId": 170923
+  },
+  {
+    "id": "coriander",
+    "name": "Coriander",
+    "synonyms": [
+      "coriander",
+      "ground coriander",
+      "coriander powder"
+    ],
+    "allergens": [],
+    "fdcQuery": "spices coriander seed",
+    "density": {
+      "tsp": 1.8,
+      "tbsp": 5
+    },
+    "priceKey": "coriander",
+    "fdcId": 170922
+  },
+  {
+    "id": "garam_masala",
+    "name": "Garam masala",
+    "synonyms": [
+      "garam masala"
+    ],
+    "allergens": [],
+    "density": {
+      "tsp": 2.6,
+      "tbsp": 7.6
+    },
+    "priceKey": "garam_masala"
+  },
+  {
+    "id": "turmeric",
+    "name": "Turmeric",
+    "synonyms": [
+      "turmeric",
+      "ground turmeric",
+      "haldi"
+    ],
+    "allergens": [],
+    "fdcQuery": "spices turmeric ground",
+    "density": {
+      "tsp": 3,
+      "tbsp": 9
+    },
+    "priceKey": "turmeric",
+    "fdcId": 172231
+  },
+  {
+    "id": "paprika",
+    "name": "Paprika",
+    "synonyms": [
+      "paprika",
+      "smoked paprika"
+    ],
+    "allergens": [],
+    "fdcQuery": "spices paprika",
+    "density": {
+      "tsp": 2.3,
+      "tbsp": 6.8
+    },
+    "priceKey": "paprika",
+    "fdcId": 171329
+  },
+  {
+    "id": "chili_powder",
+    "name": "Chili powder",
+    "synonyms": [
+      "chili powder",
+      "chilli powder",
+      "cayenne"
+    ],
+    "allergens": [],
+    "fdcQuery": "spices chili powder",
+    "density": {
+      "tsp": 2.7,
+      "tbsp": 8
+    },
+    "priceKey": "chili_powder",
+    "fdcId": 171319
+  },
+  {
+    "id": "cinnamon",
+    "name": "Cinnamon",
+    "synonyms": [
+      "cinnamon",
+      "ground cinnamon"
+    ],
+    "allergens": [],
+    "fdcQuery": "spices cinnamon ground",
+    "density": {
+      "tsp": 2.6,
+      "tbsp": 7.8
+    },
+    "priceKey": "cinnamon",
+    "fdcId": 171320
+  },
+  {
+    "id": "cardamom",
+    "name": "Cardamom",
+    "synonyms": [
+      "cardamom",
+      "ground cardamom",
+      "cardamom pods"
+    ],
+    "allergens": [],
+    "fdcQuery": "spices cardamom",
+    "density": {
+      "tsp": 2,
+      "tbsp": 6,
+      "piece": 0.3
+    },
+    "priceKey": "cardamom",
+    "fdcId": 170919
+  },
+  {
+    "id": "vanilla_extract",
+    "name": "Vanilla extract",
+    "synonyms": [
+      "vanilla extract",
+      "vanilla"
+    ],
+    "allergens": [],
+    "fdcQuery": "vanilla extract",
+    "density": {
+      "tsp": 4.2,
+      "tbsp": 13
+    },
+    "priceKey": "vanilla_extract",
+    "fdcId": 173471
+  },
+  {
+    "id": "baking_powder",
+    "name": "Baking powder",
+    "synonyms": [
+      "baking powder"
+    ],
+    "allergens": [],
+    "fdcQuery": "leavening agents baking powder double-acting straight phosphate",
+    "density": {
+      "tsp": 4.6,
+      "tbsp": 13.8
+    },
+    "priceKey": "baking_powder",
+    "fdcId": 172804
+  },
+  {
+    "id": "cornstarch",
+    "name": "Cornstarch",
+    "synonyms": [
+      "cornstarch",
+      "corn starch",
+      "cornflour"
+    ],
+    "allergens": [],
+    "fdcQuery": "cornstarch",
+    "density": {
+      "cup": 128,
+      "tbsp": 8,
+      "tsp": 2.7
+    },
+    "priceKey": "cornstarch",
+    "fdcId": 169698
+  },
+  {
+    "id": "vinegar",
+    "name": "Vinegar",
+    "synonyms": [
+      "vinegar",
+      "white vinegar",
+      "distilled vinegar",
+      "balsamic vinegar"
+    ],
+    "allergens": [],
+    "fdcQuery": "vinegar distilled",
+    "density": {
+      "cup": 240,
+      "tbsp": 15,
+      "tsp": 5,
+      "ml": 1
+    },
+    "priceKey": "vinegar",
+    "fdcId": 172237
+  },
+  {
+    "id": "dried_herbs",
+    "name": "Dried herbs",
+    "synonyms": [
+      "dried herbs",
+      "mixed herbs",
+      "herbs",
+      "oregano",
+      "dried oregano",
+      "thyme"
+    ],
+    "allergens": [],
+    "fdcQuery": "spices oregano dried",
+    "density": {
+      "tsp": 1,
+      "tbsp": 3
+    },
+    "priceKey": "dried_herbs",
+    "fdcId": 171328
+  },
+  {
+    "id": "vegetable_stock_cube",
+    "name": "Vegetable stock cube",
+    "synonyms": [
+      "vegetable stock cube",
+      "stock cube",
+      "bouillon cube",
+      "vegetable bouillon"
+    ],
+    "allergens": [],
+    "density": {
+      "piece": 4,
+      "tsp": 4
+    },
+    "priceKey": "vegetable_stock_cube",
+    "notes": "Brands vary — check the label for gluten, milk, soy, and celery."
+  },
+  {
+    "id": "monk_fruit",
+    "name": "Monk fruit sweetener",
+    "synonyms": [
+      "monk fruit",
+      "monk fruit sweetener",
+      "stevia",
+      "stevia sweetener",
+      "erythritol"
+    ],
+    "allergens": [],
+    "density": {
+      "tsp": 4,
+      "tbsp": 12
+    },
+    "priceKey": "monk_fruit",
+    "notes": "Sugar-alcohol blend; sweetness varies by brand — check the label."
+  },
+  {
+    "id": "egg_free_mayo",
+    "name": "Egg-free mayo",
+    "synonyms": [
+      "egg free mayo",
+      "egg-free mayo",
+      "vegan mayo",
+      "vegan mayonnaise"
+    ],
+    "allergens": [
+      "soy"
+    ],
+    "density": {
+      "tbsp": 14,
+      "cup": 224
+    },
+    "priceKey": "egg_free_mayo",
+    "notes": "Many egg-free mayos contain soy — check the label."
+  },
+  {
+    "id": "oat_milk",
+    "name": "Oat milk",
+    "synonyms": [
+      "oat milk",
+      "oatmilk"
+    ],
+    "allergens": [],
+    "mayContain": [
+      "gluten"
+    ],
+    "density": {
+      "cup": 240,
+      "ml": 1
+    },
+    "priceKey": "oat_milk",
+    "notes": "Oats are a cross-contact risk for gluten; certified gluten-free oat milk avoids it."
+  },
+  {
+    "id": "rice_milk",
+    "name": "Rice milk",
+    "synonyms": [
+      "rice milk",
+      "ricemilk"
+    ],
+    "allergens": [],
+    "density": {
+      "cup": 240,
+      "ml": 1
+    },
+    "priceKey": "rice_milk"
+  },
+  {
+    "id": "water",
+    "name": "Water",
+    "synonyms": [
+      "water"
+    ],
+    "allergens": [],
+    "fdcQuery": "water tap drinking",
+    "density": {
+      "cup": 240,
+      "tbsp": 15,
+      "tsp": 5,
+      "ml": 1
+    },
+    "pantryStaple": true,
+    "fdcId": 2710707
+  }
+]
