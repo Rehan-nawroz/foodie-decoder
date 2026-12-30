@@ -1,0 +1,1169 @@
+[
+  {
+    "key": "egg",
+    "label": "Eggs, grade A, large",
+    "unit": "each",
+    "priceUsd": 0.19175,
+    "source": "BLS-AP",
+    "asOf": "2026-11",
+    "packageLabel": "per dozen ($2.301)",
+    "note": "BLS Average Price Data, Nov 2026 (APU0000708111)."
+  },
+  {
+    "key": "milk_whole",
+    "label": "Milk, whole, fortified",
+    "unit": "ml",
+    "priceUsd": 0.001106,
+    "source": "BLS-AP",
+    "asOf": "2026-11",
+    "packageLabel": "per gallon ($4.187)",
+    "note": "BLS Average Price Data, Nov 2026 (APU0000709112)."
+  },
+  {
+    "key": "milk_lowfat",
+    "label": "Milk, low-fat (2%)",
+    "unit": "ml",
+    "priceUsd": 0.001054,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per gallon (~$3.99)"
+  },
+  {
+    "key": "milk_lactose_free",
+    "label": "Milk, lactose-free",
+    "unit": "ml",
+    "priceUsd": 0.003165,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "half gallon (~$5.99)"
+  },
+  {
+    "key": "heavy_cream",
+    "label": "Cream, heavy whipping",
+    "unit": "ml",
+    "priceUsd": 0.01055,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pint (~$4.99)"
+  },
+  {
+    "key": "yogurt",
+    "label": "Yogurt, plain, whole milk",
+    "unit": "g",
+    "priceUsd": 0.00495,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "32 oz tub (~$4.49)"
+  },
+  {
+    "key": "greek_yogurt",
+    "label": "Yogurt, Greek, plain",
+    "unit": "g",
+    "priceUsd": 0.006053,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "32 oz tub (~$5.49)"
+  },
+  {
+    "key": "butter",
+    "label": "Butter, salted",
+    "unit": "g",
+    "priceUsd": 0.011001,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$4.99)"
+  },
+  {
+    "key": "ghee",
+    "label": "Ghee, clarified butter",
+    "unit": "g",
+    "priceUsd": 0.026433,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz jar (~$11.99)"
+  },
+  {
+    "key": "cheddar_cheese",
+    "label": "Cheese, cheddar",
+    "unit": "g",
+    "priceUsd": 0.012103,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$5.49)"
+  },
+  {
+    "key": "mozzarella",
+    "label": "Cheese, mozzarella",
+    "unit": "g",
+    "priceUsd": 0.011001,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$4.99)"
+  },
+  {
+    "key": "parmesan",
+    "label": "Cheese, parmesan, grated",
+    "unit": "g",
+    "priceUsd": 0.03082,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "8 oz (~$6.99)"
+  },
+  {
+    "key": "feta",
+    "label": "Cheese, feta",
+    "unit": "g",
+    "priceUsd": 0.026411,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "8 oz (~$5.99)"
+  },
+  {
+    "key": "paneer",
+    "label": "Paneer",
+    "unit": "g",
+    "priceUsd": 0.016147,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "12 oz (~$5.49)"
+  },
+  {
+    "key": "cream_cheese",
+    "label": "Cheese, cream",
+    "unit": "g",
+    "priceUsd": 0.017593,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "8 oz (~$3.99)"
+  },
+  {
+    "key": "condensed_milk",
+    "label": "Milk, sweetened condensed",
+    "unit": "g",
+    "priceUsd": 0.010076,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "14 oz can (~$3.99)"
+  },
+  {
+    "key": "whey_protein",
+    "label": "Whey protein powder",
+    "unit": "g",
+    "priceUsd": 0.033065,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2 lb tub (~$29.99)"
+  },
+  {
+    "key": "mayo",
+    "label": "Mayonnaise, regular",
+    "unit": "g",
+    "priceUsd": 0.004694,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "30 oz jar (~$3.99)"
+  },
+  {
+    "key": "aioli",
+    "label": "Aioli",
+    "unit": "g",
+    "priceUsd": 0.013206,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "12 oz (~$4.49)"
+  },
+  {
+    "key": "peanut",
+    "label": "Peanuts, roasted",
+    "unit": "g",
+    "priceUsd": 0.00549,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$2.49)"
+  },
+  {
+    "key": "peanut_butter",
+    "label": "Peanut butter, smooth",
+    "unit": "g",
+    "priceUsd": 0.007694,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$3.49)"
+  },
+  {
+    "key": "almond",
+    "label": "Almonds",
+    "unit": "g",
+    "priceUsd": 0.01541,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$6.99)"
+  },
+  {
+    "key": "cashew",
+    "label": "Cashews",
+    "unit": "g",
+    "priceUsd": 0.017615,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$7.99)"
+  },
+  {
+    "key": "walnut",
+    "label": "Walnuts",
+    "unit": "g",
+    "priceUsd": 0.01982,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$8.99)"
+  },
+  {
+    "key": "pistachio",
+    "label": "Pistachios",
+    "unit": "g",
+    "priceUsd": 0.022024,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$9.99)"
+  },
+  {
+    "key": "hazelnut",
+    "label": "Hazelnuts",
+    "unit": "g",
+    "priceUsd": 0.022024,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$9.99)"
+  },
+  {
+    "key": "pecan",
+    "label": "Pecans",
+    "unit": "g",
+    "priceUsd": 0.026433,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$11.99)"
+  },
+  {
+    "key": "coconut_milk",
+    "label": "Coconut milk, canned",
+    "unit": "ml",
+    "priceUsd": 0.005725,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "13.5 oz can (~$2.29)"
+  },
+  {
+    "key": "sunflower_seed_butter",
+    "label": "Sunflower seed butter",
+    "unit": "g",
+    "priceUsd": 0.013206,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$5.99)"
+  },
+  {
+    "key": "tahini",
+    "label": "Tahini",
+    "unit": "g",
+    "priceUsd": 0.01541,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$6.99)"
+  },
+  {
+    "key": "sesame_seeds",
+    "label": "Sesame seeds",
+    "unit": "g",
+    "priceUsd": 0.019797,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "8 oz (~$4.49)"
+  },
+  {
+    "key": "sesame_oil",
+    "label": "Sesame oil",
+    "unit": "ml",
+    "priceUsd": 0.03596,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "8.45 fl oz (~$8.99)"
+  },
+  {
+    "key": "hummus",
+    "label": "Hummus",
+    "unit": "g",
+    "priceUsd": 0.015866,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "10 oz (~$4.49)"
+  },
+  {
+    "key": "wheat_flour",
+    "label": "Wheat flour, all-purpose",
+    "unit": "g",
+    "priceUsd": 0.001539,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "5 lb (~$3.49)"
+  },
+  {
+    "key": "bread",
+    "label": "Bread, white, pan",
+    "unit": "g",
+    "priceUsd": 0.004134,
+    "source": "BLS-AP",
+    "asOf": "2026-11",
+    "packageLabel": "per pound ($1.875)",
+    "note": "BLS Average Price Data, Nov 2026 (APU0000702111)."
+  },
+  {
+    "key": "breadcrumbs",
+    "label": "Breadcrumbs, plain",
+    "unit": "g",
+    "priceUsd": 0.005859,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "15 oz (~$2.49)"
+  },
+  {
+    "key": "gluten_free_breadcrumbs",
+    "label": "Breadcrumbs, gluten-free",
+    "unit": "g",
+    "priceUsd": 0.014676,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "12 oz (~$4.99)"
+  },
+  {
+    "key": "pasta",
+    "label": "Pasta, dry",
+    "unit": "g",
+    "priceUsd": 0.004387,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$1.99)"
+  },
+  {
+    "key": "gluten_free_pasta",
+    "label": "Pasta, gluten-free, dry",
+    "unit": "g",
+    "priceUsd": 0.008794,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "12 oz (~$2.99)"
+  },
+  {
+    "key": "semolina",
+    "label": "Semolina",
+    "unit": "g",
+    "priceUsd": 0.002745,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2 lb (~$2.49)"
+  },
+  {
+    "key": "couscous",
+    "label": "Couscous, dry",
+    "unit": "g",
+    "priceUsd": 0.006592,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$2.99)"
+  },
+  {
+    "key": "flour_tortilla",
+    "label": "Tortillas, flour",
+    "unit": "each",
+    "priceUsd": 0.349,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "10-count pack (~$3.49)"
+  },
+  {
+    "key": "corn_tortilla",
+    "label": "Tortillas, corn",
+    "unit": "each",
+    "priceUsd": 0.099667,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "30-count pack (~$2.99)"
+  },
+  {
+    "key": "naan",
+    "label": "Naan, plain",
+    "unit": "each",
+    "priceUsd": 0.9975,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "4-pack (~$3.99)"
+  },
+  {
+    "key": "oats",
+    "label": "Oats, rolled",
+    "unit": "g",
+    "priceUsd": 0.00251,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "42 oz (~$2.99)"
+  },
+  {
+    "key": "white_rice",
+    "label": "Rice, white, long-grain",
+    "unit": "g",
+    "priceUsd": 0.001539,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "5 lb (~$3.49)"
+  },
+  {
+    "key": "barley",
+    "label": "Barley, pearled",
+    "unit": "g",
+    "priceUsd": 0.00549,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$2.49)"
+  },
+  {
+    "key": "malt_vinegar",
+    "label": "Vinegar, malt",
+    "unit": "ml",
+    "priceUsd": 0.00498,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16.9 fl oz (~$2.49)"
+  },
+  {
+    "key": "soy_sauce",
+    "label": "Soy sauce",
+    "unit": "ml",
+    "priceUsd": 0.00786,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "15 fl oz (~$3.49)"
+  },
+  {
+    "key": "low_sodium_soy_sauce",
+    "label": "Soy sauce, low-sodium",
+    "unit": "ml",
+    "priceUsd": 0.010113,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "15 fl oz (~$4.49)"
+  },
+  {
+    "key": "tamari",
+    "label": "Tamari",
+    "unit": "ml",
+    "priceUsd": 0.023615,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "10 fl oz (~$6.99)"
+  },
+  {
+    "key": "hoisin_sauce",
+    "label": "Hoisin sauce",
+    "unit": "g",
+    "priceUsd": 0.006843,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "18 oz (~$3.49)"
+  },
+  {
+    "key": "teriyaki_sauce",
+    "label": "Teriyaki sauce",
+    "unit": "g",
+    "priceUsd": 0.008212,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "15 oz (~$3.49)"
+  },
+  {
+    "key": "seitan",
+    "label": "Seitan",
+    "unit": "g",
+    "priceUsd": 0.013206,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$5.99)"
+  },
+  {
+    "key": "coconut_aminos",
+    "label": "Coconut aminos",
+    "unit": "ml",
+    "priceUsd": 0.01798,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16.9 fl oz (~$8.99)"
+  },
+  {
+    "key": "tofu",
+    "label": "Tofu, firm",
+    "unit": "g",
+    "priceUsd": 0.006272,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "14 oz (~$2.49)"
+  },
+  {
+    "key": "tempeh",
+    "label": "Tempeh",
+    "unit": "g",
+    "priceUsd": 0.017593,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "8 oz (~$3.99)"
+  },
+  {
+    "key": "edamame",
+    "label": "Edamame, shelled",
+    "unit": "g",
+    "priceUsd": 0.008794,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "12 oz (~$2.99)"
+  },
+  {
+    "key": "soy_milk",
+    "label": "Soy milk",
+    "unit": "ml",
+    "priceUsd": 0.001844,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "half gallon (~$3.49)"
+  },
+  {
+    "key": "miso",
+    "label": "Miso",
+    "unit": "g",
+    "priceUsd": 0.013206,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$5.99)"
+  },
+  {
+    "key": "salmon",
+    "label": "Salmon, Atlantic, farmed",
+    "unit": "g",
+    "priceUsd": 0.022024,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$9.99)"
+  },
+  {
+    "key": "canned_tuna",
+    "label": "Tuna, light, canned in water",
+    "unit": "g",
+    "priceUsd": 0.010493,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "5 oz can (~$1.49)"
+  },
+  {
+    "key": "cod",
+    "label": "Cod",
+    "unit": "g",
+    "priceUsd": 0.01982,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$8.99)"
+  },
+  {
+    "key": "anchovy",
+    "label": "Anchovies, canned",
+    "unit": "g",
+    "priceUsd": 0.052734,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2 oz can (~$2.99)"
+  },
+  {
+    "key": "shrimp",
+    "label": "Shrimp",
+    "unit": "g",
+    "priceUsd": 0.022024,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$9.99)"
+  },
+  {
+    "key": "oyster_sauce",
+    "label": "Oyster sauce",
+    "unit": "g",
+    "priceUsd": 0.006843,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "18 oz (~$3.49)"
+  },
+  {
+    "key": "fish_sauce",
+    "label": "Fish sauce",
+    "unit": "ml",
+    "priceUsd": 0.00698,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16.9 fl oz (~$3.49)"
+  },
+  {
+    "key": "worcestershire_sauce",
+    "label": "Worcestershire sauce",
+    "unit": "ml",
+    "priceUsd": 0.00786,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "15 fl oz (~$3.49)"
+  },
+  {
+    "key": "caesar_dressing",
+    "label": "Caesar dressing",
+    "unit": "g",
+    "priceUsd": 0.008789,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$3.99)"
+  },
+  {
+    "key": "chicken_breast",
+    "label": "Chicken breast, boneless",
+    "unit": "g",
+    "priceUsd": 0.008865,
+    "source": "BLS-AP",
+    "asOf": "2026-11",
+    "packageLabel": "per pound ($4.021)",
+    "note": "BLS Average Price Data, Nov 2026 (APU0000FF1101)."
+  },
+  {
+    "key": "chicken_thigh",
+    "label": "Chicken thigh, boneless",
+    "unit": "g",
+    "priceUsd": 0.00549,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$2.49)"
+  },
+  {
+    "key": "ground_beef",
+    "label": "Ground beef, 85% lean",
+    "unit": "g",
+    "priceUsd": 0.014905,
+    "source": "BLS-AP",
+    "asOf": "2026-11",
+    "packageLabel": "per pound ($6.761)",
+    "note": "BLS Average Price Data, Nov 2026 (APU0000703112)."
+  },
+  {
+    "key": "lamb",
+    "label": "Lamb, shoulder",
+    "unit": "g",
+    "priceUsd": 0.01982,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$8.99)"
+  },
+  {
+    "key": "pork",
+    "label": "Pork, loin",
+    "unit": "g",
+    "priceUsd": 0.009899,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$4.49)"
+  },
+  {
+    "key": "turkey",
+    "label": "Turkey, ground",
+    "unit": "g",
+    "priceUsd": 0.012103,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$5.49)"
+  },
+  {
+    "key": "chickpeas",
+    "label": "Chickpeas, canned, drained",
+    "unit": "g",
+    "priceUsd": 0.004542,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "15.5 oz can (~$1.09)"
+  },
+  {
+    "key": "lentils",
+    "label": "Lentils, cooked equivalent",
+    "unit": "g",
+    "priceUsd": 0.00149,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "dry $1.69/lb, ~2.5x cooked yield"
+  },
+  {
+    "key": "black_beans",
+    "label": "Black beans, canned, drained",
+    "unit": "g",
+    "priceUsd": 0.004542,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "15.5 oz can (~$1.09)"
+  },
+  {
+    "key": "kidney_beans",
+    "label": "Kidney beans, canned, drained",
+    "unit": "g",
+    "priceUsd": 0.004275,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "15.5 oz can (~$1.09)"
+  },
+  {
+    "key": "white_beans",
+    "label": "White beans, canned, drained",
+    "unit": "g",
+    "priceUsd": 0.004275,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "15.5 oz can (~$1.09)"
+  },
+  {
+    "key": "peas",
+    "label": "Peas, green, frozen",
+    "unit": "g",
+    "priceUsd": 0.004387,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$1.99)"
+  },
+  {
+    "key": "onion",
+    "label": "Onions, yellow",
+    "unit": "g",
+    "priceUsd": 0.002183,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$0.99)"
+  },
+  {
+    "key": "garlic",
+    "label": "Garlic",
+    "unit": "g",
+    "priceUsd": 0.006592,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$2.99)"
+  },
+  {
+    "key": "ginger",
+    "label": "Ginger root",
+    "unit": "g",
+    "priceUsd": 0.008796,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$3.99)"
+  },
+  {
+    "key": "tomato",
+    "label": "Tomatoes, fresh",
+    "unit": "g",
+    "priceUsd": 0.00549,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$2.49)"
+  },
+  {
+    "key": "canned_tomatoes",
+    "label": "Tomatoes, canned, diced",
+    "unit": "g",
+    "priceUsd": 0.003139,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "14.5 oz can (~$1.29)"
+  },
+  {
+    "key": "tomato_paste",
+    "label": "Tomato paste, canned",
+    "unit": "g",
+    "priceUsd": 0.005824,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "6 oz can (~$0.99)"
+  },
+  {
+    "key": "potato",
+    "label": "Potatoes, russet",
+    "unit": "g",
+    "priceUsd": 0.002183,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$0.99)"
+  },
+  {
+    "key": "carrot",
+    "label": "Carrots",
+    "unit": "g",
+    "priceUsd": 0.002183,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$0.99)"
+  },
+  {
+    "key": "spinach",
+    "label": "Spinach, fresh",
+    "unit": "g",
+    "priceUsd": 0.012332,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "10 oz (~$3.49)"
+  },
+  {
+    "key": "bell_pepper",
+    "label": "Bell pepper",
+    "unit": "g",
+    "priceUsd": 0.004387,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$1.99)"
+  },
+  {
+    "key": "cauliflower",
+    "label": "Cauliflower",
+    "unit": "g",
+    "priceUsd": 0.00549,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$2.49)"
+  },
+  {
+    "key": "broccoli",
+    "label": "Broccoli",
+    "unit": "g",
+    "priceUsd": 0.00549,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$2.49)"
+  },
+  {
+    "key": "lemon",
+    "label": "Lemons",
+    "unit": "each",
+    "priceUsd": 0.79,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "each (~$0.79)"
+  },
+  {
+    "key": "lime",
+    "label": "Limes",
+    "unit": "each",
+    "priceUsd": 0.5,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "each (~$0.50)"
+  },
+  {
+    "key": "green_chili",
+    "label": "Green chili peppers",
+    "unit": "g",
+    "priceUsd": 0.006592,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$2.99)"
+  },
+  {
+    "key": "cilantro",
+    "label": "Cilantro, bunch",
+    "unit": "each",
+    "priceUsd": 0.99,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per bunch (~$0.99, ~30 g leaves)"
+  },
+  {
+    "key": "parsley",
+    "label": "Parsley, bunch",
+    "unit": "each",
+    "priceUsd": 0.99,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per bunch (~$0.99, ~30 g)"
+  },
+  {
+    "key": "basil",
+    "label": "Basil, pack",
+    "unit": "each",
+    "priceUsd": 0.99,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pack (~$0.99, ~30 g)"
+  },
+  {
+    "key": "mint",
+    "label": "Mint, bunch",
+    "unit": "each",
+    "priceUsd": 0.99,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per bunch (~$0.99, ~30 g)"
+  },
+  {
+    "key": "avocado",
+    "label": "Avocados",
+    "unit": "each",
+    "priceUsd": 1.25,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "each (~$1.25)"
+  },
+  {
+    "key": "cucumber",
+    "label": "Cucumber",
+    "unit": "each",
+    "priceUsd": 0.79,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "each (~$0.79)"
+  },
+  {
+    "key": "green_onion",
+    "label": "Green onions, bunch",
+    "unit": "each",
+    "priceUsd": 0.99,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per bunch (~$0.99, ~30 g)"
+  },
+  {
+    "key": "banana",
+    "label": "Bananas",
+    "unit": "g",
+    "priceUsd": 0.001422,
+    "source": "BLS-AP",
+    "asOf": "2026-11",
+    "packageLabel": "per pound ($0.645)",
+    "note": "BLS Average Price Data, Nov 2026 (APU0000711211)."
+  },
+  {
+    "key": "olive_oil",
+    "label": "Olive oil, extra virgin",
+    "unit": "ml",
+    "priceUsd": 0.01299,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per liter (~$12.99)"
+  },
+  {
+    "key": "vegetable_oil",
+    "label": "Vegetable oil",
+    "unit": "ml",
+    "priceUsd": 0.003164,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "48 fl oz (~$4.49)"
+  },
+  {
+    "key": "coconut_oil",
+    "label": "Coconut oil",
+    "unit": "ml",
+    "priceUsd": 0.0193,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "14 fl oz (~$7.99)"
+  },
+  {
+    "key": "sugar",
+    "label": "Sugar, granulated",
+    "unit": "g",
+    "priceUsd": 0.002844,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$1.29)"
+  },
+  {
+    "key": "brown_sugar",
+    "label": "Sugar, brown",
+    "unit": "g",
+    "priceUsd": 0.003285,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per pound (~$1.49)"
+  },
+  {
+    "key": "honey",
+    "label": "Honey",
+    "unit": "g",
+    "priceUsd": 0.016147,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "12 oz (~$5.49)"
+  },
+  {
+    "key": "maple_syrup",
+    "label": "Maple syrup",
+    "unit": "ml",
+    "priceUsd": 0.023973,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "12.7 fl oz (~$8.99)"
+  },
+  {
+    "key": "cumin",
+    "label": "Cumin, ground",
+    "unit": "g",
+    "priceUsd": 0.061552,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2 oz (~$3.49)"
+  },
+  {
+    "key": "coriander",
+    "label": "Coriander, ground",
+    "unit": "g",
+    "priceUsd": 0.061552,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2 oz (~$3.49)"
+  },
+  {
+    "key": "garam_masala",
+    "label": "Garam masala",
+    "unit": "g",
+    "priceUsd": 0.050404,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "3.5 oz (~$4.99)"
+  },
+  {
+    "key": "turmeric",
+    "label": "Turmeric, ground",
+    "unit": "g",
+    "priceUsd": 0.061552,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2 oz (~$3.49)"
+  },
+  {
+    "key": "paprika",
+    "label": "Paprika",
+    "unit": "g",
+    "priceUsd": 0.061552,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2 oz (~$3.49)"
+  },
+  {
+    "key": "chili_powder",
+    "label": "Chili powder",
+    "unit": "g",
+    "priceUsd": 0.049155,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2.5 oz (~$3.49)"
+  },
+  {
+    "key": "cinnamon",
+    "label": "Cinnamon, ground",
+    "unit": "g",
+    "priceUsd": 0.051324,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2.4 oz (~$3.49)"
+  },
+  {
+    "key": "cardamom",
+    "label": "Cardamom, ground",
+    "unit": "g",
+    "priceUsd": 0.140917,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2 oz (~$7.99)"
+  },
+  {
+    "key": "vanilla_extract",
+    "label": "Vanilla extract",
+    "unit": "ml",
+    "priceUsd": 0.084576,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "2 fl oz (~$4.99)"
+  },
+  {
+    "key": "baking_powder",
+    "label": "Baking powder",
+    "unit": "g",
+    "priceUsd": 0.010826,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "8.1 oz (~$2.49)"
+  },
+  {
+    "key": "cornstarch",
+    "label": "Cornstarch",
+    "unit": "g",
+    "priceUsd": 0.004387,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "16 oz (~$1.99)"
+  },
+  {
+    "key": "vinegar",
+    "label": "Vinegar, distilled",
+    "unit": "ml",
+    "priceUsd": 0.001575,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "32 fl oz (~$1.49)"
+  },
+  {
+    "key": "dried_herbs",
+    "label": "Dried herbs (oregano)",
+    "unit": "g",
+    "priceUsd": 0.142381,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "0.75 oz (~$2.99)"
+  },
+  {
+    "key": "vegetable_stock_cube",
+    "label": "Vegetable bouillon cube",
+    "unit": "each",
+    "priceUsd": 0.15,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per cube (~$1.19/8)"
+  },
+  {
+    "key": "monk_fruit",
+    "label": "Monk fruit sweetener",
+    "unit": "g",
+    "priceUsd": 0.03,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "per gram (~$12/lb)"
+  },
+  {
+    "key": "egg_free_mayo",
+    "label": "Egg-free (vegan) mayonnaise",
+    "unit": "g",
+    "priceUsd": 0.014676,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "12 oz (~$4.99)"
+  },
+  {
+    "key": "oat_milk",
+    "label": "Oat milk",
+    "unit": "ml",
+    "priceUsd": 0.002636,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "half gallon (~$4.99)"
+  },
+  {
+    "key": "rice_milk",
+    "label": "Rice milk",
+    "unit": "ml",
+    "priceUsd": 0.002372,
+    "source": "estimate",
+    "asOf": "2026-11",
+    "packageLabel": "half gallon (~$4.49)"
+  }
+]
