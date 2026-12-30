@@ -209,6 +209,95 @@ describe('suggestSwaps', () => {
     expect(swap.costDeltaUsd).toBeGreaterThan(0)
   })
 
+  it('blocks oat milk for a gluten allergy because it may contain gluten', () => {
+    const plainMilk = swapsFor([ingredient('milk', 1, 'cup')], plain)
+    const oatForPlain = plainMilk.find((s) => s.ruleId === 'milk_to_oat_milk')!
+    expect(oatForPlain.status).toBe('recommended')
+    expect(oatForPlain.adds).toEqual([])
+
+    const glutenHousehold = household([member('m1', 'Zara', ['gluten'])])
+    const glutenMilk = swapsFor([ingredient('milk', 1, 'cup')], glutenHousehold)
+    const oatBlocked = glutenMilk.find((s) => s.ruleId === 'milk_to_oat_milk')!
+    expect(oatBlocked.status).toBe('blocked')
+    expect(oatBlocked.blockedReason).toBe(
+      'Not suitable — may contain gluten (Zara has a gluten allergy)',
+    )
+    const lactoseFree = glutenMilk.find((s) => s.ruleId === 'milk_to_lactose_free_milk')
+    expect(lactoseFree).toBeUndefined()
+  })
+
+  it('keeps soy in low-sodium soy sauce and tamari blocked for soy and gluten allergies', () => {
+    const defaults = loadDefaultData()
+    const soyHousehold = household([member('m1', 'Ayesha', ['soy'])])
+    const resolved = resolveRecipe(
+      recipe([ingredient('soy sauce', 1, 'tbsp')]),
+      defaults.catalog,
+      defaults.fdcCache,
+      defaults.overrides,
+    )
+    const soySwaps = suggestSwaps(
+      resolved,
+      soyHousehold,
+      defaults.catalog,
+      defaults.prices,
+      defaults.swaps,
+    )
+    const lowSodium = soySwaps.find((s) => s.ruleId === 'soy_sauce_to_low_sodium_soy_sauce')!
+    expect(lowSodium.status).toBe('blocked')
+    expect(lowSodium.blockedReason).toBe(
+      'Not suitable — still contains soy (Ayesha has a soy allergy)',
+    )
+    const tamari = soySwaps.find((s) => s.ruleId === 'soy_sauce_to_tamari')!
+    expect(tamari.status).toBe('blocked')
+    expect(tamari.blockedReason).toBe(
+      'Not suitable — still contains soy (Ayesha has a soy allergy)',
+    )
+    const aminos = soySwaps.find((s) => s.ruleId === 'soy_sauce_to_coconut_aminos')!
+    expect(aminos.status).toBe('recommended')
+
+    const glutenHousehold = household([member('m1', 'Zara', ['gluten'])])
+    const glutenSwaps = suggestSwaps(
+      resolved,
+      glutenHousehold,
+      defaults.catalog,
+      defaults.prices,
+      defaults.swaps,
+    )
+    expect(
+      glutenSwaps.find((s) => s.ruleId === 'soy_sauce_to_low_sodium_soy_sauce')!.status,
+    ).toBe('blocked')
+    expect(glutenSwaps.find((s) => s.ruleId === 'soy_sauce_to_tamari')!.status).toBe(
+      'recommended',
+    )
+  })
+
+  it('blocks a swap when the target contains an allergen missing from rule.adds', () => {
+    const soyHousehold = household([member('m1', 'Ayesha', ['soy'])])
+    const resolved = resolveRecipe(
+      recipe([ingredient('butter', 1, 'tbsp')]),
+      data.catalog,
+      data.fdcCache,
+      data.overrides,
+    )
+    const brokenRule = {
+      id: 'butter_to_soy_milk_undeclared',
+      fromCatalogIds: ['butter'],
+      toCatalogId: 'soy_milk',
+      qtyFactor: 1,
+      removes: ['milk'],
+      adds: [],
+      label: 'Swap butter → soy milk',
+      note: 'Synthetic rule with a missing adds tag.',
+      priority: 1,
+    }
+    const swaps = suggestSwaps(resolved, soyHousehold, data.catalog, data.prices, [brokenRule])
+    expect(swaps).toHaveLength(1)
+    expect(swaps[0].status).toBe('blocked')
+    expect(swaps[0].blockedReason).toBe(
+      'Not suitable — adds soy (Ayesha has a soy allergy)',
+    )
+  })
+
   it('reports the ingredient name and qtyFactor on every suggestion', () => {
     const swaps = swapsFor([ingredient('ghee', 2, 'tbsp')], plain)
     const ghee = swaps.find((s) => s.ruleId === 'ghee_to_vegetable_oil')!
