@@ -73,6 +73,8 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
             <p className="mt-1">
               Per-100 g nutrition values come from the prewarmed FoodData Central cache (public domain,
               CC0 1.0). Items without complete FDC data use documented label or estimate overrides.
+              Online lookup for ingredients outside the local catalog also uses FoodData Central;
+              allergen data for those online matches stays unverified.
             </p>
             <div className="mt-1.5">
               <ExternalLinkRow href="https://fdc.nal.usda.gov/" label="fdc.nal.usda.gov" />
@@ -83,8 +85,9 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
             <h3 className="text-[15px] font-semibold text-ink">Open Food Facts</h3>
             <p className="mt-1">{OFF_ATTRIBUTION}</p>
             <p className="mt-1">
-              Packaged-product allergen tags, traces, and nutrition (Phase 3) come from Open Food
-              Facts API v3 under the Open Database License (ODbL).
+              Packaged-product allergen tags, traces, and per-100 g nutrition come from Open Food
+              Facts API v3 barcode lookups under the Open Database License (ODbL). Missing allergen
+              tags stay UNKNOWN — always check the label.
             </p>
             <div className="mt-1.5">
               <ExternalLinkRow
