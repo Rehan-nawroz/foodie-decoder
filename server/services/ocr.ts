@@ -104,6 +104,9 @@ export async function recognizeImage(
   buffer: Buffer,
   options: OcrOptions = {},
 ): Promise<OcrResult> {
+  if (process.env.VERCEL) {
+    throw new OcrError('OCR_FAILED', "We couldn't read the image clearly")
+  }
   const cachePath = options.cachePath ?? '.cache/tesseract'
   try {
     mkdirSync(cachePath, { recursive: true })

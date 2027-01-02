@@ -115,4 +115,19 @@ describe('recognizeImage', () => {
       rmSync(dir, { recursive: true, force: true })
     }
   })
+
+  it('skips the OCR worker on Vercel so vision fallback can run', async () => {
+    const previous = process.env.VERCEL
+    process.env.VERCEL = '1'
+    try {
+      const createWorkerImpl = vi.fn() as unknown as typeof createWorker
+      await expect(recognizeImage(PNG_BYTES, { createWorkerImpl })).rejects.toMatchObject({
+        code: 'OCR_FAILED',
+      })
+      expect(createWorkerImpl).not.toHaveBeenCalled()
+    } finally {
+      if (previous === undefined) delete process.env.VERCEL
+      else process.env.VERCEL = previous
+    }
+  })
 })

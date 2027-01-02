@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+.cache
+.blood
+dist
+coverage
+tmp
+*.log
+AGENTS.md
+docs
+assets
+README.md
