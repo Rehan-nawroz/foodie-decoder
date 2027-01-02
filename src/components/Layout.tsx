@@ -155,7 +155,7 @@ export function AppShell({
             <div className="flex flex-col items-start gap-2 sm:items-end">
               <span className="inline-flex items-center gap-1.5 rounded-full border border-line bg-canvas px-3 py-1 text-[11.5px] font-medium text-subtle">
                 <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-hidden="true" />
-                Local build · not published
+                Hackathon demo
               </span>
               <button
                 type="button"
@@ -174,6 +174,16 @@ export function AppShell({
               </button>
             </div>
           </div>
+          <div className="mt-5 rounded-control border border-line bg-canvas px-3.5 py-3 text-[12px] leading-relaxed text-muted">
+            <p>
+              <span className="font-semibold text-ink">Hackathon project:</span> built for{' '}
+              {TRACK_LABEL}.
+            </p>
+            <p className="mt-1">
+              Demo only — do not enter your real personal or health information. Use the demo
+              household or made-up details.
+            </p>
+          </div>
           <div className="mt-5 space-y-1.5 text-[11.5px] leading-relaxed text-subtle">
             <p>{FDC_CITATION}</p>
             <p>{OFF_ATTRIBUTION}</p>
@@ -181,7 +191,7 @@ export function AppShell({
               Estimated from USDA ERS/BLS U.S. average retail prices, November 2026; actual shelf
               prices vary.
             </p>
-            <p>{TRACK_LABEL} · Apache-2.0 License.</p>
+            <p>© 2026 Rehan Nawroz · Licensed under GNU GPL-3.0-or-later.</p>
           </div>
         </div>
       </footer>

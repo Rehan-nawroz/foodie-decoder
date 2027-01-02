@@ -287,7 +287,8 @@ function WelcomeModal({
 
         <p className="mt-4 text-[12px] leading-relaxed text-subtle">
           Takes about 60 seconds. The tour loads a demo family and recipe so you can click along.
-          Your household data stays in this browser.
+          Your household data stays in this browser. Hackathon demo — do not enter your real
+          personal or health information.
         </p>
 
         <div className="mt-5 flex flex-col gap-2">

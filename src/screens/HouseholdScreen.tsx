@@ -13,6 +13,7 @@ import {
   type BudgetPresetOption,
 } from '../lib/household'
 import { DEMO_HOUSEHOLD } from '../lib/demo'
+import { TRACK_LABEL } from '../../shared/constants'
 import type { AppStore } from '../lib/store'
 import {
   Button,
@@ -163,6 +164,11 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
         ]}
         onStartTour={startTour}
       />
+
+      <Callout tone="warn" title="Hackathon demo — use made-up details" className="mb-6">
+        Foodie Decoder was built for {TRACK_LABEL}. Do not enter your real personal or health
+        information — use the demo household or example names, ages, and conditions.
+      </Callout>
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
         <div>
