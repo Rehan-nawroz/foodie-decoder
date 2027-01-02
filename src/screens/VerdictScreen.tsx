@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import { Activity, ArrowLeft, ArrowRightLeft } from 'lucide-react'
 import { DISCLAIMER, OFF_ATTRIBUTION } from '../../shared/constants'
 import type { AnalysisResult, Household, Member, Recipe, Status } from '../../shared/types'
@@ -127,27 +128,39 @@ function VerdictContent({
         onStartTour={startTour}
       />
 
-      <section className="card3d-dark on-dark mb-6 rounded-card p-5 sm:p-6">
+      <section className="card3d-dark verdict-summary on-dark mb-6 rounded-card p-5 sm:p-6">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <div>
             <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/55">
               Overall household summary
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
-              {statusCounts.map(({ status, count }) => {
+              {statusCounts.map(({ status, count }, index) => {
                 const style = STATUS_STYLES[status]
                 const Icon = style.icon
                 return (
-                  <span
+                  <button
                     key={status}
+                    type="button"
+                    title={`Jump to the ${status} card`}
+                    onClick={() => {
+                      const reduce = window.matchMedia?.(
+                        '(prefers-reduced-motion: reduce)',
+                      ).matches
+                      document.querySelector(`[data-status="${status}"]`)?.scrollIntoView({
+                        behavior: reduce ? 'auto' : 'smooth',
+                        block: 'center',
+                      })
+                    }}
                     className={cx(
-                      'badge3d inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold tabular-nums',
+                      'badge3d status-count-chip inline-flex items-center gap-1.5 rounded-full border-0 px-2.5 py-1 text-[11px] font-semibold tabular-nums',
                       style.badge,
                     )}
+                    style={{ '--i': index } as CSSProperties}
                   >
                     <Icon className="h-3 w-3" aria-hidden="true" />
                     {count} {status}
-                  </span>
+                  </button>
                 )
               })}
             </div>
@@ -185,7 +198,7 @@ function VerdictContent({
           {STATUS_LEGEND.map((item) => (
             <div
               key={item.status}
-              className="inset-panel rounded-control border border-line bg-mist/70 p-3"
+              className="status-legend-card inset-panel rounded-control border border-line bg-mist/70 p-3"
             >
               <StatusBadge status={item.status} />
               <p className="mt-2 text-[12px] leading-relaxed text-muted">{item.meaning}</p>
@@ -256,6 +269,7 @@ function VerdictContent({
               verdict={verdict}
               member={memberById.get(verdict.memberId)}
               tourId={index === 0 ? 'member-verdict' : undefined}
+              index={index}
             />
           ))}
         </div>

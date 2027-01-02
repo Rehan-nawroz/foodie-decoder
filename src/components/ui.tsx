@@ -1,4 +1,13 @@
-import type { ButtonHTMLAttributes, KeyboardEvent, ReactNode } from 'react'
+import {
+  Fragment,
+  useRef,
+  useState,
+  type ButtonHTMLAttributes,
+  type CSSProperties,
+  type KeyboardEvent,
+  type PointerEvent as ReactPointerEvent,
+  type ReactNode,
+} from 'react'
 import {
   BookOpen,
   CircleCheck,
@@ -14,6 +23,31 @@ import { confidenceLabel, confidenceLevel } from '../lib/format'
 
 export function cx(...parts: (string | false | null | undefined)[]): string {
   return parts.filter(Boolean).join(' ')
+}
+
+export function useTilt<T extends HTMLElement>(enabled = true) {
+  const onPointerMove = (event: ReactPointerEvent<T>) => {
+    if (!enabled || event.pointerType === 'touch') return
+    const el = event.currentTarget
+    const rect = el.getBoundingClientRect()
+    if (rect.width === 0 || rect.height === 0) return
+    const x = event.clientX - rect.left
+    const y = event.clientY - rect.top
+    el.style.setProperty('--spot-x', `${x}px`)
+    el.style.setProperty('--spot-y', `${y}px`)
+    el.style.setProperty('--tilt-y', `${((x / rect.width - 0.5) * 4).toFixed(2)}deg`)
+    el.style.setProperty('--tilt-x', `${((0.5 - y / rect.height) * 4).toFixed(2)}deg`)
+  }
+
+  const onPointerLeave = (event: ReactPointerEvent<T>) => {
+    const el = event.currentTarget
+    el.style.setProperty('--spot-x', '50%')
+    el.style.setProperty('--spot-y', '50%')
+    el.style.setProperty('--tilt-x', '0deg')
+    el.style.setProperty('--tilt-y', '0deg')
+  }
+
+  return { onPointerMove, onPointerLeave }
 }
 
 type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger' | 'inverse'
@@ -42,23 +76,79 @@ export function Button({
   children,
   type = 'button',
   tourId,
+  onPointerDown,
+  onPointerMove,
   ...rest
 }: ButtonProps) {
+  const [ripple, setRipple] = useState<{ x: number; y: number; key: number } | null>(null)
+  const rippleKey = useRef(0)
+
+  const handlePointerMove = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    const rect = event.currentTarget.getBoundingClientRect()
+    event.currentTarget.style.setProperty('--mx', `${event.clientX - rect.left}px`)
+    event.currentTarget.style.setProperty('--my', `${event.clientY - rect.top}px`)
+    onPointerMove?.(event)
+  }
+
+  const handlePointerDown = (event: ReactPointerEvent<HTMLButtonElement>) => {
+    if (!rest.disabled) {
+      const rect = event.currentTarget.getBoundingClientRect()
+      rippleKey.current += 1
+      setRipple({
+        x: event.clientX - rect.left,
+        y: event.clientY - rect.top,
+        key: rippleKey.current,
+      })
+    }
+    onPointerDown?.(event)
+  }
+
   return (
     <button
       type={type}
       data-tour={tourId}
       className={cx(BUTTON_BASE, BUTTON_VARIANTS[variant], className)}
+      onPointerMove={handlePointerMove}
+      onPointerDown={handlePointerDown}
       {...rest}
     >
-      {Icon && <Icon className="h-4 w-4" aria-hidden="true" />}
-      {children}
+      <span className="btn-spot" aria-hidden="true" />
+      <span className="btn-shine" aria-hidden="true" />
+      {ripple && (
+        <span
+          key={ripple.key}
+          className="btn-ripple"
+          style={{ left: ripple.x, top: ripple.y }}
+          onAnimationEnd={() => setRipple(null)}
+          aria-hidden="true"
+        />
+      )}
+      <span className="btn-label">
+        {Icon && <Icon className="btn-icon h-4 w-4" aria-hidden="true" />}
+        {children}
+      </span>
     </button>
   )
 }
 
-export function Card({ children, className }: { children: ReactNode; className?: string }) {
-  return <section className={cx('card3d rounded-card p-5 sm:p-6', className)}>{children}</section>
+export function Card({
+  children,
+  className,
+  tilt = false,
+}: {
+  children: ReactNode
+  className?: string
+  tilt?: boolean
+}) {
+  const handlers = useTilt(tilt)
+  return (
+    <section
+      className={cx('card3d rounded-card p-5 sm:p-6', tilt && 'card-tilt', className)}
+      {...handlers}
+    >
+      {children}
+    </section>
+  )
 }
 
 export function Eyebrow({
@@ -75,7 +165,7 @@ export function Eyebrow({
         className,
       )}
     >
-      <span className="h-0.5 w-5 rounded-full bg-accent" aria-hidden="true" />
+      <span className="eyebrow-line h-0.5 w-5 rounded-full bg-accent" aria-hidden="true" />
       {children}
     </p>
   )
@@ -109,16 +199,41 @@ export function PageHeader({
   art?: LucideIcon
   children?: ReactNode
 }) {
+  const words = title.trim().split(/\s+/)
+  const stepMatch = eyebrow.match(/Step\s+(\d+)\s+of\s+(\d+)/i)
+  const stepLabel = stepMatch ? stepMatch[1].padStart(2, '0') : null
+
   return (
-    <header className="mb-8 sm:mb-10">
+    <header className="page-header relative mb-8 sm:mb-10">
+      {stepLabel && (
+        <span className="ghost-num hidden xl:block" aria-hidden="true">
+          {stepLabel}
+        </span>
+      )}
       <div className="flex items-start justify-between gap-6">
         <div className="min-w-0">
           <Eyebrow>{eyebrow}</Eyebrow>
-          <h1 className="mt-3 text-balance text-[34px] font-semibold leading-[1.05] tracking-[-0.035em] text-ink sm:text-[42px]">
-            {title}
+          <h1 className="page-title mt-3 text-balance text-[34px] font-extrabold leading-[1.02] tracking-[-0.045em] text-ink sm:text-[44px]">
+            <span className="sr-only">{title}</span>
+            <span aria-hidden="true">
+              {words.map((word, index) => (
+                <Fragment key={`${word}-${index}`}>
+                  <span
+                    className={cx(
+                      'title-word',
+                      index === words.length - 1 && 'title-word-last',
+                    )}
+                    style={{ '--i': index } as CSSProperties}
+                  >
+                    {word}
+                  </span>
+                  {index < words.length - 1 ? ' ' : null}
+                </Fragment>
+              ))}
+            </span>
           </h1>
           {description && (
-            <div className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted sm:text-[15.5px]">
+            <div className="page-desc mt-3 max-w-2xl text-[15px] leading-relaxed text-muted sm:text-[15.5px]">
               {description}
             </div>
           )}
@@ -158,14 +273,16 @@ export function QuickSteps({
   onStartTour?: () => void
   className?: string
 }) {
+  const handlers = useTilt(true)
   return (
     <section
       aria-label={title}
-      className={cx('card3d mb-6 rounded-card p-4 sm:p-5', className)}
+      className={cx('card3d card-tilt mb-6 rounded-card p-4 sm:p-5', className)}
+      {...handlers}
     >
       <div className="flex flex-wrap items-center justify-between gap-2">
         <p className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
-          <span className="h-0.5 w-5 rounded-full bg-accent" aria-hidden="true" />
+          <span className="eyebrow-line h-0.5 w-5 rounded-full bg-accent" aria-hidden="true" />
           {title}
         </p>
         {onStartTour && (
@@ -183,7 +300,7 @@ export function QuickSteps({
         {steps.map((step, index) => (
           <li
             key={step.title}
-            className="inset-panel flex gap-3 rounded-control border border-line bg-mist/70 px-3 py-2.5"
+            className="quick-step inset-panel flex gap-3 rounded-control border border-line bg-mist/70 px-3 py-2.5"
           >
             <span className="step-num" aria-hidden="true">
               {index + 1}

@@ -64,7 +64,7 @@ export function NutritionPanel({
   ]
 
   return (
-    <Card>
+    <Card tilt>
       <div className="flex flex-wrap items-baseline justify-between gap-2">
         <h2 className="text-[15px] font-semibold tracking-tight text-ink">Per-serving nutrition</h2>
         <p className="text-[12px] text-subtle tabular-nums">
@@ -92,7 +92,7 @@ export function NutritionPanel({
             {rows.map((row) => (
               <tr
                 key={row.label}
-                className="border-b border-line transition-colors last:border-0 hover:bg-mist/70"
+                className="nutrition-row border-b border-line transition-colors last:border-0 hover:bg-mist/70"
               >
                 <th scope="row" className="py-2.5 pr-3 text-left font-normal text-muted">
                   {row.label}

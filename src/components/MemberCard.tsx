@@ -1,6 +1,7 @@
+import type { CSSProperties } from 'react'
 import type { Flag, Member, MemberVerdict, Status } from '../../shared/types'
 import { allergenLabel, conditionLabel, formatInt, formatNumber, initials } from '../lib/format'
-import { STATUS_STYLES, StatusBadge, cx } from './ui'
+import { STATUS_STYLES, StatusBadge, cx, useTilt } from './ui'
 
 function capitalize(value: string): string {
   return value.charAt(0).toUpperCase() + value.slice(1)
@@ -68,12 +69,15 @@ export function MemberCard({
   verdict,
   member,
   tourId,
+  index = 0,
 }: {
   verdict: MemberVerdict
   member?: Member
   tourId?: string
+  index?: number
 }) {
   const style = STATUS_STYLES[verdict.status]
+  const tilt = useTilt(true)
   const name = verdict.memberName || 'Household member'
   const metaParts: string[] = []
   if (member?.age !== undefined) metaParts.push(`Age ${member.age}`)
@@ -91,7 +95,13 @@ export function MemberCard({
   return (
     <article
       data-tour={tourId}
-      className={cx('card3d rounded-card p-5 border-l-4 sm:p-6', style.leftBorder)}
+      data-status={verdict.status}
+      {...tilt}
+      style={{ '--i': index } as CSSProperties}
+      className={cx(
+        'card3d card-tilt member-card rounded-card p-5 border-l-4 sm:p-6',
+        style.leftBorder,
+      )}
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
@@ -106,7 +116,7 @@ export function MemberCard({
             <p className="mt-0.5 text-[12px] leading-relaxed text-subtle">{metaParts.join(' · ')}</p>
           </div>
         </div>
-        <StatusBadge status={verdict.status} className="shrink-0" />
+        <StatusBadge status={verdict.status} className="status-stamp shrink-0" />
       </div>
 
       <div className="inset-panel mt-4 rounded-control border border-line bg-mist/70 px-4 py-3.5">
@@ -127,7 +137,8 @@ export function MemberCard({
               return (
                 <li
                   key={`${flag.kind}-${flag.ingredientId ?? 'recipe'}-${flag.allergen ?? index}`}
-                  className="flex gap-2.5"
+                  className="flag-row flex gap-2.5"
+                  style={{ '--i': index } as CSSProperties}
                 >
                   <Icon
                     className={cx('mt-0.5 h-4 w-4 shrink-0', flagStyle.iconClass)}

@@ -1,3 +1,4 @@
+import type { CSSProperties } from 'react'
 import { CircleHelp, Trash2 } from 'lucide-react'
 import type {
   CatalogItem,
@@ -83,8 +84,9 @@ export function IngredientRow({
 
   return (
     <article
+      style={{ '--i': index } as CSSProperties}
       className={cx(
-        'card3d rounded-card p-4 sm:p-5',
+        'card3d ingredient-row rounded-card p-4 sm:p-5',
         resolved.unresolved ? 'border-line-strong bg-mist/70' : '',
       )}
     >

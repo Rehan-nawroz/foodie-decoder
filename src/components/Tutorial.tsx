@@ -24,6 +24,7 @@ import {
 } from 'lucide-react'
 import type { AppStore, Step } from '../lib/store'
 import { demoRecipes } from '../lib/demo'
+import { ConfettiBurst } from './ConfettiBurst'
 import { Button, Eyebrow } from './ui'
 
 export const TUTORIAL_STORAGE_KEY = 'foodiedecoder.v1.tutorial'
@@ -244,7 +245,7 @@ function WelcomeModal({
   if (!open) return null
 
   return (
-    <div className="backdrop-enter fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-ink/60 p-4 backdrop-blur-sm sm:p-8">
+    <div className="modal-scrim backdrop-enter fixed inset-0 z-50 flex items-center justify-center overflow-y-auto bg-ink/60 p-4 backdrop-blur-sm sm:p-8">
       <div
         ref={dialogRef}
         role="dialog"
@@ -253,7 +254,12 @@ function WelcomeModal({
         tabIndex={-1}
         className="card3d card3d-accent modal-enter relative w-full max-w-lg rounded-card p-6 focus:outline-none sm:p-8"
       >
-        <Eyebrow>Quick tutorial</Eyebrow>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <Eyebrow>Quick tutorial</Eyebrow>
+          <span className="sticker-badge" aria-hidden="true">
+            60-second tour
+          </span>
+        </div>
         <h2
           id="welcome-title"
           className="mt-2.5 text-[26px] font-semibold leading-[1.1] tracking-[-0.025em] text-ink sm:text-[30px]"
@@ -389,13 +395,15 @@ function TourOverlay({
       return true
     }
 
-    frame = requestAnimationFrame(() => {
-      if (!attach()) {
-        frame = requestAnimationFrame(() => {
-          attach()
-        })
-      }
-    })
+    if (!attach()) {
+      frame = requestAnimationFrame(() => {
+        if (!attach()) {
+          frame = requestAnimationFrame(() => {
+            attach()
+          })
+        }
+      })
+    }
 
     return () => {
       cancelAnimationFrame(frame)
@@ -428,14 +436,15 @@ function TourOverlay({
   return (
     <>
       <div
-        className="fixed inset-0 z-40 bg-ink/55 backdrop-blur-[2px]"
+        className="modal-scrim fixed inset-0 z-40 bg-ink/55 backdrop-blur-[2px]"
         aria-hidden="true"
       />
+      {isFinish && <ConfettiBurst />}
       <section
         role="dialog"
         aria-modal="false"
         aria-labelledby="tour-title"
-        className="card3d card3d-accent fixed bottom-4 left-1/2 z-50 max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl -translate-x-1/2 overflow-y-auto rounded-card p-5 sm:bottom-6 sm:p-6 xl:bottom-6 xl:left-auto xl:right-6 xl:w-[28rem] xl:max-w-none xl:translate-x-0"
+        className="card3d card3d-accent tour-card fixed bottom-4 left-1/2 z-50 max-h-[calc(100vh-2rem)] w-[calc(100vw-2rem)] max-w-xl -translate-x-1/2 overflow-y-auto rounded-card p-5 sm:bottom-6 sm:p-6 xl:bottom-6 xl:left-auto xl:right-6 xl:w-[28rem] xl:max-w-none xl:translate-x-0"
       >
         <div className="flex items-center justify-between gap-3">
           <Eyebrow>{isFinish ? 'Tutorial complete' : `Tutorial · Step ${index + 1} of ${total}`}</Eyebrow>
@@ -492,12 +501,15 @@ function TourOverlay({
             disabled={primaryDisabled}
             className="btn3d btn3d-black inline-flex h-11 items-center justify-center gap-2 rounded-control bg-ink px-5 text-sm font-semibold text-white hover:bg-ink-soft disabled:pointer-events-none disabled:opacity-50"
           >
-            {isFinish ? (
-              <Check className="h-4 w-4" aria-hidden="true" />
-            ) : (
-              <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            )}
-            {primaryLabel}
+            <span className="btn-shine" aria-hidden="true" />
+            <span className="btn-label">
+              {isFinish ? (
+                <Check className="btn-icon h-4 w-4" aria-hidden="true" />
+              ) : (
+                <ArrowRight className="btn-icon h-4 w-4" aria-hidden="true" />
+              )}
+              {primaryLabel}
+            </span>
           </button>
         </div>
       </section>

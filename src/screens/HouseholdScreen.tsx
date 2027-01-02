@@ -201,7 +201,7 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
               const ageId = `member-age-${member.id}`
               const nameInvalid = showErrors && !member.name.trim()
               return (
-                <Card key={member.id}>
+                <Card key={member.id} className="member-edit-card">
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex min-w-0 items-center gap-3">
                       <span

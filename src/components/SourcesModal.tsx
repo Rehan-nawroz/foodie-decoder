@@ -71,7 +71,7 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
 
   return (
     <div
-      className="backdrop-enter fixed inset-0 z-40 flex items-start justify-center overflow-y-auto bg-ink/60 p-4 backdrop-blur-sm sm:p-8"
+      className="modal-scrim backdrop-enter fixed inset-0 z-40 flex items-start justify-center overflow-y-auto bg-ink/60 p-4 backdrop-blur-sm sm:p-8"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) onClose()
       }}
@@ -98,7 +98,7 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
             type="button"
             onClick={onClose}
             aria-label="Close sources"
-            className="slab3d inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-control text-ink"
+            className="modal-close slab3d inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-control text-ink"
           >
             <X className="h-5 w-5" aria-hidden="true" />
           </button>

@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ChangeEvent, type ReactNode } from 'react'
 import {
   ArrowRight,
+  ArrowUpRight,
   ClipboardPaste,
   Image as ImageIcon,
   Link2,
@@ -458,11 +459,12 @@ export function InputScreen({ store }: { store: AppStore }) {
         />
 
         <div
+          key={tab}
           id={`panel-${tab}`}
           role="tabpanel"
           aria-labelledby={`tab-${tab}`}
           aria-busy={busy !== null}
-          className="mt-5"
+          className="tab-panel-enter mt-5"
         >
           {tab === 'url' && (
             <div>
@@ -840,6 +842,7 @@ export function InputScreen({ store }: { store: AppStore }) {
                 <span className="demo-chip-sub text-[11.5px]">
                   {recipe.servings} servings
                 </span>
+                <ArrowUpRight className="demo-chip-arrow h-3.5 w-3.5" aria-hidden="true" />
               </button>
             ))}
           </div>

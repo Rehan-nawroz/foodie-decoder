@@ -1,5 +1,7 @@
+import { useState } from 'react'
 import { ArrowLeft, ArrowRight, ArrowRightLeft, Pencil, RotateCcw, ShieldAlert, Undo2 } from 'lucide-react'
 import type { AnalysisResult, Household, Recipe, SwapSuggestion } from '../../shared/types'
+import { ConfettiBurst } from '../components/ConfettiBurst'
 import { SwapCard } from '../components/SwapCard'
 import {
   Button,
@@ -77,6 +79,12 @@ function SwapsContent({
   const lastSwap = store.appliedSwaps[store.appliedSwaps.length - 1]
   const { startTour } = useTutorial()
   const firstRecommendedGroupKey = groups.find((group) => group.recommended.length > 0)?.key
+  const [burstKey, setBurstKey] = useState(0)
+
+  const handleApplySwap = (suggestion: SwapSuggestion) => {
+    store.applySwap(suggestion)
+    setBurstKey((key) => key + 1)
+  }
 
   const summaryParts: string[] = []
   summaryParts.push(
@@ -125,7 +133,7 @@ function SwapsContent({
       />
 
       {store.appliedSwaps.length > 0 && lastSwap && (
-        <Card className="mb-8">
+        <Card className="updated-verdict-card mb-8">
           <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
             <div>
               <Eyebrow>Updated verdict</Eyebrow>
@@ -225,7 +233,7 @@ function SwapsContent({
                     <SwapCard
                       key={`${suggestion.ruleId}-${suggestion.ingredientId ?? index}`}
                       suggestion={suggestion}
-                      onApply={store.applySwap}
+                      onApply={handleApplySwap}
                       tourId={
                         group.key === firstRecommendedGroupKey && index === 0
                           ? 'apply-swap'
@@ -247,7 +255,7 @@ function SwapsContent({
                       <SwapCard
                         key={`${suggestion.ruleId}-${suggestion.ingredientId ?? index}`}
                         suggestion={suggestion}
-                        onApply={store.applySwap}
+                        onApply={handleApplySwap}
                       />
                     ))}
                   </div>
@@ -281,6 +289,7 @@ function SwapsContent({
       <p className={cx(helperClass, 'mt-2')}>
         Start over clears the recipe and swaps but keeps your household profile.
       </p>
+      {burstKey > 0 && <ConfettiBurst key={burstKey} />}
     </div>
   )
 }

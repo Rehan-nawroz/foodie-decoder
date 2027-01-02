@@ -15,7 +15,7 @@ export function CostCard({
   const barPct = Math.max(0, Math.min(100, pct))
 
   return (
-    <Card>
+    <Card tilt>
       <h2 className="text-[15px] font-semibold tracking-tight text-ink">Cost</h2>
       <p className="mt-2 text-[30px] font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums">
         {formatCurrency(cost.perServingUsd)}{' '}

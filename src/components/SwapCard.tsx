@@ -1,7 +1,7 @@
 import { ArrowRight, Check, ShieldAlert } from 'lucide-react'
 import type { SwapSuggestion } from '../../shared/types'
 import { allergenInlineLabel, formatCostDelta } from '../lib/format'
-import { Button, cx } from './ui'
+import { Button, cx, useTilt } from './ui'
 
 function removeLabel(tag: string): string {
   return tag === 'lactose' ? 'lactose' : allergenInlineLabel(tag)
@@ -22,6 +22,7 @@ export function SwapCard({
   tourId?: string
 }) {
   const blocked = suggestion.status === 'blocked'
+  const tilt = useTilt(!blocked)
   const delta = suggestion.costDeltaUsd
   const deltaChip =
     delta === null
@@ -36,9 +37,10 @@ export function SwapCard({
 
   return (
     <article
+      {...tilt}
       className={cx(
-        'card3d rounded-card p-5 sm:p-6',
-        blocked ? 'border-line bg-mist/70' : 'card3d-hover',
+        'card3d swap-card rounded-card p-5 sm:p-6',
+        blocked ? 'border-line bg-mist/70' : 'card3d-hover card-tilt',
       )}
     >
       <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-subtle">
