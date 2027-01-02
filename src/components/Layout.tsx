@@ -59,10 +59,7 @@ export function AppShell({
             className="flex shrink-0 items-center gap-2.5 rounded-lg text-left"
             aria-label={`${APP_NAME} — go to household profile`}
           >
-            <img src="/favicon.svg" alt="" className="h-8 w-8 rounded-lg" />
-            <span className="text-[15px] font-semibold tracking-tight text-ink sm:text-[17px]">
-              {APP_NAME}
-            </span>
+            <img src="/brand-lockup.svg" alt="" className="h-8 w-auto sm:h-9" />
             <span className="ml-1 hidden rounded-full border border-line bg-mist px-2.5 py-0.5 text-[11px] font-medium text-muted xl:inline">
               Track 5
             </span>
