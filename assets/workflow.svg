@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860" role="img" aria-labelledby="title desc">
+  <title id="title">Foodie Decoder workflow</title>
+  <desc id="desc">Household profile and recipe input flow through an editable review screen into a deterministic rules engine that uses USDA FoodData Central, Open Food Facts, a local catalog and price table, and cached demo data to produce a per-person verdict and swaps.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#635BFF"/>
+    </marker>
+    <marker id="arrow-ink" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#0A0A0A"/>
+    </marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="4" stdDeviation="0" flood-color="#E5E5E5"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="5" flood-color="#0A0A0A" flood-opacity="0.06"/>
+    </filter>
+    <style>
+      .sans { font-family: Inter, "Segoe UI", Arial, Helvetica, sans-serif; }
+      .eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 2.2px; fill: #0A0A0A; }
+      .title { font-size: 32px; font-weight: 700; letter-spacing: -1.1px; fill: #0A0A0A; }
+      .sub { font-size: 15px; fill: #525252; }
+      .card-title { font-size: 18px; font-weight: 700; letter-spacing: -0.3px; fill: #0A0A0A; }
+      .card-body { font-size: 13.5px; fill: #525252; }
+      .card-meta { font-size: 12px; font-weight: 600; fill: #4F46E5; }
+      .dark-title { font-size: 18px; font-weight: 700; letter-spacing: -0.3px; fill: #FFFFFF; }
+      .dark-body { font-size: 13.5px; fill: #D4D4D4; }
+      .dark-meta { font-size: 12px; font-weight: 700; fill: #B4B0FF; letter-spacing: 0.4px; }
+      .step { font-size: 11px; font-weight: 700; fill: #737373; letter-spacing: 1.4px; }
+      .data-title { font-size: 14px; font-weight: 700; fill: #0A0A0A; }
+      .data-body { font-size: 12px; fill: #525252; }
+      .principle { font-size: 13px; font-weight: 600; fill: #0A0A0A; }
+      .small { font-size: 11.5px; fill: #737373; }
+    </style>
+  </defs>
+
+  <rect width="1400" height="860" fill="#FFFFFF"/>
+  <rect x="1" y="1" width="1398" height="858" rx="20" fill="none" stroke="#E5E5E5"/>
+
+  <g class="sans">
+    <rect x="56" y="46" width="24" height="3" rx="1.5" fill="#635BFF"/>
+    <text x="90" y="52" class="eyebrow">HOW FOODIE DECODER WORKS</text>
+    <text x="56" y="96" class="title">From recipe link to a per-person verdict</text>
+    <text x="56" y="124" class="sub">One guided flow. Deterministic rules decide every verdict — the LLM only extracts ingredients.</text>
+
+    <!-- Step 1: Household -->
+    <g filter="url(#shadow)">
+      <rect x="56" y="168" width="236" height="176" rx="16" fill="#FFFFFF" stroke="#E5E5E5"/>
+    </g>
+    <rect x="76" y="190" width="26" height="26" rx="8" fill="#0A0A0A"/>
+    <text x="89" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF" class="sans">1</text>
+    <text x="114" y="202" class="step">HOUSEHOLD</text>
+    <text x="76" y="246" class="card-title">Who you cook for</text>
+    <text x="76" y="272" class="card-body">Names, ages, allergies,</text>
+    <text x="76" y="292" class="card-body">conditions, weekly budget</text>
+    <rect x="76" y="310" width="196" height="22" rx="11" fill="#EEEDFF"/>
+    <text x="88" y="325" class="card-meta">Stays in localStorage only</text>
+
+    <!-- arrow 1->2 -->
+    <line x1="300" y1="256" x2="328" y2="256" stroke="#635BFF" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <!-- Step 2: Input -->
+    <g filter="url(#shadow)">
+      <rect x="340" y="168" width="236" height="176" rx="16" fill="#FFFFFF" stroke="#E5E5E5"/>
+    </g>
+    <rect x="360" y="190" width="26" height="26" rx="8" fill="#0A0A0A"/>
+    <text x="373" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF" class="sans">2</text>
+    <text x="398" y="202" class="step">INPUT</text>
+    <text x="360" y="246" class="card-title">Any recipe format</text>
+    <text x="360" y="272" class="card-body">URL · Photo · Dish name</text>
+    <text x="360" y="292" class="card-body">Barcode · Paste · Manual</text>
+    <rect x="360" y="310" width="196" height="22" rx="11" fill="#FAFAFA" stroke="#E5E5E5"/>
+    <text x="372" y="325" class="card-meta">yt-dlp · OCR · optional LLM</text>
+
+    <!-- arrow 2->3 -->
+    <line x1="584" y1="256" x2="612" y2="256" stroke="#635BFF" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <!-- Step 3: Review -->
+    <g filter="url(#shadow)">
+      <rect x="624" y="168" width="236" height="176" rx="16" fill="#FFFFFF" stroke="#E5E5E5"/>
+    </g>
+    <rect x="644" y="190" width="26" height="26" rx="8" fill="#0A0A0A"/>
+    <text x="657" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF" class="sans">3</text>
+    <text x="682" y="202" class="step">REVIEW · MANDATORY</text>
+    <text x="644" y="246" class="card-title">Check the ingredients</text>
+    <text x="644" y="272" class="card-body">Every row is editable: name,</text>
+    <text x="644" y="292" class="card-body">qty, unit, food match</text>
+    <rect x="644" y="310" width="196" height="22" rx="11" fill="#FAFAFA" stroke="#E5E5E5"/>
+    <text x="656" y="325" class="card-meta">Confidence · uncertainties</text>
+
+    <!-- arrow 3->4 -->
+    <line x1="868" y1="256" x2="896" y2="256" stroke="#635BFF" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <!-- Step 4: Rules engine (dark) -->
+    <rect x="908" y="160" width="236" height="192" rx="16" fill="#0A0A0A"/>
+    <rect x="908" y="342" width="236" height="6" rx="3" fill="#635BFF"/>
+    <rect x="928" y="182" width="26" height="26" rx="8" fill="#635BFF"/>
+    <text x="941" y="200" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF" class="sans">4</text>
+    <text x="966" y="196" class="dark-meta">DETERMINISTIC ENGINE</text>
+    <text x="928" y="240" class="dark-title">Rules engine</text>
+    <text x="928" y="266" class="dark-body">Allergens · traces · lactose</text>
+    <text x="928" y="286" class="dark-body">Sodium · sugars · carbs</text>
+    <text x="928" y="306" class="dark-body">Cost per serving · swaps</text>
+    <text x="928" y="330" class="dark-meta">Plain TypeScript · golden tests</text>
+
+    <!-- arrow 4->5 -->
+    <line x1="1152" y1="256" x2="1180" y2="256" stroke="#635BFF" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+    <!-- Step 5: Verdict & swaps -->
+    <g filter="url(#shadow)">
+      <rect x="1192" y="168" width="152" height="176" rx="16" fill="#FFFFFF" stroke="#E5E5E5"/>
+    </g>
+    <rect x="1210" y="190" width="26" height="26" rx="8" fill="#0A0A0A"/>
+    <text x="1223" y="208" text-anchor="middle" font-size="13" font-weight="700" fill="#FFFFFF" class="sans">5</text>
+    <text x="1246" y="202" class="step">VERDICT</text>
+    <text x="1210" y="238" class="card-title" font-size="15">Verdict +</text>
+    <text x="1210" y="258" class="card-title" font-size="15">swaps</text>
+    <circle cx="1218" cy="282" r="5" fill="#B42318"/><text x="1229" y="286" class="card-body">DANGER</text>
+    <circle cx="1218" cy="300" r="5" fill="#B54708"/><text x="1229" y="304" class="card-body">CAUTION</text>
+    <circle cx="1218" cy="318" r="5" fill="#525252"/><text x="1229" y="322" class="card-body">UNKNOWN</text>
+    <circle cx="1218" cy="336" r="5" fill="#067647"/><text x="1229" y="340" class="card-body">OK</text>
+
+    <!-- Swap loop arrow -->
+    <path d="M1268 356 L1268 386 L1026 386 L1026 362" fill="none" stroke="#635BFF" stroke-width="2.2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+    <rect x="1090" y="373" width="150" height="24" rx="12" fill="#FFFFFF"/>
+    <text x="1165" y="389" text-anchor="middle" class="card-meta" font-size="11.5">Apply swap → re-run engine</text>
+
+    <!-- Data layer -->
+    <text x="56" y="456" class="step">TRUSTED DATA LAYER</text>
+    <line x1="56" y1="468" x2="1344" y2="468" stroke="#E5E5E5"/>
+
+    <g filter="url(#shadow)"><rect x="56" y="486" width="308" height="104" rx="14" fill="#FAFAFA" stroke="#E5E5E5"/></g>
+    <text x="76" y="516" class="data-title">USDA FoodData Central</text>
+    <text x="76" y="540" class="data-body">Per-100 g nutrition for whole foods (CC0)</text>
+    <text x="76" y="560" class="data-body">114 prewarmed entries · online lookup optional</text>
+
+    <g filter="url(#shadow)"><rect x="388" y="486" width="308" height="104" rx="14" fill="#FAFAFA" stroke="#E5E5E5"/></g>
+    <text x="408" y="516" class="data-title">Open Food Facts v3</text>
+    <text x="408" y="540" class="data-body">Packaged-product allergens, traces, per-100 g (ODbL)</text>
+    <text x="408" y="560" class="data-body">Missing tags become UNKNOWN, never OK</text>
+
+    <g filter="url(#shadow)"><rect x="720" y="486" width="308" height="104" rx="14" fill="#FAFAFA" stroke="#E5E5E5"/></g>
+    <text x="740" y="516" class="data-title">Local catalog + price table</text>
+    <text x="740" y="540" class="data-body">133 foods · 129 U.S. price entries · 25 swap rules</text>
+    <text x="740" y="560" class="data-body">USDA ERS/BLS averages (Nov 2026) + estimates</text>
+
+    <g filter="url(#shadow)"><rect x="1052" y="486" width="292" height="104" rx="14" fill="#FAFAFA" stroke="#E5E5E5"/></g>
+    <text x="1072" y="516" class="data-title">Prewarmed cache</text>
+    <text x="1072" y="540" class="data-body">3 demo recipes + FDC cache</text>
+    <text x="1072" y="560" class="data-body">Demo flow works offline</text>
+
+    <!-- Principles -->
+    <rect x="56" y="628" width="420" height="84" rx="14" fill="#EEEDFF" stroke="#D8D5FF"/>
+    <text x="78" y="660" class="principle">Private by design</text>
+    <text x="78" y="682" class="data-body">Household names, ages, allergies, and conditions never</text>
+    <text x="78" y="699" class="data-body">leave the browser; API requests carry only recipe fields.</text>
+
+    <rect x="496" y="628" width="420" height="84" rx="14" fill="#FAFAFA" stroke="#E5E5E5"/>
+    <text x="518" y="660" class="principle">Deterministic verdicts</text>
+    <text x="518" y="682" class="data-body">The LLM turns messy text into JSON only. Rules, thresholds,</text>
+    <text x="518" y="699" class="data-body">costs, and swap conflicts are plain TypeScript with tests.</text>
+
+    <rect x="936" y="628" width="408" height="84" rx="14" fill="#FAFAFA" stroke="#E5E5E5"/>
+    <text x="958" y="660" class="principle">Never dead-ends</text>
+    <text x="958" y="682" class="data-body">Paste text, manual entry, barcode, and demo recipes</text>
+    <text x="958" y="699" class="data-body">always work — even offline, with clear fallbacks.</text>
+
+    <!-- Footer -->
+    <text x="56" y="768" class="small">Foodie Decoder · HackTheCure 2026 · Track 5: Nutrition &amp; Food Security</text>
+    <text x="56" y="790" class="small">Not medical advice. Always check the product label and follow your clinician's guidance.</text>
+    <text x="1344" y="768" text-anchor="end" class="small" font-weight="600">Open source · GNU GPL-3.0-or-later</text>
+    <text x="1344" y="790" text-anchor="end" class="small">© 2026 Rehan Nawroz</text>
+  </g>
+</svg>
