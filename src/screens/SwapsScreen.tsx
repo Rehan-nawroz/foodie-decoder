@@ -6,6 +6,7 @@ import {
   Card,
   Eyebrow,
   PageHeader,
+  QuickSteps,
   SectionHeading,
   StatusBadge,
   cx,
@@ -18,6 +19,7 @@ import {
   sourceLabel,
 } from '../lib/format'
 import type { AppStore } from '../lib/store'
+import { useTutorial } from '../components/Tutorial'
 
 interface SwapGroup {
   key: string
@@ -73,6 +75,8 @@ function SwapsContent({
     (suggestion) => suggestion.costDeltaUsd !== null && suggestion.costDeltaUsd < -0.005,
   ).length
   const lastSwap = store.appliedSwaps[store.appliedSwaps.length - 1]
+  const { startTour } = useTutorial()
+  const firstRecommendedGroupKey = groups.find((group) => group.recommended.length > 0)?.key
 
   const summaryParts: string[] = []
   summaryParts.push(
@@ -101,6 +105,24 @@ function SwapsContent({
           engine, and refreshes the verdict and cost.
         </p>
       </PageHeader>
+
+      <QuickSteps
+        steps={[
+          {
+            title: 'Pick a recommended swap',
+            detail: 'Green chips show what it removes, and the cost change is shown too.',
+          },
+          {
+            title: 'Press Apply swap',
+            detail: 'The verdict and cost update instantly, and Undo is right there.',
+          },
+          {
+            title: 'Ignore blocked swaps',
+            detail: 'Red Not suitable cards would add an allergen and cannot be applied.',
+          },
+        ]}
+        onStartTour={startTour}
+      />
 
       {store.appliedSwaps.length > 0 && lastSwap && (
         <Card className="mb-8">
@@ -204,6 +226,11 @@ function SwapsContent({
                       key={`${suggestion.ruleId}-${suggestion.ingredientId ?? index}`}
                       suggestion={suggestion}
                       onApply={store.applySwap}
+                      tourId={
+                        group.key === firstRecommendedGroupKey && index === 0
+                          ? 'apply-swap'
+                          : undefined
+                      }
                     />
                   ))}
                 </div>

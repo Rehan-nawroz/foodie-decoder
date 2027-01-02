@@ -347,6 +347,24 @@ describe('POST /api/resolve', () => {
     })
   })
 
+  it('returns a null match (UNKNOWN) when FDC rate-limits or errors', async () => {
+    const deps: ResolveDeps = {
+      catalog,
+      fdcCache,
+      cache: new JsonCache({ filePath: null }),
+      apiKey: 'test-key',
+      searchFdc: async () => {
+        throw Object.assign(new Error('FDC request failed with HTTP 429'), { status: 429 })
+      },
+    }
+    const app = makeApp({ resolveDeps: deps })
+    const res = await post(app, '/api/resolve', { names: ['mystery ingredient'] })
+    expect(res.status).toBe(200)
+    expect(await res.json()).toEqual({
+      results: [{ name: 'mystery ingredient', match: null, confidence: 0, cached: false }],
+    })
+  })
+
   it('validates the names payload', async () => {
     const app = resolveApp()
     for (const body of [

@@ -23,11 +23,13 @@ import { demoRecipes, findDemoRecipeByName } from '../lib/demo'
 import { formatCurrency } from '../lib/format'
 import { blankRecipe, recipeFromText } from '../lib/recipe'
 import type { AppStore } from '../lib/store'
+import { useTutorial } from '../components/Tutorial'
 import {
   Button,
   Callout,
   Card,
   PageHeader,
+  QuickSteps,
   SegmentedTabs,
   cx,
   helperClass,
@@ -140,6 +142,7 @@ function ExtractErrorCard({
 }
 
 export function InputScreen({ store }: { store: AppStore }) {
+  const { startTour } = useTutorial()
   const [tab, setTab] = useState<InputTab>('url')
   const [busy, setBusy] = useState<BusyKind | null>(null)
   const [stageIndex, setStageIndex] = useState(0)
@@ -427,6 +430,24 @@ export function InputScreen({ store }: { store: AppStore }) {
           </Button>
         </div>
       </PageHeader>
+
+      <QuickSteps
+        steps={[
+          {
+            title: 'Choose how to add the recipe',
+            detail: 'Link, photo, or dish name. Or paste recipe text below.',
+          },
+          {
+            title: 'Fix anything on the next screen',
+            detail: 'Ingredients are always editable before analysis.',
+          },
+          {
+            title: 'No recipe handy?',
+            detail: 'Tap a demo recipe to see the whole flow in one click.',
+          },
+        ]}
+        onStartTour={startTour}
+      />
 
       <Card>
         <SegmentedTabs
@@ -806,10 +827,11 @@ export function InputScreen({ store }: { store: AppStore }) {
             All 3 demo recipes serve 4 and use cached USDA data.
           </p>
           <div className="mt-3 flex flex-wrap gap-2">
-            {demos.map((recipe) => (
+            {demos.map((recipe, index) => (
               <button
                 key={recipe.dishName}
                 type="button"
+                data-tour={index === 0 ? 'demo-recipe' : undefined}
                 disabled={busy !== null}
                 onClick={() => store.startRecipe(recipe)}
                 className="demo-chip inline-flex min-h-11 items-center gap-2.5 rounded-control px-4 py-2 text-left disabled:pointer-events-none disabled:opacity-50"

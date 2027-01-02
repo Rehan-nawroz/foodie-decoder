@@ -19,11 +19,13 @@ import {
   Callout,
   Card,
   PageHeader,
+  QuickSteps,
   cx,
   helperClass,
   inputClass,
   labelClass,
 } from '../components/ui'
+import { useTutorial } from '../components/Tutorial'
 
 function ToggleChip({
   selected,
@@ -52,6 +54,7 @@ function ToggleChip({
 
 export function HouseholdScreen({ store }: { store: AppStore }) {
   const { household } = store
+  const { startTour } = useTutorial()
   const [budgetText, setBudgetText] = useState(String(household.weeklyBudgetUsd))
   const [showErrors, setShowErrors] = useState(false)
   const errors = validateHouseholdProfile(household)
@@ -134,7 +137,7 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
         description="Add each person you cook for, their allergies and conditions, and a weekly budget. Profiles stay on this device."
       >
         <div className="mt-5 flex flex-wrap items-center gap-3">
-          <Button variant="secondary" icon={Users} onClick={handleLoadDemo}>
+          <Button variant="secondary" icon={Users} onClick={handleLoadDemo} tourId="load-demo">
             Load demo household
           </Button>
           <span className="text-[12.5px] leading-relaxed text-subtle">
@@ -142,6 +145,24 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
           </span>
         </div>
       </PageHeader>
+
+      <QuickSteps
+        steps={[
+          {
+            title: 'Add your people',
+            detail: 'Name each person you cook for. Age is optional.',
+          },
+          {
+            title: 'Tap what applies',
+            detail: 'Choose allergies and conditions, or load the demo family.',
+          },
+          {
+            title: 'Set a budget and continue',
+            detail: 'Pick a weekly budget preset, then press Continue to Input.',
+          },
+        ]}
+        onStartTour={startTour}
+      />
 
       <div className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_360px]">
         <div>
@@ -422,6 +443,7 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
               icon={ArrowRight}
               onClick={handleContinue}
               disabled={household.members.length === 0}
+              tourId="continue-input"
             >
               Continue to Input
             </Button>

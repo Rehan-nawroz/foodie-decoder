@@ -539,6 +539,39 @@
     background: var(--color-accent);
     box-shadow: 0 2px 0 var(--color-accent-dark);
   }
+
+  /* ---- Guided tutorial + quick steps ---------------------------------- */
+  .step-num {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    flex-shrink: 0;
+    border-radius: 999px;
+    background: var(--color-ink);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    box-shadow: 0 2px 0 var(--color-accent-dark);
+  }
+
+  .tutorial-target {
+    position: relative !important;
+    z-index: 45 !important;
+    outline: 3px solid var(--color-accent);
+    outline-offset: 4px;
+    animation: tour-pulse 1.6s ease-in-out infinite;
+  }
+
+  .tutorial-lift {
+    z-index: 45 !important;
+  }
+
+  .tutorial-lift-pos {
+    position: relative;
+    z-index: 45 !important;
+  }
 }
 
 @keyframes float-art {
@@ -594,6 +627,18 @@
   animation: backdrop-in 160ms ease-out;
 }
 
+@keyframes tour-pulse {
+  0%,
+  100% {
+    outline-color: var(--color-accent);
+    outline-offset: 4px;
+  }
+  50% {
+    outline-color: rgba(99, 91, 255, 0.55);
+    outline-offset: 8px;
+  }
+}
+
 @keyframes loading-slide {
   0% {
     transform: translateX(-110%);
@@ -627,7 +672,8 @@
 
   .animate-spin,
   .loading-bar,
-  .header-art {
+  .header-art,
+  .tutorial-target {
     animation: none !important;
   }
 

@@ -1,4 +1,5 @@
 import { createContext, useCallback, useContext, useState, type ReactNode } from 'react'
+import { PlayCircle } from 'lucide-react'
 import {
   APP_NAME,
   DISCLAIMER,
@@ -8,6 +9,7 @@ import {
 } from '../../shared/constants'
 import type { Step } from '../lib/store'
 import { SourcesModal } from './SourcesModal'
+import { useTutorial } from './Tutorial'
 import { SourcesLink, cx } from './ui'
 
 const STEP_META: Record<Step, { n: number; label: string }> = {
@@ -40,6 +42,7 @@ export function AppShell({
   const [sourcesOpen, setSourcesOpen] = useState(false)
   const openSources = useCallback(() => setSourcesOpen(true), [])
   const closeSources = useCallback(() => setSourcesOpen(false), [])
+  const { startTour } = useTutorial()
   const current = STEP_META[step]
   const progressPct = (current.n / STEP_ORDER.length) * 100
 
@@ -57,7 +60,7 @@ export function AppShell({
           <button
             type="button"
             onClick={() => onNavigate('household')}
-            className="flex shrink-0 items-center gap-2.5 rounded-control text-left"
+            className="flex min-h-11 shrink-0 items-center gap-2.5 rounded-control text-left"
             aria-label={`${APP_NAME} — go to household profile`}
           >
             <img src="/brand-lockup.svg" alt="" className="h-8 w-auto sm:h-9" />
@@ -112,6 +115,16 @@ export function AppShell({
               })}
             </nav>
 
+            <button
+              type="button"
+              onClick={startTour}
+              aria-label="Open guided tutorial"
+              className="inline-flex h-11 w-11 items-center justify-center gap-1.5 rounded-control px-0 text-[13px] font-medium text-muted transition-colors hover:bg-mist hover:text-ink sm:w-auto sm:px-2.5 sm:text-sm"
+            >
+              <PlayCircle className="h-4 w-4" aria-hidden="true" />
+              <span className="hidden sm:inline">Guide</span>
+            </button>
+
             <SourcesLink onClick={openSources} />
           </div>
         </div>
@@ -147,9 +160,17 @@ export function AppShell({
               <button
                 type="button"
                 onClick={openSources}
-                className="inline-flex h-9 items-center rounded-control px-2 text-[12px] font-medium text-muted transition-colors hover:bg-canvas hover:text-accent-dark"
+                className="inline-flex h-11 items-center rounded-control px-2 text-[12px] font-medium text-muted transition-colors hover:bg-canvas hover:text-accent-dark"
               >
                 Sources &amp; method
+              </button>
+              <button
+                type="button"
+                onClick={startTour}
+                className="inline-flex h-11 items-center gap-1.5 rounded-control px-2 text-[12px] font-medium text-muted transition-colors hover:bg-canvas hover:text-accent-dark"
+              >
+                <PlayCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                Replay tutorial
               </button>
             </div>
           </div>

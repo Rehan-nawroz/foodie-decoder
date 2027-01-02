@@ -296,4 +296,22 @@ describe('FDC HTTP client', () => {
     await expect(getFdcFood(999, 'TEST_KEY')).rejects.toMatchObject({ status: 404 })
     expect(calls).toBe(1)
   })
+
+  it('surfaces 429 rate limits without leaking the API key when retries are exhausted', async () => {
+    let calls = 0
+    globalThis.fetch = (async () => {
+      calls += 1
+      return new Response('rate limited', { status: 429 })
+    }) as typeof fetch
+
+    await expect(
+      searchFdcFoods('milk', 'SUPER_SECRET_KEY', { retries: 0 }),
+    ).rejects.toMatchObject({ name: 'FdcError', status: 429 })
+    expect(calls).toBe(1)
+    try {
+      await searchFdcFoods('milk', 'SUPER_SECRET_KEY', { retries: 0 })
+    } catch (error) {
+      expect((error as Error).message).not.toContain('SUPER_SECRET_KEY')
+    }
+  })
 })

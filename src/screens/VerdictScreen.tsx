@@ -12,9 +12,11 @@ import {
   Card,
   ConfidencePill,
   PageHeader,
+  QuickSteps,
   SectionHeading,
   STATUS_STYLES,
   SourcesLink,
+  StatusBadge,
   cx,
   inlineLinkOnDarkClass,
 } from '../components/ui'
@@ -27,6 +29,7 @@ import {
   sourceLabel,
 } from '../lib/format'
 import type { AppStore } from '../lib/store'
+import { useTutorial } from '../components/Tutorial'
 
 const STATUS_PRIORITY: Record<Status, number> = {
   DANGER: 3,
@@ -34,6 +37,25 @@ const STATUS_PRIORITY: Record<Status, number> = {
   CAUTION: 1,
   OK: 0,
 }
+
+const STATUS_LEGEND: { status: Status; meaning: string }[] = [
+  {
+    status: 'DANGER',
+    meaning:
+      'Contains an allergen someone in your household has, or too much lactose in one serving. Avoid it or use a swap.',
+  },
+  {
+    status: 'CAUTION',
+    meaning:
+      'May contain traces, or a screening value (sugars, carbs, sodium or lactose) is high. Check the label or try a swap.',
+  },
+  {
+    status: 'UNKNOWN',
+    meaning:
+      'We could not verify an ingredient or its allergen data. Treat it as may contain and check the label.',
+  },
+  { status: 'OK', meaning: 'No known conflict — still check the label.' },
+]
 
 function formatMaybe(value: number | null | undefined, unit: string, digits = 0): string {
   if (value === null || value === undefined || !Number.isFinite(value)) return '—'
@@ -63,6 +85,20 @@ function VerdictContent({
   ).length
   const hasPackaged = analysis.resolved.some((item) => item.item?.origin === 'off')
   const openSources = useOpenSources()
+  const { startTour } = useTutorial()
+  const dangerCount = analysis.perMember.filter((verdict) => verdict.status === 'DANGER').length
+  const cautionCount = analysis.perMember.filter((verdict) => verdict.status === 'CAUTION').length
+  const unknownCount = analysis.perMember.filter((verdict) => verdict.status === 'UNKNOWN').length
+  let summaryGuidance = 'No known conflicts — still check the label.'
+  if (dangerCount > 0) {
+    summaryGuidance = `Start with the ${dangerCount} DANGER card${dangerCount === 1 ? '' : 's'} below — each one names the ingredient and explains why.`
+  } else if (unknownCount > 0) {
+    summaryGuidance =
+      'Some ingredients could not be verified — read the UNKNOWN cards and check the label.'
+  } else if (cautionCount > 0) {
+    summaryGuidance =
+      'Read the CAUTION cards below to see which screening value is high and what to do next.'
+  }
 
   return (
     <div>
@@ -71,6 +107,24 @@ function VerdictContent({
         art={Activity}
         title={recipe.dishName || 'Untitled recipe'}
         description={`Per serving · ${recipe.servings} ${pluralize(recipe.servings, 'serving')} · Source: ${sourceLabel(recipe.source)}`}
+      />
+
+      <QuickSteps
+        steps={[
+          {
+            title: 'Read the black summary',
+            detail: 'It shows how many people are DANGER, CAUTION, UNKNOWN or OK.',
+          },
+          {
+            title: "Open each person's card",
+            detail: 'Every card explains why in plain English and what to do next.',
+          },
+          {
+            title: 'Try a swap',
+            detail: 'Press See swaps to lower a risk or the cost.',
+          },
+        ]}
+        onStartTour={startTour}
       />
 
       <section className="card3d-dark on-dark mb-6 rounded-card p-5 sm:p-6">
@@ -97,6 +151,9 @@ function VerdictContent({
                 )
               })}
             </div>
+            <p className="mt-3 max-w-sm text-[13px] leading-relaxed text-white/75">
+              {summaryGuidance}
+            </p>
           </div>
           <div className="max-w-md">
             <p className="text-[12px] leading-relaxed text-white/70">{DISCLAIMER}</p>
@@ -117,6 +174,23 @@ function VerdictContent({
               </p>
             )}
           </div>
+        </div>
+      </section>
+
+      <section aria-label="What the statuses mean" className="mb-6">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          What the verdicts mean
+        </p>
+        <div className="mt-2.5 grid gap-2.5 sm:grid-cols-2 xl:grid-cols-4">
+          {STATUS_LEGEND.map((item) => (
+            <div
+              key={item.status}
+              className="inset-panel rounded-control border border-line bg-mist/70 p-3"
+            >
+              <StatusBadge status={item.status} />
+              <p className="mt-2 text-[12px] leading-relaxed text-muted">{item.meaning}</p>
+            </div>
+          ))}
         </div>
       </section>
 
@@ -176,11 +250,12 @@ function VerdictContent({
           meta="DANGER first, then UNKNOWN, CAUTION, OK"
         />
         <div className="mt-4 grid gap-4 xl:grid-cols-2">
-          {sortedVerdicts.map((verdict) => (
+          {sortedVerdicts.map((verdict, index) => (
             <MemberCard
               key={verdict.memberId}
               verdict={verdict}
               member={memberById.get(verdict.memberId)}
+              tourId={index === 0 ? 'member-verdict' : undefined}
             />
           ))}
         </div>

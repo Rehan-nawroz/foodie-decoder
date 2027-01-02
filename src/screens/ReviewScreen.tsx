@@ -9,6 +9,7 @@ import {
   Callout,
   Card,
   PageHeader,
+  QuickSteps,
   cx,
   helperClass,
   inlineLinkClass,
@@ -24,12 +25,14 @@ import {
   validateDraft,
 } from '../lib/recipe'
 import type { AppStore } from '../lib/store'
+import { useTutorial } from '../components/Tutorial'
 
 const STEPPER_CLASS =
   'slab3d inline-flex h-11 w-11 items-center justify-center rounded-control text-ink disabled:pointer-events-none disabled:opacity-40'
 
 function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
   const { data } = store
+  const { startTour } = useTutorial()
   const [lookingUp, setLookingUp] = useState(false)
   const [lookupMessage, setLookupMessage] = useState<string | null>(null)
   const resolved = useMemo(
@@ -97,6 +100,24 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
         art={ClipboardList}
         title="Check the ingredients"
         description="Every value is editable. Fix names, quantities, units, or catalog matches before analysis — nothing is analyzed until you press the button."
+      />
+
+      <QuickSteps
+        steps={[
+          {
+            title: 'Check each ingredient',
+            detail: 'Edit the name, amount, unit, or food match if something looks wrong.',
+          },
+          {
+            title: 'Look at the confidence pill',
+            detail: 'High means a strong match; anything unverified stays UNKNOWN.',
+          },
+          {
+            title: 'Press Analyze household',
+            detail: "You'll get a per-person verdict with reasons and swaps.",
+          },
+        ]}
+        onStartTour={startTour}
       />
 
       <Card>
@@ -355,6 +376,7 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
               icon={ArrowRight}
               disabled={!canAnalyze}
               onClick={handleAnalyze}
+              tourId="analyze"
             >
               Analyze household
             </Button>
@@ -381,6 +403,7 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
             disabled={!canAnalyze}
             onClick={handleAnalyze}
             className="w-full shrink-0 sm:w-auto"
+            tourId="analyze"
           >
             Analyze household
           </Button>

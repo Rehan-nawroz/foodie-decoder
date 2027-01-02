@@ -208,7 +208,7 @@ export function IngredientRow({
       <div className="mt-3 grid gap-3 sm:grid-cols-[minmax(0,1fr)_auto] sm:items-end">
         <div>
           <label htmlFor={matchId} className={labelClass}>
-            Catalog match
+            Food match
           </label>
           <select
             id={matchId}
@@ -235,8 +235,8 @@ export function IngredientRow({
             }}
             className={inputClass}
           >
-            <option value="">Automatic match by name</option>
-            <option value="__unknown__">Keep as UNKNOWN (no catalog match)</option>
+            <option value="">Auto-match by name</option>
+            <option value="__unknown__">Keep as UNKNOWN (no match)</option>
             {catalog.map((item) => (
               <option key={item.id} value={item.id}>
                 {item.name}

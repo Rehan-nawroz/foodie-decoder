@@ -14,10 +14,12 @@ export function SwapCard({
   suggestion,
   onApply,
   applied = false,
+  tourId,
 }: {
   suggestion: SwapSuggestion
   onApply: (suggestion: SwapSuggestion) => void
   applied?: boolean
+  tourId?: string
 }) {
   const blocked = suggestion.status === 'blocked'
   const delta = suggestion.costDeltaUsd
@@ -89,6 +91,7 @@ export function SwapCard({
             icon={applied ? Check : ArrowRight}
             disabled={applied}
             onClick={() => onApply(suggestion)}
+            tourId={tourId}
           >
             {applied ? 'Applied' : 'Apply swap'}
           </Button>

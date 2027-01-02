@@ -4,6 +4,7 @@ import {
   CircleCheck,
   CircleHelp,
   Info,
+  PlayCircle,
   ShieldAlert,
   TriangleAlert,
   type LucideIcon,
@@ -20,6 +21,7 @@ type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger' | 'inverse'
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: ButtonVariant
   icon?: LucideIcon
+  tourId?: string
 }
 
 const BUTTON_BASE =
@@ -39,10 +41,16 @@ export function Button({
   className,
   children,
   type = 'button',
+  tourId,
   ...rest
 }: ButtonProps) {
   return (
-    <button type={type} className={cx(BUTTON_BASE, BUTTON_VARIANTS[variant], className)} {...rest}>
+    <button
+      type={type}
+      data-tour={tourId}
+      className={cx(BUTTON_BASE, BUTTON_VARIANTS[variant], className)}
+      {...rest}
+    >
       {Icon && <Icon className="h-4 w-4" aria-hidden="true" />}
       {children}
     </button>
@@ -136,6 +144,58 @@ export function SectionHeading({
       <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink">{title}</h2>
       {meta && <p className="text-[12.5px] text-subtle tabular-nums">{meta}</p>}
     </div>
+  )
+}
+
+export function QuickSteps({
+  title = 'How this screen works',
+  steps,
+  onStartTour,
+  className,
+}: {
+  title?: string
+  steps: { title: string; detail: string }[]
+  onStartTour?: () => void
+  className?: string
+}) {
+  return (
+    <section
+      aria-label={title}
+      className={cx('card3d mb-6 rounded-card p-4 sm:p-5', className)}
+    >
+      <div className="flex flex-wrap items-center justify-between gap-2">
+        <p className="inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-ink">
+          <span className="h-0.5 w-5 rounded-full bg-accent" aria-hidden="true" />
+          {title}
+        </p>
+        {onStartTour && (
+          <button
+            type="button"
+            onClick={onStartTour}
+            className="inline-flex h-11 items-center gap-1.5 rounded-control px-2.5 text-[12.5px] font-semibold text-accent-dark transition-colors hover:bg-accent-soft"
+          >
+            <PlayCircle className="h-4 w-4" aria-hidden="true" />
+            Replay tutorial
+          </button>
+        )}
+      </div>
+      <ol className="mt-3 grid gap-2.5 sm:grid-cols-3">
+        {steps.map((step, index) => (
+          <li
+            key={step.title}
+            className="inset-panel flex gap-3 rounded-control border border-line bg-mist/70 px-3 py-2.5"
+          >
+            <span className="step-num" aria-hidden="true">
+              {index + 1}
+            </span>
+            <div className="min-w-0">
+              <p className="text-[13px] font-semibold leading-snug text-ink">{step.title}</p>
+              <p className="mt-0.5 text-[12px] leading-relaxed text-muted">{step.detail}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
   )
 }
 
