@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRight, Pencil, RotateCcw, Undo2 } from 'lucide-react'
+import { ArrowLeft, ArrowRight, ArrowRightLeft, Pencil, RotateCcw, ShieldAlert, Undo2 } from 'lucide-react'
 import type { AnalysisResult, Household, Recipe, SwapSuggestion } from '../../shared/types'
 import { SwapCard } from '../components/SwapCard'
 import {
@@ -6,6 +6,7 @@ import {
   Card,
   Eyebrow,
   PageHeader,
+  SectionHeading,
   StatusBadge,
   cx,
   helperClass,
@@ -90,6 +91,7 @@ function SwapsContent({
     <div>
       <PageHeader
         eyebrow="Step 5 of 5"
+        art={ArrowRightLeft}
         title="Safer, cheaper swaps"
         description={summaryParts.join(' ')}
       >
@@ -105,7 +107,7 @@ function SwapsContent({
           <div className="flex flex-col gap-3 sm:flex-row sm:items-start sm:justify-between">
             <div>
               <Eyebrow>Updated verdict</Eyebrow>
-              <h2 className="mt-1 text-lg font-semibold tracking-tight text-ink">
+              <h2 className="mt-1.5 text-[19px] font-semibold tracking-[-0.02em] text-ink">
                 {lastSwap.label}
               </h2>
               <p className="mt-1 text-[12.5px] text-subtle">
@@ -127,7 +129,7 @@ function SwapsContent({
             {analysis.perMember.map((verdict) => (
               <div
                 key={verdict.memberId}
-                className="rounded-lg border border-line bg-mist p-3"
+                className="keycap rounded-control p-3.5"
               >
                 <div className="flex items-center justify-between gap-2">
                   <p className="text-[13px] font-semibold text-ink">
@@ -175,7 +177,7 @@ function SwapsContent({
 
       {analysis.swaps.length === 0 ? (
         <Card>
-          <h2 className="text-[15px] font-semibold tracking-tight text-ink">
+          <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink">
             No swaps to suggest
           </h2>
           <p className="mt-2 text-[13px] leading-relaxed text-muted">
@@ -190,15 +192,10 @@ function SwapsContent({
         <div className="space-y-8">
           {groups.map((group) => (
             <section key={group.key}>
-              <div className="flex flex-wrap items-baseline justify-between gap-2">
-                <h2 className="text-lg font-semibold tracking-tight text-ink">
-                  For {group.ingredientName}
-                </h2>
-                <p className="text-[12.5px] text-subtle tabular-nums">
-                  {group.recommended.length} recommended
-                  {group.blocked.length > 0 ? ` · ${group.blocked.length} not suitable` : ''}
-                </p>
-              </div>
+              <SectionHeading
+                title={`For ${group.ingredientName}`}
+                meta={`${group.recommended.length} recommended${group.blocked.length > 0 ? ` · ${group.blocked.length} not suitable` : ''}`}
+              />
 
               {group.recommended.length > 0 && (
                 <div className="mt-3 grid gap-4 md:grid-cols-2">
@@ -214,7 +211,8 @@ function SwapsContent({
 
               {group.blocked.length > 0 && (
                 <div className="mt-4">
-                  <p className="text-[12px] font-semibold uppercase tracking-[0.08em] text-danger">
+                  <p className="flex items-center gap-1.5 text-[11.5px] font-semibold uppercase tracking-[0.12em] text-danger">
+                    <ShieldAlert className="h-3.5 w-3.5" aria-hidden="true" />
                     Not suitable for your household
                   </p>
                   <div className="mt-2 grid gap-4 md:grid-cols-2">

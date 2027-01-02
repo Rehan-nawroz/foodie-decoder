@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react'
-import { ArrowRight, Minus, Plus, Search } from 'lucide-react'
+import { ArrowRight, ClipboardList, Minus, Plus, Search } from 'lucide-react'
 import { OFF_ATTRIBUTION } from '../../shared/constants'
 import type { Recipe } from '../../shared/types'
 import { resolveRecipe } from '../../shared/catalog'
@@ -11,6 +11,7 @@ import {
   PageHeader,
   cx,
   helperClass,
+  inlineLinkClass,
   inputClass,
   labelClass,
 } from '../components/ui'
@@ -25,7 +26,7 @@ import {
 import type { AppStore } from '../lib/store'
 
 const STEPPER_CLASS =
-  'inline-flex h-11 w-11 items-center justify-center rounded-lg border border-line-strong bg-canvas text-ink transition-colors hover:bg-mist disabled:pointer-events-none disabled:opacity-40'
+  'slab3d inline-flex h-11 w-11 items-center justify-center rounded-control text-ink disabled:pointer-events-none disabled:opacity-40'
 
 function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
   const { data } = store
@@ -93,6 +94,7 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
     <div>
       <PageHeader
         eyebrow="Step 3 of 5"
+        art={ClipboardList}
         title="Check the ingredients"
         description="Every value is editable. Fix names, quantities, units, or catalog matches before analysis — nothing is analyzed until you press the button."
       />
@@ -136,26 +138,28 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
               >
                 <Minus className="h-4 w-4" aria-hidden="true" />
               </button>
-              <input
-                type="number"
-                min="1"
-                step="1"
-                inputMode="numeric"
-                aria-label="Servings"
-                value={recipe.servings}
-                onChange={(event) => {
-                  const raw = event.target.value
-                  if (raw.trim() === '') {
-                    store.updateRecipe({ ...recipe, servings: 1 })
-                    return
-                  }
-                  const parsed = Number(raw)
-                  if (Number.isFinite(parsed) && parsed >= 1) {
-                    store.updateRecipe({ ...recipe, servings: Math.round(parsed) })
-                  }
-                }}
-                className={cx(inputClass, 'w-20 text-center tabular-nums')}
-              />
+              <div className="w-16 sm:w-20">
+                <input
+                  type="number"
+                  min="1"
+                  step="1"
+                  inputMode="numeric"
+                  aria-label="Servings"
+                  value={recipe.servings}
+                  onChange={(event) => {
+                    const raw = event.target.value
+                    if (raw.trim() === '') {
+                      store.updateRecipe({ ...recipe, servings: 1 })
+                      return
+                    }
+                    const parsed = Number(raw)
+                    if (Number.isFinite(parsed) && parsed >= 1) {
+                      store.updateRecipe({ ...recipe, servings: Math.round(parsed) })
+                    }
+                  }}
+                  className={cx(inputClass, 'text-center tabular-nums')}
+                />
+              </div>
               <button
                 type="button"
                 aria-label="Increase servings"
@@ -174,18 +178,20 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
         </div>
 
         <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1.5 text-[12px] text-subtle">
-          <span className="inline-flex items-center rounded-full border border-line bg-mist px-2.5 py-1 text-[11px] font-semibold text-muted">
+          <span className="badge3d inline-flex items-center rounded-full border border-line bg-mist px-2.5 py-1 text-[11px] font-semibold text-muted">
             Source: {sourceLabel(recipe.source)}
           </span>
           {recipe.estimated && (
-            <span className="inline-flex items-center rounded-full border border-warn/30 bg-warn-bg px-2.5 py-1 text-[11px] font-semibold text-warn">
+            <span className="badge3d inline-flex items-center rounded-full border border-warn/30 bg-warn-bg px-2.5 py-1 text-[11px] font-semibold text-warn">
               Estimated recipe
             </span>
           )}
           <span>
             {ingredientCount} {pluralize(ingredientCount, 'ingredient')}
           </span>
-          <span aria-hidden="true">·</span>
+          <span aria-hidden="true" className="hidden sm:inline">
+            ·
+          </span>
           <span>Nutrition is recalculated per serving as you edit.</span>
         </div>
       </Card>
@@ -197,7 +203,7 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
             href="https://world.openfoodfacts.org/terms-of-use"
             target="_blank"
             rel="noreferrer"
-            className="font-medium text-accent hover:text-accent-dark hover:underline hover:underline-offset-4"
+            className={inlineLinkClass}
           >
             Open Food Facts terms of use
           </a>
@@ -273,7 +279,7 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
           </datalist>
 
           <div className="flex flex-wrap items-baseline justify-between gap-2">
-            <h2 className="text-lg font-semibold tracking-tight text-ink">Ingredients</h2>
+            <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink">Ingredients</h2>
             <p className="text-[12.5px] text-subtle tabular-nums">
               {ingredientCount} {pluralize(ingredientCount, 'ingredient')} · {unverifiedCount}{' '}
               unverified
@@ -321,35 +327,41 @@ function ReviewContent({ store, recipe }: { store: AppStore; recipe: Recipe }) {
         </div>
 
         <aside className="hidden lg:sticky lg:top-24 lg:block lg:self-start">
-          <Card>
-            <h2 className="text-[15px] font-semibold tracking-tight text-ink">Ready to analyze?</h2>
-            <p className="mt-1.5 text-[13px] leading-relaxed text-muted">
-              <span className="font-medium text-ink tabular-nums">{ingredientCount}</span>{' '}
+          <section className="card3d-dark on-dark rounded-card p-6">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/55">
+              Up next · Verdict
+            </p>
+            <h2 className="mt-2 text-[19px] font-semibold tracking-[-0.02em] text-white">
+              Ready to analyze?
+            </h2>
+            <p className="mt-2 text-[13px] leading-relaxed text-white/70">
+              <span className="font-semibold text-white tabular-nums">{ingredientCount}</span>{' '}
               {pluralize(ingredientCount, 'ingredient')} ·{' '}
-              <span className="font-medium text-ink tabular-nums">{unverifiedCount}</span>{' '}
+              <span className="font-semibold text-white tabular-nums">{unverifiedCount}</span>{' '}
               unverified
             </p>
-            <p className={cx(helperClass, 'mt-2')}>
+            <p className="mt-2 text-[12px] leading-relaxed text-white/55">
               Unverified ingredients stay UNKNOWN — treat as may contain; check the label.
             </p>
             {errors.length > 0 && (
-              <p className="mt-3 text-[12px] leading-relaxed text-danger">
+              <p className="mt-3 text-[12px] leading-relaxed text-danger-light">
                 Fix the {errors.length} {pluralize(errors.length, 'item')} listed above to enable
                 analysis.
               </p>
             )}
             <Button
-              className="mt-4 w-full"
+              variant="inverse"
+              className="mt-5 w-full"
               icon={ArrowRight}
               disabled={!canAnalyze}
               onClick={handleAnalyze}
             >
               Analyze household
             </Button>
-            <p className={cx(helperClass, 'mt-2')}>
+            <p className="mt-2.5 text-[12px] leading-relaxed text-white/55">
               Runs locally with cached data — no network needed.
             </p>
-          </Card>
+          </section>
         </aside>
       </div>
 

@@ -1,7 +1,7 @@
 import { useEffect, useRef } from 'react'
 import { ExternalLink, X } from 'lucide-react'
 import { DISCLAIMER, FDC_CITATION, OFF_ATTRIBUTION } from '../../shared/constants'
-import { Button } from './ui'
+import { Button, Eyebrow, inlineLinkClass } from './ui'
 
 function ExternalLinkRow({ href, label }: { href: string; label: string }) {
   return (
@@ -9,7 +9,7 @@ function ExternalLinkRow({ href, label }: { href: string; label: string }) {
       href={href}
       target="_blank"
       rel="noreferrer"
-      className="inline-flex items-center gap-1 text-[13px] font-medium text-accent hover:text-accent-dark hover:underline hover:underline-offset-4"
+      className={`inline-flex items-center gap-1 text-[13px] ${inlineLinkClass}`}
     >
       {label}
       <ExternalLink className="h-3.5 w-3.5" aria-hidden="true" />
@@ -71,7 +71,7 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
 
   return (
     <div
-      className="fixed inset-0 z-40 flex items-start justify-center overflow-y-auto bg-ink/40 p-4 sm:p-8"
+      className="backdrop-enter fixed inset-0 z-40 flex items-start justify-center overflow-y-auto bg-ink/60 p-4 backdrop-blur-sm sm:p-8"
       onMouseDown={(event) => {
         if (event.target === event.currentTarget) onClose()
       }}
@@ -82,14 +82,15 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
         aria-modal="true"
         aria-labelledby="sources-title"
         tabIndex={-1}
-        className="relative z-50 my-4 w-full max-w-2xl rounded-card border border-line bg-canvas p-6 shadow-lift focus:outline-none"
+        className="card3d card3d-accent modal-enter relative z-50 my-4 w-full max-w-2xl rounded-card p-6 focus:outline-none sm:p-8"
       >
         <div className="flex items-start justify-between gap-4">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-accent">
-              Sources &amp; method
-            </p>
-            <h2 id="sources-title" className="mt-1 text-xl font-semibold tracking-tight text-ink">
+            <Eyebrow>Sources &amp; method</Eyebrow>
+            <h2
+              id="sources-title"
+              className="mt-2.5 text-[22px] font-semibold leading-[1.15] tracking-[-0.025em] text-ink sm:text-[26px]"
+            >
               Where the numbers come from
             </h2>
           </div>
@@ -97,14 +98,14 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
             type="button"
             onClick={onClose}
             aria-label="Close sources"
-            className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-subtle transition-colors hover:bg-mist hover:text-ink"
+            className="slab3d inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-control text-ink"
           >
             <X className="h-5 w-5" aria-hidden="true" />
           </button>
         </div>
 
-        <div className="mt-5 space-y-5 text-[13px] leading-relaxed text-muted">
-          <section>
+        <div className="mt-5 divide-y divide-line text-[13px] leading-relaxed text-muted">
+          <section className="py-4 first:pt-0">
             <h3 className="text-[15px] font-semibold text-ink">USDA FoodData Central</h3>
             <p className="mt-1">{FDC_CITATION}</p>
             <p className="mt-1">
@@ -118,7 +119,7 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
             </div>
           </section>
 
-          <section>
+          <section className="py-4">
             <h3 className="text-[15px] font-semibold text-ink">Open Food Facts</h3>
             <p className="mt-1">{OFF_ATTRIBUTION}</p>
             <p className="mt-1">
@@ -134,7 +135,7 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
             </div>
           </section>
 
-          <section>
+          <section className="py-4">
             <h3 className="text-[15px] font-semibold text-ink">Screening thresholds</h3>
             <ul className="mt-1.5 list-disc space-y-1 pl-5">
               <li>
@@ -184,7 +185,7 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
             </ul>
           </section>
 
-          <section>
+          <section className="py-4">
             <h3 className="text-[15px] font-semibold text-ink">Prices</h3>
             <p className="mt-1">
               Estimated from USDA ERS/BLS U.S. average retail prices, November 2026 (anchors for
@@ -199,7 +200,7 @@ export function SourcesModal({ open, onClose }: { open: boolean; onClose: () => 
             </div>
           </section>
 
-          <section>
+          <section className="py-4 last:pb-0">
             <h3 className="text-[15px] font-semibold text-ink">Disclaimer</h3>
             <p className="mt-1">{DISCLAIMER}</p>
           </section>

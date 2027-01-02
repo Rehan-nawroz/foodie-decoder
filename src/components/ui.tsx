@@ -15,7 +15,7 @@ export function cx(...parts: (string | false | null | undefined)[]): string {
   return parts.filter(Boolean).join(' ')
 }
 
-type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger'
+type ButtonVariant = 'primary' | 'secondary' | 'ghost' | 'danger' | 'inverse'
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   variant?: ButtonVariant
@@ -23,13 +23,14 @@ export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
 }
 
 const BUTTON_BASE =
-  'inline-flex h-11 items-center justify-center gap-2 rounded-lg text-sm font-semibold transition-all disabled:pointer-events-none disabled:opacity-50'
+  'btn3d inline-flex h-11 items-center justify-center gap-2 rounded-control text-sm font-semibold disabled:pointer-events-none disabled:opacity-50'
 
 const BUTTON_VARIANTS: Record<ButtonVariant, string> = {
-  primary: 'bg-accent px-5 text-white shadow-accent hover:-translate-y-px hover:bg-accent-dark',
-  secondary: 'border border-line-strong bg-canvas px-5 text-ink hover:bg-mist',
-  ghost: 'px-2 text-accent hover:text-accent-dark hover:underline hover:underline-offset-4',
-  danger: 'bg-danger px-5 text-white hover:bg-danger/90',
+  primary: 'btn3d-black bg-ink px-5 text-white hover:bg-ink-soft',
+  secondary: 'btn3d-white border border-ink bg-canvas px-5 text-ink hover:bg-mist',
+  ghost: 'btn3d-ghost px-2.5 text-ink/75 hover:bg-mist hover:text-ink',
+  danger: 'btn3d-danger bg-danger px-5 text-white',
+  inverse: 'btn3d-inverse bg-white px-5 text-ink focus-visible:outline-white',
 }
 
 export function Button({
@@ -49,16 +50,41 @@ export function Button({
 }
 
 export function Card({ children, className }: { children: ReactNode; className?: string }) {
+  return <section className={cx('card3d rounded-card p-5 sm:p-6', className)}>{children}</section>
+}
+
+export function Eyebrow({
+  children,
+  className,
+}: {
+  children: ReactNode
+  className?: string
+}) {
   return (
-    <section className={cx('rounded-card border border-line bg-canvas p-5 shadow-card', className)}>
+    <p
+      className={cx(
+        'inline-flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.18em] text-ink',
+        className,
+      )}
+    >
+      <span className="h-0.5 w-5 rounded-full bg-accent" aria-hidden="true" />
       {children}
-    </section>
+    </p>
   )
 }
 
-export function Eyebrow({ children }: { children: ReactNode }) {
+function HeaderArt({ icon: Icon }: { icon: LucideIcon }) {
   return (
-    <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-accent">{children}</p>
+    <div className="header-art hidden lg:block" aria-hidden="true">
+      <div className="art-slab art-slab-back" />
+      <div className="art-slab art-slab-mid" />
+      <div className="art-slab art-slab-front">
+        <Icon className="h-10 w-10" strokeWidth={1.75} />
+      </div>
+      <span className="art-cube art-cube-a" />
+      <span className="art-cube art-cube-b" />
+      <span className="art-dot" />
+    </div>
   )
 }
 
@@ -66,24 +92,50 @@ export function PageHeader({
   eyebrow,
   title,
   description,
+  art,
   children,
 }: {
   eyebrow: string
   title: string
   description?: ReactNode
+  art?: LucideIcon
   children?: ReactNode
 }) {
   return (
-    <header className="mb-8">
-      <Eyebrow>{eyebrow}</Eyebrow>
-      <h1 className="mt-2 text-3xl font-semibold tracking-[-0.025em] text-ink sm:text-[32px]">
-        {title}
-      </h1>
-      {description && (
-        <div className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted">{description}</div>
-      )}
+    <header className="mb-8 sm:mb-10">
+      <div className="flex items-start justify-between gap-6">
+        <div className="min-w-0">
+          <Eyebrow>{eyebrow}</Eyebrow>
+          <h1 className="mt-3 text-balance text-[34px] font-semibold leading-[1.05] tracking-[-0.035em] text-ink sm:text-[42px]">
+            {title}
+          </h1>
+          {description && (
+            <div className="mt-3 max-w-2xl text-[15px] leading-relaxed text-muted sm:text-[15.5px]">
+              {description}
+            </div>
+          )}
+        </div>
+        {art && <HeaderArt icon={art} />}
+      </div>
       {children}
     </header>
+  )
+}
+
+export function SectionHeading({
+  title,
+  meta,
+  className,
+}: {
+  title: ReactNode
+  meta?: ReactNode
+  className?: string
+}) {
+  return (
+    <div className={cx('flex flex-wrap items-baseline justify-between gap-2', className)}>
+      <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink">{title}</h2>
+      {meta && <p className="text-[12.5px] text-subtle tabular-nums">{meta}</p>}
+    </div>
   )
 }
 
@@ -123,7 +175,7 @@ export function StatusBadge({ status, className }: { status: Status; className?:
   return (
     <span
       className={cx(
-        'inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold',
+        'badge3d inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold ring-1 ring-inset ring-black/5',
         style.badge,
         className,
       )}
@@ -151,7 +203,7 @@ export function ConfidencePill({
   return (
     <span
       className={cx(
-        'inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold tabular-nums',
+        'badge3d inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-[11px] font-semibold tabular-nums ring-1 ring-inset ring-black/5',
         style,
         className,
       )}
@@ -197,7 +249,7 @@ export function SegmentedTabs({
       role="tablist"
       aria-label={ariaLabel}
       onKeyDown={handleKeyDown}
-      className="inline-flex flex-wrap gap-1 rounded-lg border border-line bg-mist p-1"
+      className="seg-track flex w-full flex-wrap justify-between gap-1 rounded-control border border-line bg-mist p-1 sm:inline-flex sm:w-auto sm:justify-start"
     >
       {tabs.map((tab) => {
         const active = tab.id === value
@@ -213,11 +265,13 @@ export function SegmentedTabs({
             tabIndex={active ? 0 : -1}
             onClick={() => onChange(tab.id)}
             className={cx(
-              'inline-flex h-11 items-center gap-2 rounded-md px-4 text-sm font-medium transition-colors',
-              active ? 'bg-canvas text-ink shadow-card' : 'text-muted hover:text-ink',
+              'inline-flex h-11 items-center justify-center gap-1.5 whitespace-nowrap rounded-[8px] px-2.5 text-[13px] font-semibold transition-all duration-150 sm:gap-2 sm:px-4 sm:text-sm',
+              active
+                ? 'slab3d-black-static'
+                : 'tab3d-idle text-muted hover:text-ink',
             )}
           >
-            {Icon && <Icon className="h-4 w-4" aria-hidden="true" />}
+            {Icon && <Icon className="h-3.5 w-3.5 sm:h-4 sm:w-4" aria-hidden="true" />}
             {tab.label}
           </button>
         )
@@ -229,11 +283,19 @@ export function SegmentedTabs({
 type CalloutTone = 'info' | 'warn' | 'danger' | 'neutral' | 'ok'
 
 const CALLOUT_STYLES: Record<CalloutTone, { box: string; icon: LucideIcon; iconClass: string }> = {
-  info: { box: 'border-accent/30 bg-accent-soft text-ink', icon: Info, iconClass: 'text-accent' },
-  warn: { box: 'border-warn/30 bg-warn-bg text-warn', icon: TriangleAlert, iconClass: 'text-warn' },
-  danger: { box: 'border-danger/30 bg-danger-bg text-danger', icon: ShieldAlert, iconClass: 'text-danger' },
+  info: {
+    box: 'border-accent/30 bg-accent-soft/60 text-ink',
+    icon: Info,
+    iconClass: 'text-accent-dark',
+  },
+  warn: { box: 'border-warn/25 bg-warn-bg text-warn', icon: TriangleAlert, iconClass: 'text-warn' },
+  danger: {
+    box: 'border-danger/25 bg-danger-bg text-danger',
+    icon: ShieldAlert,
+    iconClass: 'text-danger',
+  },
   neutral: { box: 'border-line bg-mist text-muted', icon: Info, iconClass: 'text-subtle' },
-  ok: { box: 'border-ok/30 bg-ok-bg text-ok', icon: CircleCheck, iconClass: 'text-ok' },
+  ok: { box: 'border-ok/25 bg-ok-bg text-ok', icon: CircleCheck, iconClass: 'text-ok' },
 }
 
 export function Callout({
@@ -255,7 +317,7 @@ export function Callout({
     <div
       role={tone === 'danger' ? 'alert' : undefined}
       className={cx(
-        'rounded-lg border px-4 py-3 text-[13px] leading-relaxed',
+        'rounded-xl border px-4 py-3.5 text-[13px] leading-relaxed',
         style.box,
         className,
       )}
@@ -276,17 +338,22 @@ export function SourcesLink({
   onClick,
   className,
   label = 'Sources',
+  tone = 'default',
 }: {
   onClick: () => void
   className?: string
   label?: string
+  tone?: 'default' | 'on-dark'
 }) {
   return (
     <button
       type="button"
       onClick={onClick}
       className={cx(
-        'inline-flex h-11 items-center gap-1.5 rounded-lg px-2.5 text-[13px] font-medium text-muted transition-colors hover:text-ink sm:text-sm',
+        'inline-flex h-11 items-center gap-1.5 rounded-control px-2.5 text-[13px] font-medium transition-colors sm:text-sm',
+        tone === 'on-dark'
+          ? 'text-white/80 hover:bg-white/10 hover:text-white'
+          : 'text-muted hover:bg-mist hover:text-ink',
         className,
       )}
     >
@@ -296,9 +363,15 @@ export function SourcesLink({
   )
 }
 
-export const inputClass =
-  'h-11 w-full rounded-lg border border-line-strong bg-canvas px-3 text-sm text-ink placeholder:text-subtle/70 transition-colors focus:border-accent disabled:opacity-60'
+export const inlineLinkClass =
+  'font-medium text-accent underline decoration-accent/30 underline-offset-4 transition-colors hover:text-accent-dark hover:decoration-accent-dark'
 
-export const labelClass = 'block text-[12.5px] font-medium text-muted'
+export const inlineLinkOnDarkClass =
+  'font-medium text-accent-light underline decoration-accent-light/40 underline-offset-4 transition-colors hover:text-white hover:decoration-white'
+
+export const inputClass =
+  'input3d h-11 w-full rounded-control border border-line-strong px-3.5 text-sm text-ink placeholder:text-subtle disabled:opacity-60'
+
+export const labelClass = 'block text-[12.5px] font-medium text-ink'
 
 export const helperClass = 'text-[12px] leading-relaxed text-subtle'

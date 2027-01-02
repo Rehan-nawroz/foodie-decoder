@@ -1,4 +1,4 @@
-import { ArrowLeft, ArrowRightLeft } from 'lucide-react'
+import { Activity, ArrowLeft, ArrowRightLeft } from 'lucide-react'
 import { DISCLAIMER, OFF_ATTRIBUTION } from '../../shared/constants'
 import type { AnalysisResult, Household, Member, Recipe, Status } from '../../shared/types'
 import { STATUSES } from '../../shared/types'
@@ -12,9 +12,11 @@ import {
   Card,
   ConfidencePill,
   PageHeader,
+  SectionHeading,
   STATUS_STYLES,
   SourcesLink,
   cx,
+  inlineLinkOnDarkClass,
 } from '../components/ui'
 import {
   allergenLabel,
@@ -66,17 +68,18 @@ function VerdictContent({
     <div>
       <PageHeader
         eyebrow="Step 4 of 5"
+        art={Activity}
         title={recipe.dishName || 'Untitled recipe'}
         description={`Per serving · ${recipe.servings} ${pluralize(recipe.servings, 'serving')} · Source: ${sourceLabel(recipe.source)}`}
       />
 
-      <Card className="mb-6">
+      <section className="card3d-dark on-dark mb-6 rounded-card p-5 sm:p-6">
         <div className="flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
           <div>
-            <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-subtle">
+            <p className="text-[11px] font-semibold uppercase tracking-[0.18em] text-white/55">
               Overall household summary
             </p>
-            <div className="mt-2 flex flex-wrap gap-2">
+            <div className="mt-3 flex flex-wrap gap-2">
               {statusCounts.map(({ status, count }) => {
                 const style = STATUS_STYLES[status]
                 const Icon = style.icon
@@ -84,7 +87,7 @@ function VerdictContent({
                   <span
                     key={status}
                     className={cx(
-                      'inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold tabular-nums',
+                      'badge3d inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-[11px] font-semibold tabular-nums',
                       style.badge,
                     )}
                   >
@@ -96,18 +99,18 @@ function VerdictContent({
             </div>
           </div>
           <div className="max-w-md">
-            <p className="text-[12px] leading-relaxed text-subtle">{DISCLAIMER}</p>
+            <p className="text-[12px] leading-relaxed text-white/70">{DISCLAIMER}</p>
             <div className="mt-1 -ml-2.5">
-              <SourcesLink onClick={openSources} label="Sources & method" />
+              <SourcesLink onClick={openSources} label="Sources & method" tone="on-dark" />
             </div>
             {hasPackaged && (
-              <p className="mt-2 text-[11.5px] leading-relaxed text-subtle">
+              <p className="mt-2 text-[11.5px] leading-relaxed text-white/60">
                 Packaged product data: {OFF_ATTRIBUTION}{' '}
                 <a
                   href="https://world.openfoodfacts.org/terms-of-use"
                   target="_blank"
                   rel="noreferrer"
-                  className="font-medium text-accent hover:text-accent-dark hover:underline hover:underline-offset-4"
+                  className={inlineLinkOnDarkClass}
                 >
                   Open Food Facts terms of use
                 </a>
@@ -115,7 +118,7 @@ function VerdictContent({
             )}
           </div>
         </div>
-      </Card>
+      </section>
 
       {analysis.unresolvedCount > 0 && (
         <Callout
@@ -168,10 +171,10 @@ function VerdictContent({
       </div>
 
       <section className="mt-10">
-        <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h2 className="text-lg font-semibold tracking-tight text-ink">Household verdicts</h2>
-          <p className="text-[12.5px] text-subtle">DANGER first, then UNKNOWN, CAUTION, OK</p>
-        </div>
+        <SectionHeading
+          title="Household verdicts"
+          meta="DANGER first, then UNKNOWN, CAUTION, OK"
+        />
         <div className="mt-4 grid gap-4 xl:grid-cols-2">
           {sortedVerdicts.map((verdict) => (
             <MemberCard
@@ -188,7 +191,7 @@ function VerdictContent({
           <h2 className="text-lg font-semibold tracking-tight text-ink">Ingredient breakdown</h2>
           <p className="text-[12.5px] text-subtle">Per ingredient, as entered</p>
         </div>
-        <div className="mt-4 overflow-hidden rounded-card border border-line bg-canvas shadow-card">
+        <div className="card3d mt-4 overflow-hidden rounded-card bg-canvas">
           <div className="overflow-x-auto">
             <table className="w-full min-w-[820px] border-collapse text-sm">
               <caption className="sr-only">
@@ -196,7 +199,7 @@ function VerdictContent({
                 confidence
               </caption>
               <thead>
-                <tr className="border-b border-line bg-mist text-left text-[11px] uppercase tracking-[0.08em] text-subtle">
+                <tr className="border-b border-line-strong bg-mist text-left text-[10.5px] uppercase tracking-[0.1em] text-subtle">
                   <th scope="col" className="px-4 py-3 font-medium">
                     Ingredient
                   </th>
@@ -235,7 +238,7 @@ function VerdictContent({
                   return (
                     <tr
                       key={item.id ?? index}
-                      className="border-b border-line align-top last:border-0"
+                      className="border-b border-line align-top transition-colors last:border-0 hover:bg-mist/60"
                     >
                       <th scope="row" className="px-4 py-3 text-left font-medium text-ink">
                         <span>{item.name || 'Unnamed ingredient'}</span>

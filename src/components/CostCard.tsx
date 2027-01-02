@@ -17,54 +17,57 @@ export function CostCard({
   return (
     <Card>
       <h2 className="text-[15px] font-semibold tracking-tight text-ink">Cost</h2>
-      <p className="mt-2 text-[28px] font-semibold leading-tight tracking-tight text-ink tabular-nums">
+      <p className="mt-2 text-[30px] font-semibold leading-none tracking-[-0.03em] text-ink tabular-nums">
         {formatCurrency(cost.perServingUsd)}{' '}
-        <span className="text-[14px] font-medium text-muted">/ serving</span>
+        <span className="text-[14px] font-medium tracking-normal text-muted">/ serving</span>
       </p>
-      <p className="mt-1 text-[12.5px] leading-relaxed text-subtle">
+      <p className="mt-2 text-[12.5px] leading-relaxed text-subtle">
         Household meal for {householdSize} {pluralize(householdSize, 'member')}:{' '}
         <span className="font-medium text-ink tabular-nums">
           {formatCurrency(cost.householdMealUsd)}
         </span>
       </p>
 
-      <div className="mt-4">
+      <div className="mt-5">
         <div className="flex items-baseline justify-between text-[12.5px]">
           <span className="text-muted">Share of weekly budget</span>
-          <span className="font-medium text-ink tabular-nums">{formatNumber(pct, 1)}%</span>
+          <span className="font-semibold text-ink tabular-nums">{formatNumber(pct, 1)}%</span>
         </div>
         <div
-          className="mt-2 h-1.5 w-full overflow-hidden rounded-full bg-mist"
+          className="progress3d mt-2 h-2 w-full overflow-hidden rounded-full"
           role="progressbar"
           aria-valuemin={0}
           aria-valuemax={100}
           aria-valuenow={Math.round(barPct)}
           aria-label="Share of weekly budget for one household meal"
         >
-          <div className="h-full rounded-full bg-accent" style={{ width: `${barPct}%` }} />
+          <div
+            className="progress3d-fill h-full rounded-full transition-[width] duration-500 ease-out"
+            style={{ width: `${barPct}%` }}
+          />
         </div>
       </div>
 
-      <dl className="mt-4 grid grid-cols-2 gap-3 border-t border-line pt-4 text-sm">
-        <div>
-          <dt className="text-[12px] text-subtle">Recipe total</dt>
-          <dd className="mt-0.5 font-medium text-ink tabular-nums">
+      <dl className="mt-5 grid grid-cols-2 gap-2.5 border-t border-line pt-4 text-sm">
+        <div className="keycap rounded-control px-3 py-2.5">
+          <dt className="text-[11.5px] text-subtle">Recipe total</dt>
+          <dd className="mt-0.5 font-semibold text-ink tabular-nums">
             {formatCurrency(cost.recipeUsd)}
           </dd>
         </div>
-        <div>
-          <dt className="text-[12px] text-subtle">Weekly budget</dt>
-          <dd className="mt-0.5 font-medium text-ink tabular-nums">{formatCurrency(budgetUsd)}</dd>
+        <div className="keycap rounded-control px-3 py-2.5">
+          <dt className="text-[11.5px] text-subtle">Weekly budget</dt>
+          <dd className="mt-0.5 font-semibold text-ink tabular-nums">{formatCurrency(budgetUsd)}</dd>
         </div>
-        <div>
-          <dt className="text-[12px] text-subtle">Meals like this per week</dt>
-          <dd className="mt-0.5 font-medium text-ink tabular-nums">
+        <div className="keycap rounded-control px-3 py-2.5">
+          <dt className="text-[11.5px] text-subtle">Meals like this per week</dt>
+          <dd className="mt-0.5 font-semibold text-ink tabular-nums">
             {cost.mealsAffordablePerWeek}
           </dd>
         </div>
-        <div>
-          <dt className="text-[12px] text-subtle">Priced ingredients</dt>
-          <dd className="mt-0.5 font-medium text-ink tabular-nums">
+        <div className="keycap rounded-control px-3 py-2.5">
+          <dt className="text-[11.5px] text-subtle">Priced ingredients</dt>
+          <dd className="mt-0.5 font-semibold text-ink tabular-nums">
             {cost.pricedIngredientCount}
           </dd>
         </div>

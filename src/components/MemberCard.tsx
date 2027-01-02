@@ -20,20 +20,20 @@ export function MemberCard({ verdict, member }: { verdict: MemberVerdict; member
   return (
     <article
       className={cx(
-        'rounded-card border-y border-r border-line bg-canvas p-5 shadow-card border-l-4',
+        'card3d rounded-card p-5 border-l-4 sm:p-6',
         style.leftBorder,
       )}
     >
       <div className="flex items-start justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
           <span
-            className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-mist text-[13px] font-semibold text-ink"
+            className="avatar3d inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[12px] font-semibold tracking-wide"
             aria-hidden="true"
           >
             {initials(verdict.memberName)}
           </span>
           <div className="min-w-0">
-            <h3 className="text-[15px] font-semibold tracking-tight text-ink">
+            <h3 className="text-[15.5px] font-semibold tracking-tight text-ink">
               {verdict.memberName || 'Household member'}
             </h3>
             <p className="mt-0.5 text-[12px] leading-relaxed text-subtle">{metaParts.join(' · ')}</p>
@@ -42,10 +42,10 @@ export function MemberCard({ verdict, member }: { verdict: MemberVerdict; member
         <StatusBadge status={verdict.status} className="shrink-0" />
       </div>
 
-      <p className="mt-3 text-[14px] font-medium leading-relaxed text-ink">{verdict.summary}</p>
+      <p className="mt-3.5 text-[14px] font-medium leading-relaxed text-ink">{verdict.summary}</p>
 
       {verdict.flags.length > 0 && (
-        <ul className="mt-3 space-y-2 border-t border-line pt-3">
+        <ul className="mt-3.5 space-y-2.5 border-t border-line pt-3.5">
           {verdict.flags.map((flag, index) => {
             const flagStyle = STATUS_STYLES[flag.status]
             const Icon = flagStyle.icon

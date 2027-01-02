@@ -31,6 +31,7 @@ import {
   SegmentedTabs,
   cx,
   helperClass,
+  inlineLinkClass,
   inputClass,
   labelClass,
   type TabItem,
@@ -411,6 +412,7 @@ export function InputScreen({ store }: { store: AppStore }) {
     <div>
       <PageHeader
         eyebrow="Step 2 of 5"
+        art={Link2}
         title="Where's the recipe?"
         description="Paste a recipe link, upload a photo, or type a dish name. Paste-text and manual entry always work."
       >
@@ -461,7 +463,7 @@ export function InputScreen({ store }: { store: AppStore }) {
                   className={inputClass}
                 />
                 <Button
-                  variant="secondary"
+                  variant="primary"
                   icon={ArrowRight}
                   onClick={handleExtractUrl}
                   disabled={busy !== null}
@@ -498,7 +500,7 @@ export function InputScreen({ store }: { store: AppStore }) {
                 accept="image/jpeg,image/png,image/webp"
                 aria-describedby="recipe-image-hint"
                 onChange={handleFileChange}
-                className="mt-1.5 block w-full cursor-pointer rounded-lg border border-line-strong bg-canvas text-sm text-muted file:mr-3 file:cursor-pointer file:rounded-l-lg file:border-0 file:border-r file:border-line file:bg-mist file:px-4 file:py-3 file:text-sm file:font-semibold file:text-ink hover:file:bg-accent-soft"
+                className="input3d mt-1.5 block w-full cursor-pointer rounded-control border border-line-strong text-sm text-muted file:mr-3 file:cursor-pointer file:rounded-l-[9px] file:border-0 file:border-r file:border-line file:bg-ink file:px-4 file:py-3 file:text-sm file:font-semibold file:text-white file:transition-colors hover:file:bg-accent-dark"
               />
               <p id="recipe-image-hint" className={cx(helperClass, 'mt-1.5')}>
                 JPG, PNG, or WebP, up to 5 MB. Reads text with OCR, then extracts ingredients;
@@ -510,11 +512,11 @@ export function InputScreen({ store }: { store: AppStore }) {
                 </Callout>
               )}
               {imagePreview && (
-                <div className="mt-4 rounded-lg border border-line bg-mist p-3">
+                <div className="inset-panel mt-4 rounded-control border border-line bg-mist p-3.5">
                   <img
                     src={imagePreview.url}
                     alt="Selected recipe or label preview"
-                    className="max-h-64 w-auto rounded-md border border-line"
+                    className="max-h-64 w-auto rounded-[8px] border border-line"
                   />
                   <p className="mt-2 text-[12px] text-subtle">
                     {imagePreview.name} · {formatFileSize(imagePreview.size)}
@@ -523,7 +525,7 @@ export function InputScreen({ store }: { store: AppStore }) {
               )}
               <div className="mt-4">
                 <Button
-                  variant="secondary"
+                  variant="primary"
                   icon={ImageIcon}
                   disabled={!imagePreview || busy !== null}
                   onClick={handleReadImage}
@@ -583,14 +585,14 @@ export function InputScreen({ store }: { store: AppStore }) {
                     {labelResult.message ??
                       'Enter the barcode for exact product data, or paste the text as a recipe.'}
                   </p>
-                  <pre className="mt-2 max-h-40 overflow-auto whitespace-pre-wrap rounded-lg border border-line bg-canvas px-3 py-2 text-[12px] leading-relaxed text-muted">
+                  <pre className="inset-panel mt-2 max-h-40 overflow-auto whitespace-pre-wrap rounded-control border border-line bg-canvas px-3.5 py-2.5 text-[12px] leading-relaxed text-muted">
                     {labelResult.text}
                   </pre>
                 </Callout>
               )}
 
               <div className="mt-6 border-t border-line pt-5">
-                <h3 className="text-[15px] font-semibold tracking-tight text-ink">
+                <h3 className="text-[16px] font-semibold tracking-tight text-ink">
                   Or use a packaged product barcode
                 </h3>
                 <p className={cx(helperClass, 'mt-1')}>
@@ -665,7 +667,7 @@ export function InputScreen({ store }: { store: AppStore }) {
                     href="https://world.openfoodfacts.org/terms-of-use"
                     target="_blank"
                     rel="noreferrer"
-                    className="font-medium text-accent hover:text-accent-dark hover:underline hover:underline-offset-4"
+                    className={inlineLinkClass}
                   >
                     Open Food Facts terms of use
                   </a>
@@ -693,7 +695,7 @@ export function InputScreen({ store }: { store: AppStore }) {
                   className={inputClass}
                 />
                 <Button
-                  variant="secondary"
+                  variant="primary"
                   icon={UtensilsCrossed}
                   onClick={handleFindDish}
                   disabled={busy !== null}
@@ -731,12 +733,14 @@ export function InputScreen({ store }: { store: AppStore }) {
 
       <section
         ref={pastePanelRef}
-        className="mt-6 scroll-mt-24 rounded-card border border-line bg-mist p-5 sm:p-6"
+        className="card3d mt-6 scroll-mt-24 rounded-card p-5 sm:p-6"
       >
-        <div className="flex items-start gap-2.5">
-          <ClipboardPaste className="mt-0.5 h-5 w-5 shrink-0 text-accent" aria-hidden="true" />
+        <div className="flex items-start gap-3">
+          <span className="tile3d h-10 w-10 shrink-0 rounded-control" aria-hidden="true">
+            <ClipboardPaste className="h-5 w-5" />
+          </span>
           <div>
-            <h2 className="text-[17px] font-semibold tracking-tight text-ink">Paste recipe text</h2>
+            <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink">Paste recipe text</h2>
             <p className="mt-1 max-w-2xl text-[13px] leading-relaxed text-muted">
               One ingredient per line works best. Fractions like 1/2 and ranges like 1–2 are
               supported. Servings default to 1 and can be edited on the next screen.
@@ -760,7 +764,7 @@ export function InputScreen({ store }: { store: AppStore }) {
               setPasteError(null)
               setPasteNotice(null)
             }}
-            className="mt-1.5 w-full rounded-lg border border-line-strong bg-canvas px-3 py-2.5 text-sm leading-relaxed text-ink placeholder:text-subtle/70 transition-colors focus:border-accent"
+            className="input3d mt-1.5 w-full rounded-control border border-line-strong px-3.5 py-3 text-sm leading-relaxed text-ink placeholder:text-subtle"
           />
           {pasteError && (
             <p id="paste-text-error" role="alert" className="mt-1.5 text-[12.5px] text-danger">
@@ -768,7 +772,7 @@ export function InputScreen({ store }: { store: AppStore }) {
             </p>
           )}
           {!pasteError && pasteNotice && (
-            <p id="paste-text-notice" className="mt-1.5 text-[12.5px] text-accent">
+            <p id="paste-text-notice" className="mt-1.5 text-[12.5px] font-medium text-accent-dark">
               {pasteNotice}
             </p>
           )}
@@ -776,7 +780,7 @@ export function InputScreen({ store }: { store: AppStore }) {
 
         <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-2">
           <Button
-            variant="secondary"
+            variant="primary"
             icon={ClipboardPaste}
             onClick={handleParsePaste}
             disabled={busy !== null}
@@ -808,10 +812,10 @@ export function InputScreen({ store }: { store: AppStore }) {
                 type="button"
                 disabled={busy !== null}
                 onClick={() => store.startRecipe(recipe)}
-                className="inline-flex min-h-11 items-center gap-2 rounded-full border border-accent/25 bg-accent-soft px-4 text-[13px] text-accent-dark transition-colors hover:bg-accent/15 disabled:pointer-events-none disabled:opacity-50"
+                className="demo-chip inline-flex min-h-11 items-center gap-2.5 rounded-control px-4 py-2 text-left disabled:pointer-events-none disabled:opacity-50"
               >
-                <span className="font-semibold">{recipe.dishName}</span>
-                <span className="text-[11.5px] text-accent-dark/80">
+                <span className="text-[13px] font-semibold">{recipe.dishName}</span>
+                <span className="demo-chip-sub text-[11.5px]">
                   {recipe.servings} servings
                 </span>
               </button>

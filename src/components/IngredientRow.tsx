@@ -84,13 +84,13 @@ export function IngredientRow({
   return (
     <article
       className={cx(
-        'rounded-card border p-4 shadow-card sm:p-5',
-        resolved.unresolved ? 'border-unknown/40 bg-unknown-bg/40' : 'border-line bg-canvas',
+        'card3d rounded-card p-4 sm:p-5',
+        resolved.unresolved ? 'border-line-strong bg-mist/70' : '',
       )}
     >
       <div className="flex items-start justify-between gap-3">
         <div className="min-w-0">
-          <p className="text-[11px] font-semibold uppercase tracking-[0.12em] text-subtle">
+          <p className="text-[11px] font-semibold uppercase tracking-[0.14em] text-subtle">
             Ingredient {index + 1}
           </p>
           {ingredient.raw ? (
@@ -109,7 +109,7 @@ export function IngredientRow({
             type="button"
             onClick={onRemove}
             aria-label={`Remove ingredient ${index + 1}${ingredient.name ? `, ${ingredient.name}` : ''}`}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-lg text-subtle transition-colors hover:bg-danger-bg hover:text-danger"
+            className="inline-flex h-11 w-11 items-center justify-center rounded-control text-subtle transition-colors hover:bg-danger-bg hover:text-danger"
           >
             <Trash2 className="h-4 w-4" aria-hidden="true" />
           </button>
@@ -267,7 +267,7 @@ export function IngredientRow({
       </div>
 
       {resolved.item && resolved.per100g && (
-        <div className="mt-3 rounded-lg border border-line bg-mist px-3 py-2.5 text-[12px] leading-relaxed">
+        <div className="inset-panel mt-3.5 rounded-control border border-line bg-mist px-3.5 py-3 text-[12px] leading-relaxed">
           <p className="text-muted">
             Matched: <span className="font-medium text-ink">{resolved.item.name}</span>
             {' · '}
@@ -313,7 +313,7 @@ export function IngredientRow({
       )}
 
       {messages.length > 0 && (
-        <div className="mt-3 rounded-lg border border-unknown/30 bg-unknown-bg px-3 py-2.5 text-[12px] leading-relaxed text-unknown">
+        <div className="inset-panel mt-3.5 rounded-control border border-unknown/25 bg-unknown-bg px-3.5 py-3 text-[12px] leading-relaxed text-unknown">
           <div className="flex gap-2">
             <CircleHelp className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
             <div>

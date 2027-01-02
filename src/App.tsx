@@ -26,7 +26,7 @@ export default function App() {
             <button
               type="button"
               onClick={store.dismissNotice}
-              className="inline-flex h-9 items-center gap-1.5 rounded-lg px-2 text-[12.5px] font-semibold text-warn underline underline-offset-4 hover:text-ink"
+              className="inline-flex h-9 items-center gap-1.5 rounded-control px-2 text-[12.5px] font-semibold text-warn underline underline-offset-4 transition-colors hover:text-ink"
             >
               <X className="h-3.5 w-3.5" aria-hidden="true" />
               Dismiss

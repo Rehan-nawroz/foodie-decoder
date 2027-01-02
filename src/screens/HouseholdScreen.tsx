@@ -40,10 +40,8 @@ function ToggleChip({
       aria-pressed={selected}
       onClick={onClick}
       className={cx(
-        'inline-flex min-h-11 items-center gap-1.5 rounded-full border px-3 text-[12.5px] font-medium transition-colors',
-        selected
-          ? 'border-accent bg-accent-soft text-accent-dark'
-          : 'border-line bg-canvas text-muted hover:border-line-strong hover:bg-mist hover:text-ink',
+        'inline-flex min-h-11 items-center gap-1.5 rounded-full px-3.5 text-[12.5px] font-medium',
+        selected ? 'slab3d-black' : 'slab3d text-muted hover:text-ink',
       )}
     >
       {selected && <Check className="h-3.5 w-3.5" aria-hidden="true" />}
@@ -131,6 +129,7 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
     <div>
       <PageHeader
         eyebrow="Step 1 of 5"
+        art={Users}
         title="Who are we cooking for?"
         description="Add each person you cook for, their allergies and conditions, and a weekly budget. Profiles stay on this device."
       >
@@ -148,8 +147,8 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
         <div>
           <div className="flex flex-wrap items-center justify-between gap-3">
             <div>
-              <h2 className="text-lg font-semibold tracking-tight text-ink">Household members</h2>
-              <p className="mt-0.5 text-[12.5px] text-subtle">
+              <h2 className="text-[19px] font-semibold tracking-[-0.02em] text-ink">Household members</h2>
+              <p className="mt-0.5 text-[12.5px] text-subtle tabular-nums">
                 {household.members.length}{' '}
                 {household.members.length === 1 ? 'member' : 'members'} · saved automatically
               </p>
@@ -179,7 +178,7 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
                   <div className="flex items-start justify-between gap-3">
                     <div className="flex min-w-0 items-center gap-3">
                       <span
-                        className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-mist text-[13px] font-semibold text-ink"
+                        className="avatar3d inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full text-[12px] font-semibold tracking-wide"
                         aria-hidden="true"
                       >
                         {initials(member.name || `M${index + 1}`)}
@@ -214,7 +213,7 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
                           ? 'Keep at least one member'
                           : 'Remove member'
                       }
-                      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-lg text-subtle transition-colors hover:bg-danger-bg hover:text-danger disabled:pointer-events-none disabled:opacity-40"
+                      className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-control text-subtle transition-colors hover:bg-danger-bg hover:text-danger disabled:pointer-events-none disabled:opacity-40"
                     >
                       <Trash2 className="h-4 w-4" aria-hidden="true" />
                     </button>
@@ -385,21 +384,24 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
                     aria-pressed={selected}
                     onClick={() => handlePreset(preset)}
                     className={cx(
-                      'flex min-h-[64px] flex-col items-start justify-center rounded-lg border px-3 py-2 text-left transition-colors',
-                      selected
-                        ? 'border-accent bg-accent-soft'
-                        : 'border-line bg-canvas hover:border-line-strong hover:bg-mist',
+                      'flex min-h-[68px] flex-col items-start justify-center rounded-control px-3.5 py-2.5 text-left',
+                      selected ? 'slab3d-black' : 'slab3d',
                     )}
                   >
                     <span
                       className={cx(
                         'text-[12.5px] font-semibold',
-                        selected ? 'text-accent-dark' : 'text-ink',
+                        selected ? 'text-white' : 'text-ink',
                       )}
                     >
                       {preset.label}
                     </span>
-                    <span className="mt-0.5 text-[11.5px] tabular-nums text-subtle">
+                    <span
+                      className={cx(
+                        'mt-0.5 text-[11.5px] tabular-nums',
+                        selected ? 'text-white/70' : 'text-subtle',
+                      )}
+                    >
                       {preset.helper}
                     </span>
                   </button>
@@ -407,8 +409,8 @@ export function HouseholdScreen({ store }: { store: AppStore }) {
               })}
             </div>
 
-            <div className="mt-4 flex gap-2.5 rounded-lg border border-line bg-mist px-3 py-2.5 text-[12px] leading-relaxed text-subtle">
-              <Lock className="mt-0.5 h-4 w-4 shrink-0 text-muted" aria-hidden="true" />
+            <div className="inset-panel mt-4 flex gap-2.5 rounded-control border border-line bg-mist px-3.5 py-3 text-[12px] leading-relaxed text-subtle">
+              <Lock className="mt-0.5 h-4 w-4 shrink-0 text-ink" aria-hidden="true" />
               <p>
                 Profiles stay on this device. Saved in this browser only and never sent to a
                 server.
